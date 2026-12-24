@@ -1,0 +1,334 @@
+{
+  "name": "Logo",
+  "intro": "One mark, one name, and the space they need. Most logo mistakes are small, so this chapter gives you the numbers.",
+  "description": "One mark, one name, and the space they need. Most logo mistakes are small, so this chapter gives you the numbers.",
+  "sections": {
+    "logo-1": {
+      "title": "The mark, measured",
+      "lead": "A ring, two strokes, and a quarter that opens at the top right. It looks like a dial or a stopwatch. We don’t say which.",
+      "why": "One thickness runs through the whole thing, so it looks like a single piece at any size. The opening is cut at 55 degrees, along a line from the point where the strokes meet. That’s why it looks placed and not broken.",
+      "how": [
+        "Use the finished file. You never need to draw it.",
+        "Scale it from a corner, so width and height change together.",
+        "Check the thickness if you’re unsure: 6.9 on a circle 100 wide."
+      ],
+      "detail": [
+        {
+          "term": "Thickness",
+          "text": "6.9 on a circle 100 wide. On a 48px mark, the line is 3.3px."
+        },
+        {
+          "term": "The cut",
+          "text": "55 degrees. The line starts where the two strokes meet, so the opening points back at the center."
+        },
+        {
+          "term": "The strokes",
+          "text": "One goes straight up and one goes straight right. They’re as thick as the ring."
+        },
+        {
+          "term": "The open quarter",
+          "text": "Always top right. Turn the mark and it becomes a different shape."
+        }
+      ],
+      "do": [
+        "The SVG file, at any size",
+        "Width and height changed together",
+        "“It’s our mark,” if someone asks what it is"
+      ],
+      "dont": [
+        "A screenshot of the mark",
+        "A redraw “that’s basically the same”",
+        "Hands or numbers added, to make it a clock"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "It isn’t a clock, a pie chart or a letter. If someone asks, let them guess.",
+      "slots": {
+        "the-mark-measured-drawing-from-the": "The mark, measured: drawing from the Design Book",
+        "the-crew-t-mark-with-its": "The Crew-T mark with its measurements: 100 units wide, 6.9 unit strokes, cut at 55 degrees"
+      }
+    },
+    "logo-2": {
+      "title": "Nine steps",
+      "lead": "The mark is plain geometry, so it can always be rebuilt. These are the nine steps from the original working file, in order.",
+      "why": "Files get lost and logos get traced badly. With the steps written down, anyone can check a copy against the original, or make a perfect one.",
+      "how": [
+        "Put the copy you’re checking on a circle 100 wide.",
+        "Compare the thickness, the 55 degree cut and where the strokes end.",
+        "If anything is off, throw the copy away and use the file."
+      ],
+      "detail": [
+        {
+          "term": "Steps 1 to 3",
+          "text": "A circle and two strokes. At this point it’s a plain clock face."
+        },
+        {
+          "term": "Steps 4 to 6",
+          "text": "Lines become solid shapes and join into one, so nothing can come apart when it’s resized."
+        },
+        {
+          "term": "Steps 7 to 9",
+          "text": "The cut. This is what turns a circle into our mark."
+        },
+        {
+          "term": "The 2.1 in step 5",
+          "text": "Without it, the ends of the strokes stick out past the ring by a hair. You only notice on a big sign."
+        }
+      ],
+      "do": [
+        "Lay the copy over the original at 100 wide",
+        "Look at the cut first: it’s where copies go wrong",
+        "Bin the copy and use the file"
+      ],
+      "dont": [
+        "Trace a photo of a sticker",
+        "Round the ends to make it friendlier",
+        "Type the logo out with a font"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "This is for checking. For real work, download the mark.",
+      "slots": {
+        "nine-steps-drawing-from-the-design": "Nine steps: drawing from the Design Book",
+        "draw-a-circle-100-wide-6": "Draw a circle, 100 wide, 6.9 thick.",
+        "drop-two-strokes-from-the-center": "Drop two strokes from the center.",
+        "trim-their-ends-to-the-curve": "Trim their ends to the curve.",
+        "turn-the-ring-from-a-line": "Turn the ring from a line into a shape.",
+        "pull-the-strokes-in-by-2": "Pull the strokes in by 2.1 so nothing pokes out.",
+        "join-everything-into-one-shape-a": "Join everything into one shape. A quarter is open.",
+        "draw-the-cut-line-at-55": "Draw the cut line at 55 degrees.",
+        "keep-the-piece-of-ring-to": "Keep the piece of ring to its left.",
+        "join-it-back-done": "Join it back. Done."
+      }
+    },
+    "logo-3": {
+      "title": "Mark and name",
+      "lead": "The mark and the name can travel together or alone. Side by side, the capitals stand on the same line as the bottom of the ring.",
+      "why": "Sharing a bottom line makes two shapes read as one. If the name sat in the middle it would seem to float, because the ring is so much taller than the letters.",
+      "how": [
+        "Meeting someone new? Use both together.",
+        "Under 120px wide? Use the mark alone.",
+        "A cover or a title? Use the name alone, as large as the page allows."
+      ],
+      "detail": [
+        {
+          "term": "Gap",
+          "text": "0.41 of the mark. With a 100px mark, leave 41px."
+        },
+        {
+          "term": "Letter height",
+          "text": "The capitals are 0.38 of the mark. With a 100px mark, they’re 38px tall."
+        },
+        {
+          "term": "Font",
+          "text": "Beside the mark: NK57 Regular, normal width. On its own: NK57 Expanded Bold."
+        },
+        {
+          "term": "Why two fonts",
+          "text": "Beside the mark, the thin letters match the ring. Alone, the name has to do all the work, so it gets heavy."
+        }
+      ],
+      "do": [
+        "Mark on the left, name on the right",
+        "Capitals on the same line as the ring",
+        "The name alone on a cover"
+      ],
+      "dont": [
+        "The name under the mark, centered",
+        "The name in bold beside the mark",
+        "A bigger name and a smaller mark"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "The gap is 0.41 of the mark, and the capitals are 0.38 of its height. Resize the pair as one thing, never one half of it.",
+      "slots": {
+        "mark-and-name-drawing-from-the": "Mark and name: drawing from the Design Book",
+        "crew-t-mark": "Crew-T mark",
+        "mark-alone": "Mark alone",
+        "avatars-corners-of-slides-anywhere-under": "Avatars, corners of slides, anywhere under 120px wide.",
+        "name-alone": "Name alone",
+        "covers-and-titles-nk57-expanded-bold": "Covers and titles. NK57 Expanded Bold, black, as large as the page allows."
+      }
+    },
+    "logo-4": {
+      "title": "Room to breathe",
+      "lead": "Keep a quarter of the mark’s width empty on every side. A mark 100 wide needs 25 clear all around.",
+      "why": "Things that sit close together look like they belong together. The empty space keeps text and other logos from turning into part of ours.",
+      "how": [
+        "Measure the width of the mark and divide it by four.",
+        "Keep that much space clear on all four sides.",
+        "Tight spot? Make the mark smaller. Keep the space."
+      ],
+      "detail": [
+        {
+          "term": "16px",
+          "text": "The smallest on a screen. The ring is still just over 1px thick."
+        },
+        {
+          "term": "24 to 32px",
+          "text": "Menus and top bars."
+        },
+        {
+          "term": "48 to 50px",
+          "text": "Page corners and slides. The mark in this site’s menu is 48px."
+        },
+        {
+          "term": "6mm",
+          "text": "The smallest in print. Embroidery and stickers need more, so ask for a sample."
+        }
+      ],
+      "do": [
+        "A 100px mark with 25px clear all round",
+        "The mark alone in a corner",
+        "A smaller mark when space is short"
+      ],
+      "dont": [
+        "A slogan tucked under the ring",
+        "A partner’s logo touching ours",
+        "A 12px mark in a footer"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "The smallest size is 16px on a screen and 6mm in print. Below that, the ring gets too thin to see.",
+      "replies": {
+        "tiny": "{size}px is too small. The ring starts to disappear below 16px.",
+        "tight": "Far too close. This mark needs {need}px.",
+        "nearly": "Nearly. A quarter of {size} is {need}, so add {add}px.",
+        "ok": "This mark needs {need}px and has {gap}."
+      },
+      "slots": {
+        "room-to-breathe-drawing-from-the": "Room to breathe: drawing from the Design Book",
+        "crew-t-mark": "Crew-T mark",
+        "16px": "16px",
+        "24px": "24px",
+        "32px": "32px",
+        "50px": "50px",
+        "96px": "96px",
+        "try-it-give-the-mark-some": "Try it: give the mark some room",
+        "neighbor": "Neighbor",
+        "mark": "Mark",
+        "empty-space": "Empty space",
+        "background": "Background",
+        "black": "Black",
+        "orange": "Orange",
+        "cobalt": "Cobalt"
+      }
+    },
+    "logo-5": {
+      "title": "Ink and ground",
+      "lead": "The mark is always one color. Black goes on every bright color. On black it turns grey, and on cobalt it turns off-white.",
+      "why": "One color keeps it the same mark everywhere, from a sticker to a stamp. These pairs were picked because they’re easy to see. The number on each tile is the contrast.",
+      "how": [
+        "Look at the background first.",
+        "Bright background: use the black file.",
+        "Black or cobalt background: use the light file."
+      ],
+      "detail": [
+        {
+          "term": "Bright colors",
+          "text": "Orange, hazard, alarm, acid and paper all take the black mark."
+        },
+        {
+          "term": "Dark colors",
+          "text": "Black takes the grey mark. Cobalt takes the paper mark."
+        },
+        {
+          "term": "Photos",
+          "text": "There’s no version for photos. Put a flat block down first, then the mark on it."
+        }
+      ],
+      "do": [
+        "Black mark on orange",
+        "Paper mark on cobalt",
+        "Grey mark on black"
+      ],
+      "dont": [
+        "Orange mark on black",
+        "White mark on yellow",
+        "A mark in two colors"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "The orange tile with a light mark is the one exception. It’s for avatars only, because its contrast is just 3.3 to 1.",
+      "replies": {
+        "same": "The mark is there. You just can’t see it.",
+        "ok": "{fg} on {bgLower}, {ratio} to 1. That’s the right pair.",
+        "avatar": "Only for the avatar tile. Everywhere else, use black on orange.",
+        "visible": "{ratio} to 1. You can see it, but it isn’t one of our pairs. Use {wantLower} here.",
+        "hard": "{ratio} to 1. Too hard to see. Use {wantLower} here.",
+        "colors": {
+          "#000000": "Black",
+          "#f5f5f5": "Paper",
+          "#ff3d00": "Orange",
+          "#0762c8": "Cobalt",
+          "#ffd100": "Hazard",
+          "#ff0727": "Alarm",
+          "#b0f700": "Acid",
+          "#bdbdbd": "Grey"
+        }
+      },
+      "slots": {
+        "ink-and-ground-drawing-from-the": "Ink and ground: drawing from the Design Book",
+        "black": "Black",
+        "crew-t-mark": "Crew-T mark",
+        "grey": "grey",
+        "paper": "Paper",
+        "black-2": "black",
+        "orange": "Orange",
+        "cobalt": "Cobalt",
+        "paper-2": "paper",
+        "hazard": "Hazard",
+        "alarm": "Alarm",
+        "acid": "Acid",
+        "the-tile": "The tile",
+        "try-it-put-the-mark-on": "Try it: put the mark on a color",
+        "background": "Background",
+        "mark": "Mark",
+        "grey-2": "Grey"
+      }
+    },
+    "logo-6": {
+      "title": "Leave it alone",
+      "lead": "Eight ways to break the mark. Each one has a better answer earlier in this chapter.",
+      "why": "People recognize a shape after seeing it the same way many times. Every small change resets that.",
+      "how": [
+        "Mark looks weak? Make it bigger.",
+        "Mark looks lost? Give it more empty space.",
+        "Background too busy? Move it onto a flat color."
+      ],
+      "detail": [
+        {
+          "term": "Stretch, turn, flip",
+          "text": "These change the shape, and the shape is the only thing people remember."
+        },
+        {
+          "term": "Outline, shadow, second color",
+          "text": "These add something the mark doesn’t need. It was drawn to work flat."
+        },
+        {
+          "term": "Crowd, hide",
+          "text": "These leave the mark alone and ruin the space around it. The result is the same."
+        }
+      ],
+      "do": [
+        "Make it bigger",
+        "Move it to a flat color",
+        "Leave it still in a film"
+      ],
+      "dont": [
+        "Squeeze it to fit a banner",
+        "Spin it while a page loads",
+        "Lay it over a photo"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "No stretching, turning, flipping, outlines, shadows or second color. The mark doesn’t move in films either.",
+      "slots": {
+        "leave-it-alone-drawing-from-the": "Leave it alone: drawing from the Design Book",
+        "stretch-it": "Stretch it",
+        "turn-it": "Turn it",
+        "outline-it": "Outline it",
+        "use-two-inks": "Use two inks",
+        "add-a-shadow": "Add a shadow",
+        "flip-it": "Flip it",
+        "since-2020-since-2020": "since 2020 since 2020",
+        "crowd-it": "Crowd it",
+        "hide-it": "Hide it"
+      }
+    }
+  }
+}

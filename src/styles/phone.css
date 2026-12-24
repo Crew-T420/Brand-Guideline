@@ -1,0 +1,62 @@
+/* Drawings laid out again for a narrow screen. scripts/phone.js does the general work; these are the exceptions. */
+[data-narrow] { display: none; }
+.phone [data-narrow] { display: flex; flex-wrap: wrap; gap: 4px 24px; padding: 8px 0 16px; }
+.phone table.short { width: 100% !important; white-space: nowrap; }
+.phone table.short :is(th, td) { padding-left: 6px; padding-right: 6px; }
+.phone table[data-less~="3"] :is(th, td):nth-child(3), .phone table[data-less~="4"] :is(th, td):nth-child(4) { display: none; }
+/* A week of hours: the squares get narrow, the rows stay on their days */
+.phone [data-own="hours"] { margin-left: 36px !important; }
+.phone [data-own="hours"] > * { width: 25% !important; }
+.phone [data-own="heat"] > :first-child { flex: none; width: 36px !important; }
+.phone [data-own="heat"] > :first-child > * { height: 22px !important; line-height: 20px !important; }
+.phone [data-own="heat"] > :last-child { flex: 1; min-width: 0; grid-template-columns: repeat(24, minmax(0, 1fr)) !important; gap: 2px !important; }
+.phone [data-own="heat"] > :last-child > * { width: auto !important; height: 20px !important; border-radius: 3px !important; }
+/* The name keeps its arrows, and each note stays under its own part. On the narrowest phones the notes become rows. */
+.phone [data-own="name"] { width: 100% !important; height: auto !important; }
+.phone [data-own="name"] > div { position: static !important; width: auto !important; display: grid; grid-template-columns: 65.6% 16.4% minmax(0, 1fr); }
+.phone [data-own="name"] > div > * { position: static !important; width: auto !important; min-width: 0; }
+.phone [data-own="name"] > div > :is(:nth-child(1), :nth-child(2), :nth-child(6)) { grid-column: 1 / -1; }
+.phone [data-own="name"] > div > :nth-child(1) { height: auto !important; margin-left: calc(var(--room) * -.0135) !important; font-size: calc(var(--room) * .188) !important; line-height: 1 !important; }
+.phone [data-own="name"] > div > svg { width: 100% !important; height: auto !important; margin: 4px 0 8px; }
+.phone [data-own="name"] svg * { vector-effect: non-scaling-stroke; }
+.phone [data-own="name"] > div > :is(:nth-child(3), :nth-child(4), :nth-child(5)) { padding-right: 8px; }
+.phone [data-own="name"] > div > :nth-child(5) { padding-right: 0; }
+.phone [data-own="name"] > div > :is(:nth-child(3), :nth-child(4), :nth-child(5)) > div { gap: 4px !important; }
+.phone [data-own="name"] > div > :is(:nth-child(3), :nth-child(4), :nth-child(5)) .body { font-size: 14px; line-height: 20px; }
+.phone [data-own="name"] > div > :nth-child(6) { margin-top: 32px; }
+.phone [data-own="name"] > div > :nth-child(6) > :first-child { grid-template-columns: repeat(2, minmax(0, 1fr)) !important; }
+.phone [data-own="name"] > div > :nth-child(6) > :first-child > * { height: 104px !important; padding: 16px !important; }
+.phone [data-own="name"] > div > :nth-child(6) > :first-child > :last-child { grid-column: 1 / -1; }
+@media (max-width: 511px) {
+  .phone [data-own="name"] > div > :is(:nth-child(3), :nth-child(4), :nth-child(5)) { grid-column: 1 / -1; padding: 0 0 12px; }
+  .phone [data-own="name"] > div > :is(:nth-child(3), :nth-child(4), :nth-child(5)) > div { display: grid !important; grid-template-columns: 88px minmax(0, 1fr); align-items: baseline; }
+  .phone [data-own="name"] > div > :is(:nth-child(3), :nth-child(4), :nth-child(5)) .body { font-size: 16px; line-height: 24px; }
+}
+/* Code stays on its own lines */
+.phone [data-own="code"] { height: auto !important; padding: 16px !important; }
+.phone [data-own="code"] > :last-child { grid-template-columns: 28px minmax(0, 1fr) !important; }
+/* What isn't a drawing fits too: type samples wrap, the heat grid and the dialog take the width there is */
+@media (max-width: 899px) {
+  #type-3 .show p[style*="pre"] { white-space: pre-wrap !important; }
+  #type-3 .show p[style*="display-xl"] { font-size: min(80px, calc((100vw - 32px) / 5.3)) !important; }
+  .live .stage .ct-heat { grid-template-columns: repeat(16, minmax(0, 20px)) !important; }
+  .live .stage .ct-heat i { width: auto; }
+  .live .stage .ct-dialog, .phone .ct-dialog { box-sizing: border-box; max-width: 100%; }
+}
+@media (max-width: 379px) { .phone .ct-timeline > i { padding: 0 1px !important; } }
+/* The live parts never get wider than their stage, down to 320px */
+@media (max-width: 899px) {
+  .live .stage { grid-template-columns: minmax(0, 1fr); }
+  .live .stage > *, .live .stage .ct-panel > *, .live .stage .ct-input, .live .stage .ct-cal { min-width: 0; max-width: 100%; }
+  #type-3 .show p[style*="statement"] { font-size: min(64px, calc((100vw - 32px) / 6.2)) !important; }
+  #type-3 .show p[style*="display-lg"] { font-size: min(var(--sample, 48px), calc((100vw - 32px) / 6.2)) !important; }
+  .phone .ct-rail--open { box-sizing: border-box; max-width: 100%; }
+}
+@media (max-width: 379px) {
+  .live .stage { padding: 16px; }
+  .phone [data-own="code"] { padding: 10px !important; }
+  .phone [data-own="code"] > :last-child { grid-template-columns: 22px minmax(0, 1fr) !important; letter-spacing: -.03em; }
+}
+.measuring * { transform: none !important; translate: none !important; scale: none !important; }
+@media (max-width: 379px) { .phone table.short :is(th, td) { padding-left: 3px; padding-right: 3px; font-size: 13px; } }
+@media (max-width: 379px) { #applications-3 .phone .in > div > div { padding: 8px !important; } #applications-3 .phone .ct-panel { padding: 8px !important; } }

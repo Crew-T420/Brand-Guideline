@@ -1,0 +1,8 @@
+---
+import { fragment } from '../lib/fragment.js';
+const { id, number, title } = Astro.props;
+---
+<div class="hero" data-theme="orange">
+  <div class="g"><p class="big">{number}</p><h1 class="big" tabindex="-1">{title}</h1></div>
+  <div class="g"><div></div><Fragment set:html={fragment(`${id}.art`)} /></div>
+</div>

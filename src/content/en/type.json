@@ -1,0 +1,360 @@
+{
+  "name": "Type",
+  "intro": "Four typefaces and one scale. One speaks, one explains, one is for code and one is for Thai.",
+  "description": "Four typefaces and one scale. One speaks, one explains, one is for code and one is for Thai.",
+  "sections": {
+    "type-1": {
+      "title": "Four voices",
+      "lead": "NK57 Monospace says the big things. IBM Plex Sans explains them. IBM Plex Mono is for anything you’d copy or type. Anuphan is for Thai.",
+      "why": "NK57 is wide, mechanical and slightly rude. That’s great for a title and tiring for a paragraph, so a calmer face does the reading text.",
+      "how": [
+        "A name, a title or a number: NK57.",
+        "More than one line: IBM Plex Sans.",
+        "Code, a file name or a color value: IBM Plex Mono."
+      ],
+      "detail": [],
+      "do": [
+        "Title in NK57, paragraph in Plex Sans",
+        "A file name in Plex Mono",
+        "Thai in Anuphan"
+      ],
+      "dont": [
+        "A whole paragraph in NK57",
+        "A title in Plex Sans",
+        "Arial, because it was already there"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Don’t add a fifth. All four are free to use, and they come with their licenses.",
+      "downloads": {
+        "fonts": "All fonts"
+      },
+      "slots": {
+        "nk57-monospace-sample-click-to-edit": "NK57 Monospace sample, click to edit",
+        "tank-at-70": "Tank at 70%",
+        "nk57-monospace": "NK57 Monospace",
+        "job": "Job",
+        "it-speaks-the-name-titles-big": "It speaks. The name, titles, big numbers, labels and stamps.",
+        "character": "Character",
+        "wide-mechanical-slightly-rude-every-letter": "Wide, mechanical, slightly rude. Every letter takes the same space.",
+        "good-to-know": "Good to know",
+        "five-widths-and-several-weights-no": "Five widths and several weights. No Thai letters. Free to use.",
+        "ibm-plex-sans-sample-click-to": "IBM Plex Sans sample, click to edit",
+        "pump-2-is-off-since-14": "Pump 2 is off since 14:00.",
+        "ibm-plex-sans": "IBM Plex Sans",
+        "it-explains-running-text-buttons-tables": "It explains. Running text, buttons, tables, help lines.",
+        "calm-a-bit-square-easy-to": "Calm, a bit square, easy to read for a long time.",
+        "if-the-text-is-longer-than": "If the text is longer than one line, use this one.",
+        "ibm-plex-mono-sample-click-to": "IBM Plex Mono sample, click to edit",
+        "pump-2-off-0o-1li": "pump_2 = off  # 0O 1lI",
+        "ibm-plex-mono": "IBM Plex Mono",
+        "its-for-the-machine-code-commands": "It’s for the machine. Code, commands, file names, color values, token names.",
+        "neutral-the-zero-has-a-dot": "Neutral. The zero has a dot, so it can’t be mistaken for an O.",
+        "if-someone-will-copy-it-or": "If someone will copy it or type it, use this one.",
+        "anuphan-sample-click-to-edit": "Anuphan sample, click to edit",
+        "anuphan": "Anuphan",
+        "all-thai-text-at-any-size": "All Thai text, at any size, titles included.",
+        "modern-and-open-close-in-feeling": "Modern and open, close in feeling to Plex Sans.",
+        "it-needs-taller-lines-1-7": "It needs taller lines: 1.7 times the text size."
+      }
+    },
+    "type-2": {
+      "title": "One family, five widths",
+      "lead": "NK57 comes in five widths, from Condensed to Expanded. The number beside each is how wide one letter is, as a share of the text size.",
+      "why": "Width works like tone of voice. Expanded announces, Normal states, Semi-Condensed mutters. You get five moods without changing the typeface.",
+      "how": [
+        "Use Expanded Bold for the name and titles.",
+        "Use Normal for labels and big statements.",
+        "Use Semi-Condensed for side notes, Condensed for tight tables."
+      ],
+      "detail": [
+        {
+          "term": "Condensed, 0.486",
+          "text": "About twice as many letters on a line as Expanded. For tables."
+        },
+        {
+          "term": "Semi-Condensed, 0.582",
+          "text": "Side notes and short brand lines."
+        },
+        {
+          "term": "Normal, 0.677",
+          "text": "Labels, stamps and big statements such as stays critical*."
+        },
+        {
+          "term": "Semi-Expanded, 0.773",
+          "text": "A spare. We rarely need it."
+        },
+        {
+          "term": "Expanded, 0.869",
+          "text": "The name, titles and big numbers."
+        }
+      ],
+      "do": [
+        "A narrower width when a title won’t fit",
+        "Expanded for one or two words",
+        "Condensed inside a tight table"
+      ],
+      "dont": [
+        "Letters squeezed to 80% by hand",
+        "Three widths in one headline",
+        "Expanded for a whole sentence of small text"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Text doesn’t fit? Try a narrower width before a smaller size. Never squeeze letters by hand.",
+      "replies": {
+        "over": "It doesn’t fit. Try a narrower width before a smaller size.",
+        "title": "Expanded Bold: this is how our titles look.",
+        "small": "Expanded is for big words. For small ones, use Normal.",
+        "ok": "{n} characters, {width}px wide. Every one takes the same space."
+      },
+      "slots": {
+        "one-family-five-widths-drawing-from": "One family, five widths: drawing from the Design Book",
+        "condensed": "Condensed",
+        "tight-tables": "Tight tables",
+        "critical": "critical*",
+        "semi-condensed": "Semi-Condensed",
+        "side-notes": "Side notes",
+        "normal": "Normal",
+        "labels-statements": "Labels, statements",
+        "semi-expanded": "Semi-Expanded",
+        "spare": "Spare",
+        "expanded": "Expanded",
+        "the-name-titles": "The name, titles",
+        "the-number-is-how-wide-one": "The number is how wide one character is, as a share of the type size. Width is tone of voice: Expanded announces, Semi-Condensed mutters. Change width before you change size.",
+        "light": "Light",
+        "book": "Book",
+        "regular": "Regular",
+        "semibold": "SemiBold",
+        "bold": "Bold",
+        "extrabold": "ExtraBold",
+        "try-it-set-your-own-words": "Try it: set your own words",
+        "your-words": "Your words",
+        "width": "Width",
+        "semi": "Semi",
+        "wide": "Wide",
+        "weight": "Weight",
+        "size": "Size",
+        "48px": "48px"
+      }
+    },
+    "type-3": {
+      "title": "The scale",
+      "lead": "Fourteen text styles, from 80px down to 12px. Each has a fixed size, line height and typeface, so there’s nothing to work out. In “18 / 28”, 18 is the text size and 28 is the line height, both in pixels.",
+      "why": "Sizes that are nearly the same look like a mistake. A fixed list keeps the steps clear, and it makes two people’s pages look like one person’s.",
+      "how": [
+        "Pick one big style for the main thing.",
+        "Pick one reading style for the rest. Usually body.",
+        "Add a third, such as caption, only if you need it."
+      ],
+      "detail": [],
+      "do": [
+        "display-xl with body",
+        "title with body-sm",
+        "A caption under a chart"
+      ],
+      "dont": [
+        "17px, because 18 was too big",
+        "Five sizes on one card",
+        "Text under 12px"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Don’t invent sizes in between. If none of the fourteen fits, the layout is usually the problem.",
+      "slots": {
+        "copy-the-token": "Copy the token",
+        "display-xl": "display-xl",
+        "the-name-and-one-hero-word": "The name, and one hero word on a page",
+        "statement": "statement",
+        "stays-critical": "stays critical*",
+        "one-line-mottos-set-from-the": "One-line mottos, set from the left",
+        "display-lg": "display-lg",
+        "chapter-names-and-the-number-in": "Chapter names and the number in a metric card",
+        "headline": "headline",
+        "launch-window-opens": "Launch window opens",
+        "light-slide-headlines": "Light. Slide headlines",
+        "title": "title",
+        "panel-title": "Panel title",
+        "panels-sections-and-table-names": "Panels, sections and table names",
+        "thai": "thai",
+        "thai-reading-text": "Thai reading text",
+        "body-lg": "body-lg",
+        "lead-paragraphs-in-ibm-plex-sans": "Lead paragraphs in IBM Plex Sans",
+        "the-first-lines-of-a-page": "The first lines of a page, like the ones on this site",
+        "body": "body",
+        "running-text-in-ibm-plex-sans": "Running text in IBM Plex Sans",
+        "the-default-use-this-if-youre": "The default. Use this if you’re not sure",
+        "note": "note",
+        "side-notes-beside-a-big-headline": "Side notes, beside a big headline",
+        "short-brand-copy-next-to-something": "Short brand copy next to something large",
+        "body-sm": "body-sm",
+        "table-cells-helper-text-footnotes": "Table cells, helper text, footnotes",
+        "small-text-people-still-have-to": "Small text people still have to read",
+        "code": "code",
+        "background-var-ground": "background: var(--ground);",
+        "code-blocks-and-values-to-copy": "Code blocks and values to copy",
+        "label": "label",
+        "field-labels-and-units": "Field labels and units",
+        "names-of-things-above-or-beside": "Names of things, above or beside them",
+        "code-sm": "code-sm",
+        "fonts-ibmplexmono-regular-woff2": "fonts/IBMPlexMono-Regular.woff2",
+        "code-inside-tables": "Code inside tables",
+        "caption": "caption",
+        "2-1-09-41-axis-ticks": "2.1   09:41   axis ticks",
+        "page-numbers-and-chart-axes-the": "Page numbers and chart axes. The smallest size there is",
+        "click-a-styles-name-to-copy": "Click a style’s name to copy its token."
+      }
+    },
+    "type-4": {
+      "title": "Every letter is a box",
+      "lead": "In a monospace typeface, every character takes the same width. The comma is as wide as the eight.",
+      "why": "Numbers line up by themselves, units under units, so you can compare them at a glance. You can also count: a side note fits 33 characters on a line in Semi-Condensed.",
+      "how": [
+        "Set columns of numbers from the right.",
+        "Count characters to see if a title fits before you set it.",
+        "Check the table for the width you’re using."
+      ],
+      "detail": [
+        {
+          "term": "Do the math",
+          "text": "Text size times the width number gives the width of one letter. 48px Expanded: 48 × 0.869 = 41.7px."
+        },
+        {
+          "term": "Will it fit?",
+          "text": "Divide the space by that. In 346px, 48px Expanded fits 8 letters."
+        },
+        {
+          "term": "Commas and dots",
+          "text": "They take a full box too. So 4,200 is five boxes, not four."
+        }
+      ],
+      "do": [
+        "4,200 over 900, set from the right",
+        "The unit in the header, once",
+        "22 letters or fewer in a narrow title"
+      ],
+      "dont": [
+        "Numbers set from the left",
+        "Numbers centered in a column",
+        "Letter spacing to fill a line"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Don’t adjust the space between letters. The boxes are the point.",
+      "slots": {
+        "every-letter-is-a-box-drawing": "Every letter is a box: drawing from the Design Book",
+        "width-at-18px": "Width at 18px",
+        "one-character": "One character",
+        "in-346px": "In 346px",
+        "in-1330px": "In 1330px",
+        "condensed": "Condensed",
+        "8-7px": "8.7px",
+        "semi-condensed": "Semi-Condensed",
+        "10-5px": "10.5px",
+        "normal": "Normal",
+        "12-2px": "12.2px",
+        "semi-expanded": "Semi-Expanded",
+        "13-9px": "13.9px",
+        "expanded": "Expanded",
+        "15-6px": "15.6px"
+      }
+    },
+    "type-5": {
+      "title": "Code",
+      "lead": "IBM Plex Mono is for code, commands, file names, color values and token names. If someone will copy it or type it, it goes here.",
+      "why": "NK57 is a monospace too, but it was picked for its attitude. Code needs a typeface that stays out of the way, and a zero you can’t mistake for the letter O.",
+      "how": [
+        "Put code on a dark panel, in one color.",
+        "Make comments quieter than the code.",
+        "Keep every space and capital exactly as typed."
+      ],
+      "detail": [
+        {
+          "term": "Zero and O",
+          "text": "Plex Mono puts a dot in the zero, so you can’t mix it up with the letter."
+        },
+        {
+          "term": "1, l and I",
+          "text": "All three look different. In a password or a file name, that matters."
+        },
+        {
+          "term": "Sizes",
+          "text": "code is 15 on 24, for blocks. code-sm is 13 on 20, for tables."
+        },
+        {
+          "term": "Weights",
+          "text": "Regular for almost everything. Italic for comments if you like. Bold is rare."
+        }
+      ],
+      "do": [
+        "fonts/IBMPlexMono-Regular.woff2",
+        "Comments in a quieter grey",
+        "A copy button beside long code"
+      ],
+      "dont": [
+        "A command in the middle of a sentence, in NK57",
+        "Curly quotes inside code",
+        "Seven colors for seven kinds of word"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "No rainbow colors for code. Acid and alarm already mean something else.",
+      "slots": {
+        "code-drawing-from-the-design-book": "Code: drawing from the Design Book",
+        "crew-t-css": "crew-t.css",
+        "css": "css",
+        "one-flat-ground-one-acid-thing": "/* one flat ground, one acid thing */",
+        "page-background-var-ground-color-var": ".page {\n  background: var(--ground);\n  color: var(--ink);\n  padding: var(--space-12);\n}\n\n.run {\n  background: var(--accent);\n  color: var(--on-accent);\n  border-radius: var(--radius-pill);\n}",
+        "0o-1li": "0O 1lI",
+        "nk57-monospace": "NK57 Monospace",
+        "the-name-titles-big-numbers-labels": "The name, titles, big numbers, labels, stamps.",
+        "ibm-plex-mono": "IBM Plex Mono",
+        "code-commands-file-names-hex-tokens": "Code, commands, file names, hex, tokens.",
+        "crew": "crew",
+        "regular": "Regular",
+        "italic": "Italic",
+        "medium": "Medium",
+        "semibold": "SemiBold",
+        "bold": "Bold"
+      }
+    },
+    "type-6": {
+      "title": "ภาษาไทย",
+      "lead": "All Thai text uses Anuphan, titles included, because NK57 has no Thai letters. Give it a line height of 1.7 times the text size.",
+      "why": "Thai stacks vowels and tone marks above the letters, sometimes two high. At English line height, the marks run into the line above.",
+      "how": [
+        "Use Anuphan for every Thai word.",
+        "Set 20px text on a 34px line.",
+        "Use bold for titles. Keep the spacing between letters as it is."
+      ],
+      "detail": [
+        {
+          "term": "Why 1.7",
+          "text": "English is fine at about 1.5. Thai needs room for a vowel and a tone mark stacked above the letter, and sometimes a vowel below."
+        },
+        {
+          "term": "Mixed lines",
+          "text": "Thai and English can share a line. Use the taller Thai line height for both."
+        },
+        {
+          "term": "Weights",
+          "text": "Light, Regular, SemiBold and Bold. Bold for titles, Regular for reading."
+        }
+      ],
+      "do": [
+        "20px text on a 34px line",
+        "Anuphan Bold for a Thai title",
+        "Thai and English mixed on one line, both upright"
+      ],
+      "dont": [
+        "Thai at English line height",
+        "Slanted Thai",
+        "Thai set in a font that borrows its letters from another"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "No italics and no added letter spacing. Both make Thai harder to read.",
+      "slots": {
+        "drawing-from-the-design-book": "ภาษาไทย: drawing from the Design Book",
+        "light-300": "Light 300",
+        "regular-400": "Regular 400",
+        "semibold-600": "SemiBold 600",
+        "bold-700": "Bold 700"
+      }
+    }
+  }
+}

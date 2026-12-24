@@ -1,0 +1,41 @@
+---
+// One section: what it is, the real thing, try it, why and how, details, do and don't, what to watch out for, files.
+import Icon from './Icon.astro';
+import Parts from './Parts.astro';
+import { text } from '../site.js';
+import { fragment } from '../lib/fragment.js';
+const { section, t, number } = Astro.props;
+const locale = Astro.currentLocale;
+const ui = text(locale, 'site');
+// Pictures and working parts with nothing to read in them. A browser's reader mode leaves out what has this class,
+// so their loose labels don't end up between the paragraphs.
+const picture = /^(logo-[1456]|color-[46]|type-[24]|layout-\d|graphics-[12]|motion-4|components-\d+|applications-[124])$/.test(section.id) && 'entry-unrelated';
+const stamp = { OK: 'ct-stamp--ok', CHECK: 'ct-stamp--warn', DANGER: 'ct-stamp--danger' }[t.stamp];
+---
+<section class:list={['sec', { wide: section.wide }]} id={section.id}>
+  <header><h2><span class="n">{number}</span> <span>{t.title}</span></h2></header>
+  <p class="lead">{t.lead}</p>
+  <div class:list={['show', picture]} set:html={fragment(`${section.id}.show`, section.try ? { ...t, replies: null } : t, locale)} />
+  {section.try && <Fragment set:html={fragment(`${section.id}.try`, t, locale)} />}
+  <div class="ex3">
+    <div><h3>{ui.why}</h3><p>{t.why}</p></div>
+    <div><h3>{ui.how}</h3><ol>{t.how.map((x) => <li>{x}</li>)}</ol></div>
+  </div>
+  {t.detail.length > 0 && (
+    <div class="mw"><h3>{ui.detail}</h3><dl class="mo">{t.detail.map((d) => <div><dt><b>{d.term}</b></dt><dd>{d.text}</dd></div>)}</dl></div>
+  )}
+  <div class="dd">
+    <div><h3><Icon name="check" />{ui.do}</h3><ul>{t.do.map((x) => <li>{x}</li>)}</ul></div>
+    <div><h3><Icon name="x" />{ui.dont}</h3><ul>{t.dont.map((x) => <li>{x}</li>)}</ul></div>
+  </div>
+  <p class="wo"><b class:list={['ct-stamp', stamp]}>{t.stamp}</b> <span>{t.watchOut}</span></p>
+  {section.downloads && (
+    <ul class="acts">{section.downloads.map((d) => <li>{d.link
+      ? <a class="ct-btn" href={d.link}>{t.downloads.lucide}<Icon name="arrow-up-right" size={20} /></a>
+      : d.zip
+      ? <a class="ct-btn" href={`/files/Crew-T-${d.zip}.zip`} download={`Crew-T ${d.zip}.zip`}><Icon name="download" size={20} />{t.downloads[d.zip]}</a>
+      : <a class="ct-btn" href={/\.svg$/.test(d.file) ? `/files/logo/${d.file}` : `/files/${d.file}`} download={d.file}><Icon name="download" size={20} />{d.file}</a>}</li>)}
+    </ul>
+  )}
+  {section.parts && <Parts names={section.parts} t={t.parts} />}
+</section>

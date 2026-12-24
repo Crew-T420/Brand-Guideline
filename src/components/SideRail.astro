@@ -1,0 +1,24 @@
+---
+import Icon from './Icon.astro';
+import Language from './Language.astro';
+import Mark from './Mark.astro';
+import { chapters, text, href, twins } from '../site.js';
+const { current } = Astro.props;
+const locale = Astro.currentLocale;
+const t = text(locale, 'site');
+// Between 900 and 1180px the rail shows icons only, and the language switch becomes a globe at the bottom
+const other = twins(current).find((l) => l !== locale);
+const names = { en: 'English', th: 'ภาษาไทย' };
+---
+<div class="side">
+  <div class="head"><a class="logo" href={href(locale)} aria-label={t.logoHome}><Mark label={t.mark} /></a><Language id={current} /></div>
+  <nav class="ct-rail ct-rail--open" aria-label={t.menu}>
+    {chapters.map((c) => (
+      <>
+        {c.id === 'tools' && <hr />}
+        <a href={href(locale, c.id)} aria-current={c.id === current ? 'page' : undefined}><Icon name={c.icon} /><span>{t.names[c.id]}</span></a>
+      </>
+    ))}
+    {other && <a class="globe" href={href(other, current)} hreflang={other} lang={other}><Icon name="globe" /><span>{names[other]}</span></a>}
+  </nav>
+</div>

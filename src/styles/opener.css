@@ -1,0 +1,25 @@
+/* Opener pieces wait for their move */
+.arriving [data-move="turn"] .hero :is(.tk, .in svg > g > path),
+.arriving [data-move="cut"] .hero :is(.in, .g > svg),
+.arriving [data-move="fill"] .hero .in,
+.arriving [data-move="line"] .hero .in,
+.arriving [data-move="flip"] .hero .in { visibility: hidden; }
+
+/* On a desktop, each cover fits the window. The drawing gets the height that's left and keeps its proportions. */
+@media (min-width: 900px) {
+  .hero { min-height: 100vh; --head: 64px; --left: calc(100vh - 128px - var(--head)); }
+  :lang(th) .hero { --head: 96px; }
+  .hero > .g > .fit { width: 100%; max-width: max(320px, calc(var(--left) * 884 / 664)); }
+  :is([data-chapter="tools"], [data-chapter="resources"], [data-chapter="license"]) .hero > .g > svg { max-width: max(320px, calc(var(--left) * 1.4932)); }
+  /* Home also holds the name, which is always as wide as the page: 200 high for every 1056 wide */
+  .hm { gap: 32px; }
+  .hm .sub { line-height: 48px !important; }
+  .hm > .g > svg { max-width: max(320px, calc((100vh - 200px - (100vw - 384px) * 200 / 1056) * 2.018)); }
+}
+/* The film's first scene, over everything, when someone arrives. Colors are the film's. */
+#film { display: none; }
+.entering #film { --cell: calc(100vw / var(--cols, 20)); position: fixed; inset: 0; z-index: 100; display: grid; grid-template-columns: repeat(var(--cols, 20), var(--cell)); grid-auto-rows: calc(var(--cell) * 1.25); align-content: start; overflow: hidden; background: #000; cursor: default; user-select: none; }
+#film i { margin: calc(var(--cell) / 24) calc(var(--cell) / 32); display: grid; place-items: center; font: normal 400 calc(var(--cell) * .9)/1 "NK57 Monospace", ui-monospace, monospace; color: #5a5a5a; }
+#film .lit { font-weight: 700; color: #bdbdbd; background: #212121; }
+#film .flip { font-weight: 700; color: #f5f5f5; }
+#film .say { font-weight: 700; color: #000; background: #ff3d00; }

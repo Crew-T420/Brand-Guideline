@@ -1,0 +1,98 @@
+{
+  "name": "License",
+  "heading": "Who made what",
+  "intro": "Most of this is ours. The fonts and icons were made by other people, who let everyone use them. Here’s what you can do with each.",
+  "description": "What belongs to Crew-T, what other people made, and what you can do with each.",
+  "read": "Read the license",
+  "groups": [
+    {
+      "title": "Ours",
+      "lead": "The name, the mark, the patterns, the films, the Design Book, and the words and drawings on this site.",
+      "items": [
+        {
+          "name": "Crew-T",
+          "by": "© 2027 Crew-T",
+          "license": "All rights reserved",
+          "can": [
+            "Use the files as they are to make things for Crew-T.",
+            "Ask the crew first for anything else: selling it, changing the mark, or using it so it looks like we’re behind something we’re not."
+          ]
+        }
+      ]
+    },
+    {
+      "title": "Made by others",
+      "lead": "These are free to use, at work too. What each license asks for is below.",
+      "items": [
+        {
+          "name": "NK57 Monospace",
+          "by": "Raymond Larabie, Typodermic",
+          "license": "CC0 1.0",
+          "url": "https://creativecommons.org/publicdomain/zero/1.0/",
+          "can": [
+            "Use it, change it, share it, sell it. No credit needed.",
+            "The maker’s own words: whatever you want to do with this font, the answer will be yes."
+          ]
+        },
+        {
+          "name": "IBM Plex Sans, IBM Plex Mono",
+          "by": "© 2017 IBM Corp.",
+          "license": "SIL OFL 1.1",
+          "url": "https://openfontlicense.org",
+          "can": [
+            "Use it in anything, and share it along with your work.",
+            "Don’t sell the font by itself. If you share it, its license goes with it.",
+            "If you change it, keep the same license and don’t call it Plex. That name is reserved."
+          ]
+        },
+        {
+          "name": "Anuphan",
+          "by": "© 2019 The Anuphan Project Authors, Cadson Demak",
+          "license": "SIL OFL 1.1",
+          "url": "https://openfontlicense.org",
+          "can": [
+            "Use it in anything, and share it along with your work.",
+            "Don’t sell the font by itself. If you share or change it, it keeps the same license."
+          ]
+        },
+        {
+          "name": "Lucide",
+          "by": "© 2026 Lucide Icons and Contributors",
+          "license": "ISC",
+          "url": "https://lucide.dev/license",
+          "can": [
+            "Use the icons, change them, share them.",
+            "If you share the files, the license text goes with them. It’s at the bottom of this page.",
+            "We changed one thing: the line is 1.5px, not 2px. Some icons come from Feather, © 2013 to now, Cole Bemis, under the MIT License."
+          ]
+        }
+      ]
+    }
+  ],
+  "other": {
+    "title": "Other names",
+    "lead": "iOS, Liquid Glass, Android and Material belong to Apple and Google. We mention them to show how our apps fit in with theirs. They didn’t make or approve this."
+  },
+  "full": {
+    "title": "The full text",
+    "lead": "This page is the short version. If it ever disagrees with a license, the license wins.",
+    "texts": [
+      {
+        "of": "Lucide",
+        "title": "Lucide and Feather: ISC and MIT"
+      },
+      {
+        "of": "IBM Plex",
+        "title": "IBM Plex: SIL Open Font License 1.1"
+      },
+      {
+        "of": "Anuphan",
+        "title": "Anuphan: SIL Open Font License 1.1"
+      },
+      {
+        "of": "NK57 Monospace",
+        "title": "NK57 Monospace: CC0 1.0"
+      }
+    ]
+  }
+}

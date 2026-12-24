@@ -1,0 +1,26 @@
+---
+import Page from '../layouts/Page.astro';
+import Opener from './Opener.astro';
+import Icon from './Icon.astro';
+import { chapters, href, label, text } from '../site.js';
+import { fragment } from '../lib/fragment.js';
+const t = text(Astro.currentLocale, 'resources');
+const ui = text(Astro.currentLocale, 'site'), next = chapters.find((c) => c.id === 'license');
+const number = label(chapters.find((c) => c.id === 'resources'));
+const file = (zip) => (zip === 'book' ? ['/files/Crew-T-Design-Book.pdf', 'Crew-T Design Book.pdf'] : [`/files/Crew-T-${zip}.zip`, `Crew-T ${zip}.zip`]);
+---
+<Page id="resources" title={t.name} description={t.description} move="cut">
+  <Opener id="resources" number={number} title={t.name} />
+  <div class="top g text"><h2>{t.heading}</h2><div><p class="lead">{t.intro}</p></div></div>
+  <div class="rl">
+    {t.files.map((f, i) => (
+      <div class="rs" id={`resources-${i + 1}`}>
+        <span class="n">{number}.{i + 1}</span><Fragment set:html={fragment(`resources-${i + 1}.thumb`)} />
+        <div><h2>{f.title}</h2><p>{f.what}</p><p class="mu">{f.when}</p></div>
+        <code>{f.format}</code>
+        {f.link ? <a class="ct-btn" href={f.link}>{f.open}<Icon name="arrow-up-right" size={20} /></a> : <a class="ct-btn" href={file(f.zip)[0]} download={file(f.zip)[1]} aria-label={`${t.download}: ${f.title}`}><Icon name="download" size={20} />{t.download}</a>}
+      </div>
+    ))}
+  </div>
+  <a class="next after" data-theme="orange" href={href(Astro.currentLocale, 'license')}><span class="n">{ui.appendix}</span><span class="g"><span class="big">{label(next)}</span><span class="big nx">{ui.names.license}<Icon name="arrow-right" size={48} /></span></span></a>
+</Page>

@@ -1,0 +1,477 @@
+/* Font faces from the design system. A browser only downloads the ones a page uses. */
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-Bold-Italic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-Black-Italic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-ExtraBold-Italic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-Light-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-Regular-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-SemiBold-Italic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Condensed";
+  src: url("/fonts/NK57-Monospace-Condensed-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-Bold-Italic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-Black-Italic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-ExtraBold-Italic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-Light-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-Regular-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-SemiBold-Italic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Expanded";
+  src: url("/fonts/NK57-Monospace-Expanded-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-Bold-Italic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-Black-Italic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-ExtraBold-Italic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-Light-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-Regular-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-SemiBold-Italic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace";
+  src: url("/fonts/NK57-Monospace-Normal-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-Bold-Italic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-Black-Italic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-ExtraBold-Italic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-Light-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-Regular-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-SemiBold-Italic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Condensed";
+  src: url("/fonts/NK57-Monospace-Semi-Condensed-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-Bold-Italic.otf") format("opentype");
+  font-weight: 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-Bold.otf") format("opentype");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-Black-Italic.otf") format("opentype");
+  font-weight: 900;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-Black.otf") format("opentype");
+  font-weight: 900;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-ExtraBold-Italic.otf") format("opentype");
+  font-weight: 800;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-ExtraBold.otf") format("opentype");
+  font-weight: 800;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-Light-Italic.otf") format("opentype");
+  font-weight: 300;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-Light.otf") format("opentype");
+  font-weight: 300;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-Regular-Italic.otf") format("opentype");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-Regular.otf") format("opentype");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-SemiBold-Italic.otf") format("opentype");
+  font-weight: 600;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "NK57 Monospace Semi-Expanded";
+  src: url("/fonts/NK57-Monospace-Semi-Expanded-SemiBold.otf") format("opentype");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("/fonts/IBMPlexSans-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Sans";
+  src: url("/fonts/IBMPlexSans-Italic-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "Anuphan";
+  src: url("/fonts/Anuphan-Variable.ttf") format("truetype");
+  font-weight: 100 700;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono-Regular.woff2") format("woff2");
+  font-weight: 400;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono-Italic.woff2") format("woff2");
+  font-weight: 400;
+  font-style: italic;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono-Medium.woff2") format("woff2");
+  font-weight: 500;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono-SemiBold.woff2") format("woff2");
+  font-weight: 600;
+  font-style: normal;
+  font-display: swap;
+}
+@font-face {
+  font-family: "IBM Plex Mono";
+  src: url("/fonts/IBMPlexMono-Bold.woff2") format("woff2");
+  font-weight: 700;
+  font-style: normal;
+  font-display: swap;
+}

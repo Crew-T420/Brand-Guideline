@@ -1,0 +1,42 @@
+---
+// Who made what, and what each license lets people do. The full texts come from the file that ships with the downloads.
+import { readFileSync } from 'node:fs';
+import Page from '../layouts/Page.astro';
+import Opener from './Opener.astro';
+import Icon from './Icon.astro';
+import { chapters, label, text } from '../site.js';
+const t = text(Astro.currentLocale, 'license');
+// The files break their lines at a fixed width. Here the paragraphs flow, but headings and list items keep their own line.
+const flow = (words) => words.replace(/^-{5,}\n/gm, '').split(/\n\s*\n/).map((p) => p.trim().split('\n').map((l) => l.trim())
+  .reduce((all, line, i, lines) => all + (i === 0 ? '' : /^([a-z]+\.|\d+[.)]) /.test(line) || !/[a-z]/.test(lines[i - 1]) && /[a-z]/.test(line) ? '\n' : ' ') + line, '')).join('\n\n');
+const full = Object.fromEntries(readFileSync('public/files/LICENSES.md', 'utf8').split('\n## ').slice(1).map((part) => {
+  const end = part.indexOf('\n');
+  return [part.slice(0, end), part.slice(end).trim()];
+}));
+for (const { of } of t.full.texts) if (!full[of]) throw new Error(`No license text for ${of}`);
+---
+<Page id="license" title={t.name} description={t.description} move="cut">
+  <Opener id="license" number={label(chapters.find((c) => c.id === 'license'))} title={t.name} />
+  <div class="top g"><h2>{t.heading}</h2><div><p class="lead">{t.intro}</p></div></div>
+  {t.groups.map((group, i) => (
+    <section class="sec" id={`license-${i + 1}`}>
+      <header><h2>{group.title}</h2></header>
+      <p class="lead">{group.lead}</p>
+      <div class="lic">
+        {group.items.map((item) => (
+          <div>
+            <div><h3>{item.name}</h3><p class="mu">{item.by}</p></div>
+            <ul>{item.can.map((line) => <li>{line}</li>)}</ul>
+            <div class="end"><b>{item.license}</b>{item.url && <a class="ct-btn" href={item.url} aria-label={`${t.read}: ${item.name}, ${item.license}`}>{t.read}<Icon name="arrow-up-right" size={20} /></a>}</div>
+          </div>
+        ))}
+      </div>
+    </section>
+  ))}
+  <section class="sec" id="license-3"><header><h2>{t.other.title}</h2></header><p class="lead">{t.other.lead}</p></section>
+  <section class="sec" id="license-4">
+    <header><h2>{t.full.title}</h2></header>
+    <p class="lead">{t.full.lead}</p>
+    <div class="srcs">{t.full.texts.map((l) => <details><summary><span>{l.title}</span><Icon name="chevron-down" size={20} /></summary><pre class="law" lang="en">{flow(full[l.of])}</pre></details>)}</div>
+  </section>
+</Page>

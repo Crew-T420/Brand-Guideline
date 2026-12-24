@@ -1,0 +1,21 @@
+{
+  "name": "crew-t-brand-guideline",
+  "private": true,
+  "type": "module",
+  "engines": {
+    "node": ">=22.23.4"
+  },
+  "scripts": {
+    "dev": "astro dev",
+    "build": "astro build",
+    "preview": "astro preview",
+    "test": "node --test --test-timeout=120000 tests/*.test.js"
+  },
+  "dependencies": {
+    "astro": "7.5.3"
+  },
+  "devDependencies": {
+    "lucide-static": "1.96.0",
+    "wrangler": "4.177.0"
+  }
+}

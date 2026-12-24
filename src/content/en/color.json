@@ -1,0 +1,419 @@
+{
+  "name": "Color",
+  "intro": "Seven colors, and each one has a job. Learn the jobs and you won’t need to guess.",
+  "description": "Seven colors, and each one has a job. Learn the jobs and you won’t need to guess.",
+  "sections": {
+    "color-1": {
+      "title": "Seven colors",
+      "lead": "Black, paper, orange and cobalt are for backgrounds and words. Hazard, alarm and acid are signals. Click a color to copy it.",
+      "why": "Black and orange do most of the talking. Text you have to read sits on black, because bright orange gets tiring quickly. Orange takes the pages with a few big words.",
+      "how": [
+        "Choose a background: black, orange or cobalt.",
+        "Use the word color that goes with it.",
+        "Give acid to the one thing people should notice."
+      ],
+      "detail": [
+        {
+          "term": "How they pair up",
+          "text": "Black with grey words. Orange with black words. Cobalt with paper words. The rest are small and take black words."
+        },
+        {
+          "term": "Why seven",
+          "text": "Three backgrounds, one light color for words, and three signals. An eighth would need a job, and there isn’t one left."
+        },
+        {
+          "term": "Paper is not white",
+          "text": "#f5f5f5 is slightly softer than white, so it doesn’t glare next to cobalt."
+        }
+      ],
+      "do": [
+        "A black page, grey words, one acid button",
+        "An orange cover with three words",
+        "Cobalt for one slide in the middle"
+      ],
+      "dont": [
+        "A long article on orange",
+        "Orange and cobalt side by side, same size",
+        "An acid background"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Orange and cobalt don’t share a page as equals. Pick one of them.",
+      "slots": {
+        "copy-black-000000": "Copy Black, #000000",
+        "black": "Black",
+        "the-main-background-anything-people-read": "The main background. Anything people read for a while goes here. It’s also the word color on everything bright.",
+        "copy-paper-f5f5f5": "Copy Paper, #f5f5f5",
+        "paper": "Paper",
+        "off-white-for-words-and-the": "Off-white. For words and the logo on cobalt. Rarely a whole page.",
+        "copy-orange-ff3d00": "Copy Orange, #ff3d00",
+        "orange": "Orange",
+        "the-loud-background-for-covers-posters": "The loud background. For covers, posters and stories with a few big words.",
+        "copy-cobalt-0762c8": "Copy Cobalt, #0762c8",
+        "cobalt": "Cobalt",
+        "the-other-bright-background-for-a": "The other bright background, for a change of pace. One page in ten.",
+        "copy-hazard-ffd100": "Copy Hazard, #ffd100",
+        "hazard": "Hazard",
+        "means-check-also-the-stripes": "Means CHECK. Also the stripes.",
+        "copy-alarm-ff0727": "Copy Alarm, #ff0727",
+        "alarm": "Alarm",
+        "means-danger-nothing-else": "Means DANGER. Nothing else.",
+        "copy-acid-b0f700": "Copy Acid, #b0f700",
+        "acid": "Acid",
+        "means-look-here-once-on-a": "Means “look here”. Once on a page."
+      }
+    },
+    "color-2": {
+      "title": "The values",
+      "lead": "The same seven colors as numbers, for code and for design apps. Hex is the source. The others are worked out from it.",
+      "why": "Every color has a name in code too, such as --orange. If you use the name, you can’t mistype the number, and one edit updates everything.",
+      "how": [
+        "In a design app, copy the hex.",
+        "In code, use the token name.",
+        "In print, match orange and acid as spot inks."
+      ],
+      "detail": [
+        {
+          "term": "Hex",
+          "text": "Six characters after a #. Works in every design app and in code."
+        },
+        {
+          "term": "RGB and HSL",
+          "text": "For apps that ask for numbers. HSL reads as color, strength, lightness."
+        },
+        {
+          "term": "OKLCH",
+          "text": "A newer way to write color, where the same lightness number looks equally light. Useful for charts."
+        },
+        {
+          "term": "Token",
+          "text": "A name that stands for the value, such as --orange. Change it once, and it changes everywhere."
+        }
+      ],
+      "do": [
+        "color: var(--orange)",
+        "#ff3d00 in a design app",
+        "A printed proof before a big order"
+      ],
+      "dont": [
+        "color: #ff4000, because it’s close",
+        "A color picked from a screenshot",
+        "Orange at 60% to make it softer"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "There are no print values yet. Normal four-color printing dulls orange and acid, so ask for a proof first.",
+      "slots": {
+        "name": "Name",
+        "hex": "Hex",
+        "rgb": "RGB",
+        "hsl": "HSL",
+        "oklch": "OKLCH",
+        "token": "Token",
+        "words-on-it": "Words on it",
+        "black": "Black",
+        "black-2": "--black",
+        "grey": "grey",
+        "paper": "Paper",
+        "paper-2": "--paper",
+        "black-3": "black",
+        "orange": "Orange",
+        "orange-2": "--orange",
+        "cobalt": "Cobalt",
+        "cobalt-2": "--cobalt",
+        "paper-3": "paper",
+        "hazard": "Hazard",
+        "hazard-2": "--hazard",
+        "alarm": "Alarm",
+        "alarm-2": "--alarm",
+        "acid": "Acid",
+        "acid-2": "--acid",
+        "click-a-value-to-copy-it": "Click a value to copy it."
+      }
+    },
+    "color-3": {
+      "title": "Three grounds",
+      "lead": "A ground is the background a whole page sits on. We have three, and each brings its own set: words, quieter words, the dark area behind data, and one accent.",
+      "why": "If the set travels with the ground, nobody has to work out colors again. Change the ground, and the text and buttons follow.",
+      "how": [
+        "Use black for screens and long reading.",
+        "Use orange for covers, posters and stories.",
+        "Use cobalt for a break. One page in ten is enough."
+      ],
+      "detail": [
+        {
+          "term": "Ink",
+          "text": "The main word color on that ground."
+        },
+        {
+          "term": "Muted ink",
+          "text": "For labels and captions. Still at least 5.1 to 1, so it’s quiet but readable."
+        },
+        {
+          "term": "Data well",
+          "text": "The dark area behind charts and meters. On orange and cobalt it’s solid black, so the signal colors look the same everywhere."
+        },
+        {
+          "term": "Accent",
+          "text": "Acid, on all three."
+        }
+      ],
+      "do": [
+        "Grey text on black",
+        "Black text on orange",
+        "One ground for the whole page"
+      ],
+      "dont": [
+        "White text on black",
+        "A gradient from orange to cobalt",
+        "A new ground for every section"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Text on black is grey, not white. White on black glares, and grey reads calmer.",
+      "slots": {
+        "three-grounds-drawing-from-the-design": "Three grounds: drawing from the Design Book",
+        "black": "Black",
+        "default-for-screens-and-anything-read": "Default for screens and anything read for a long time.",
+        "ink-soft-grey": "Ink, soft grey",
+        "muted-ink": "Muted ink",
+        "data-well": "Data well",
+        "accent": "Accent",
+        "acid": "acid",
+        "run": "Run",
+        "details": "Details",
+        "orange": "Orange",
+        "the-lead-ground-covers-openers-posters": "The lead ground. Covers, openers, posters, stories.",
+        "ink-black": "Ink, black",
+        "cobalt": "Cobalt",
+        "a-break-from-the-other-two": "A break from the other two. One in ten pages is enough.",
+        "ink-paper": "Ink, paper"
+      }
+    },
+    "color-4": {
+      "title": "What reads on what",
+      "lead": "Every text color on every background, with its contrast. “Text” works at any size. “Large” is for titles from 24px, icons and the mark. “No” means no.",
+      "why": "Contrast is how far apart two colors are in brightness. The common web standard, WCAG 2, asks for 4.5 to 1 for normal text and 3 to 1 for large text. Below that, people with weaker eyesight or a cheap screen lose the words.",
+      "how": [
+        "Find your background in the grid.",
+        "Find the text color you want on it.",
+        "Check the word under the number before you use the pair."
+      ],
+      "detail": [
+        {
+          "term": "Text, 4.5 or more",
+          "text": "Any size, any weight."
+        },
+        {
+          "term": "Large, 3 or more",
+          "text": "Titles from 24px, icons, and the mark."
+        },
+        {
+          "term": "No, under 3",
+          "text": "Not for words, and not for anything people need to notice."
+        },
+        {
+          "term": "Not only eyesight",
+          "text": "Sunlight, a dim phone and a cheap projector all lower contrast too."
+        }
+      ],
+      "do": [
+        "Grey on black: 11.2",
+        "Black on acid: 16.2",
+        "Paper on orange, for a big title only: 3.3"
+      ],
+      "dont": [
+        "Grey on orange: 1.7",
+        "Black on cobalt for small text: 3.6",
+        "Acid on paper: 1.2"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Black on cobalt looks fine on a good screen and fails on most others. Use paper.",
+      "replies": {
+        "any": "{ratio} to 1. Works at any size.",
+        "large": "{ratio} to 1. Fine for titles from 24px. Too weak for the small line.",
+        "no": "{ratio} to 1. Don’t use this pair for words."
+      },
+      "slots": {
+        "what-reads-on-what-drawing-from": "What reads on what: drawing from the Design Book",
+        "black": "Black",
+        "same": "same",
+        "text": "text",
+        "large": "large",
+        "grey": "Grey",
+        "no": "no",
+        "paper": "Paper",
+        "orange": "Orange",
+        "acid": "Acid",
+        "try-it-can-you-read-it": "Try it: can you read it?",
+        "sample-title-editable": "Sample title, editable",
+        "tank-at-70": "Tank at 70%",
+        "small-text-sits-here-at-15px": "Small text sits here, at 15px. If this line is hard to read, so is every label on your page.",
+        "background": "Background",
+        "cobalt": "Cobalt",
+        "hazard": "Hazard",
+        "alarm": "Alarm",
+        "words": "Words"
+      }
+    },
+    "color-5": {
+      "title": "Signals",
+      "lead": "Three colors are reserved for how things are going: acid for OK, hazard for CHECK, alarm for DANGER. When there’s no data, there’s no color.",
+      "why": "Color gets you there faster, but the word carries the meaning. About one man in twelve has some red-green color blindness, and the word is for him too.",
+      "how": [
+        "Write the word first: OK, CHECK, DANGER or OFFLINE.",
+        "Add the color that belongs to it.",
+        "On a heat map, print Low and High beside the scale."
+      ],
+      "detail": [
+        {
+          "term": "OK",
+          "text": "Acid. Everything is fine. In a long list, write it as plain text and stamp only the exceptions."
+        },
+        {
+          "term": "CHECK",
+          "text": "Hazard. Someone should look today."
+        },
+        {
+          "term": "DANGER",
+          "text": "Alarm. Stop and deal with it now."
+        },
+        {
+          "term": "OFFLINE",
+          "text": "No color, because we don’t know. That’s different from OK."
+        }
+      ],
+      "do": [
+        "A yellow stamp that says CHECK",
+        "OFFLINE in plain glass when nothing was measured",
+        "Low and High beside the heat colors"
+      ],
+      "dont": [
+        "A red dot with no word",
+        "A yellow button that isn’t a warning",
+        "OK in green, because that’s usual"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Don’t use hazard or alarm because they look good. If everything is yellow, nobody checks anything.",
+      "slots": {
+        "signals-drawing-from-the-design-book": "Signals: drawing from the Design Book",
+        "running-nobody-has-to-do-anything": "Running. Nobody has to do anything.",
+        "someone-should-look-today": "Someone should look, today.",
+        "stop-and-deal-with-it-now": "Stop and deal with it now.",
+        "no-data-we-dont-know-so": "No data. We don’t know, so we say so.",
+        "the-same-colors-in-order-of": "The same colors, in order of heat, for grids and maps. Always print Low and High.",
+        "1-low": "1 Low",
+        "4-high": "4 High"
+      }
+    },
+    "color-6": {
+      "title": "How much of each",
+      "lead": "Picture a page as a hundred tiles. About eighty are background, fifteen are words and lines, four are panels, and one is acid.",
+      "why": "Acid only works because everything around it is quiet. If two things on a page are acid, neither of them is the important one.",
+      "how": [
+        "Blur your eyes and look at the page.",
+        "Count the acid things. The answer should be one.",
+        "If the page feels loud, add background before you remove color."
+      ],
+      "detail": [
+        {
+          "term": "80 of background",
+          "text": "Mostly empty. This is what makes the rest easy to find."
+        },
+        {
+          "term": "15 of ink",
+          "text": "Words, thin lines and the mark."
+        },
+        {
+          "term": "4 of panel",
+          "text": "The faint glass behind a group of things."
+        },
+        {
+          "term": "1 of acid",
+          "text": "The button to press, or the number to see."
+        }
+      ],
+      "do": [
+        "One acid button on a quiet page",
+        "A lot of empty black",
+        "Acid on the one bar the chart is about"
+      ],
+      "dont": [
+        "An acid button, badge and headline together",
+        "Acid as a background color",
+        "Filling space because it’s there"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Hazard and alarm aren’t in the count. They only show up when something goes wrong.",
+      "replies": {
+        "none": "Nothing stands out yet. Click one tile.",
+        "one": "One. You know exactly where to look.",
+        "few": "{n} things. Which one is the important one?",
+        "many": "{n} things. Now none of them is important."
+      },
+      "slots": {
+        "how-much-of-each-drawing-from": "How much of each: drawing from the Design Book",
+        "try-it-how-many-things-can": "Try it: how many things can be acid?",
+        "tile-1": "Tile 1",
+        "tile-2": "Tile 2",
+        "tile-3": "Tile 3",
+        "tile-4": "Tile 4",
+        "tile-5": "Tile 5",
+        "tile-6": "Tile 6",
+        "tile-7": "Tile 7",
+        "tile-8": "Tile 8",
+        "tile-9": "Tile 9",
+        "tile-10": "Tile 10",
+        "tile-11": "Tile 11",
+        "tile-12": "Tile 12",
+        "tile-13": "Tile 13",
+        "tile-14": "Tile 14",
+        "tile-15": "Tile 15",
+        "tile-16": "Tile 16",
+        "tile-17": "Tile 17",
+        "tile-18": "Tile 18",
+        "tile-19": "Tile 19",
+        "tile-20": "Tile 20",
+        "tile-21": "Tile 21",
+        "tile-22": "Tile 22",
+        "tile-23": "Tile 23",
+        "tile-24": "Tile 24",
+        "tile-25": "Tile 25",
+        "tile-26": "Tile 26",
+        "tile-27": "Tile 27",
+        "tile-28": "Tile 28",
+        "tile-29": "Tile 29",
+        "tile-30": "Tile 30",
+        "tile-31": "Tile 31",
+        "tile-32": "Tile 32",
+        "tile-33": "Tile 33",
+        "tile-34": "Tile 34",
+        "tile-35": "Tile 35",
+        "tile-36": "Tile 36",
+        "tile-37": "Tile 37",
+        "tile-38": "Tile 38",
+        "tile-39": "Tile 39",
+        "tile-40": "Tile 40",
+        "tile-41": "Tile 41",
+        "tile-42": "Tile 42",
+        "tile-43": "Tile 43",
+        "tile-44": "Tile 44",
+        "tile-45": "Tile 45",
+        "tile-46": "Tile 46",
+        "tile-47": "Tile 47",
+        "tile-48": "Tile 48",
+        "tile-49": "Tile 49",
+        "tile-50": "Tile 50",
+        "tile-51": "Tile 51",
+        "tile-52": "Tile 52",
+        "tile-53": "Tile 53",
+        "tile-54": "Tile 54",
+        "tile-55": "Tile 55",
+        "tile-56": "Tile 56",
+        "tile-57": "Tile 57",
+        "tile-58": "Tile 58",
+        "tile-59": "Tile 59",
+        "tile-60": "Tile 60",
+        "click-tiles-to-make-them-acid": "Click tiles to make them acid. Then look away, look back, and see where your eye goes first.",
+        "clear": "Clear"
+      }
+    }
+  }
+}

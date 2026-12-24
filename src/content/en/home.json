@@ -1,0 +1,39 @@
+{
+  "subtitle": "Brand Guideline",
+  "start": "Start here",
+  "lead": "This is how Crew-T looks, sounds and moves. Every element has its own section: what it is, why it’s like that, how to use it, what to do and what not to do. The ones marked “Try it” let you test the rule yourself.",
+  "description": "This is how Crew-T looks, sounds and moves.",
+  "intro": [
+    {
+      "bold": "New here?",
+      "text": "Read Story and Logo first. They take about five minutes, and the other chapters build on them."
+    },
+    {
+      "bold": "Making something today?",
+      "text": "Go to Resources for the files, then check your work against 9.6, Before it ships."
+    },
+    {
+      "bold": "What the stamps mean:",
+      "text": "CHECK is something people often get wrong. DANGER can hurt someone or mislead them."
+    },
+    {
+      "bold": "Found a rule that doesn’t work?",
+      "text": "Tell the crew. A rule nobody can follow is a bug."
+    }
+  ],
+  "contents": "Contents",
+  "about": {
+    "story": "The name, the ideas behind it, and how we talk",
+    "logo": "Which version to use, and how much room it needs",
+    "color": "Seven colors, each with a job",
+    "type": "Four typefaces, and when to use each one",
+    "layout": "Where things go, and how far apart",
+    "graphics": "Icons, dotted photos and patterns",
+    "motion": "How things move, and when they stop",
+    "components": "31 parts for apps, with HTML to copy",
+    "applications": "Slides, stories, a dashboard and an app",
+    "tools": "Make a name, a title or a number that follows the rules",
+    "resources": "Every file, ready to download",
+    "license": "What’s ours, what isn’t, and what you can do with it"
+  }
+}

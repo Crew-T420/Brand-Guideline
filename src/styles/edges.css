@@ -1,0 +1,56 @@
+/* Screens with something in the way: the island, round corners, the home bar, and the strip on a folded iPhone Duo.
+   Color runs to the edge of the glass. Words and buttons don't. */
+:root { --in-t: env(safe-area-inset-top, 0px); --in-r: env(safe-area-inset-right, 0px); --in-b: env(safe-area-inset-bottom, 0px); --in-l: env(safe-area-inset-left, 0px); }
+
+@media (min-width: 900px) {
+  .side { left: calc(24px + var(--in-l)); top: max(24px, var(--in-t)); bottom: max(24px, var(--in-b)); }
+  main { margin-left: calc(288px + var(--in-l)); }
+  .cutter { left: calc(288px + var(--in-l)); }
+  .top, .sec, footer, .rl { margin-right: max(48px, calc(16px + var(--in-r))); }
+  .hero, .next { padding-right: max(48px, calc(16px + var(--in-r))); }
+}
+@media (min-width: 900px) and (max-width: 1180px) {
+  main { margin-left: calc(120px + var(--in-l)); }
+  .cutter { left: calc(120px + var(--in-l)); }
+}
+@media (max-width: 899px) {
+  .top, .sec, footer, .rl { margin-left: calc(16px + var(--in-l)); margin-right: calc(16px + var(--in-r)); }
+  .hero, .next { padding-left: calc(16px + var(--in-l)); padding-right: calc(16px + var(--in-r)); }
+  .hero { padding-top: calc(24px + var(--in-t)); }
+  main { margin-bottom: calc(88px + var(--in-b)); }
+  /* The bar already floats 8px up, so the home bar only needs the rest */
+  body > .ct-appbar { bottom: max(0px, calc(var(--in-b) - 8px)); left: var(--in-l); right: var(--in-r); width: calc(100% - 16px - var(--in-l) - var(--in-r)); }
+  body > .chapters:not([hidden]) { bottom: calc(88px + max(0px, var(--in-b) - 8px)); max-height: calc(100dvh - 104px - var(--in-b) - var(--in-t)); }
+}
+
+/* Nearly square screens, like an unfolded phone: height is short and width is not, so the bar stands on the right.
+   Color still runs under it. scripts/bar.js has the same numbers. */
+@media (min-width: 440px) and (max-width: 899px) and (min-aspect-ratio: 7/10) and (max-aspect-ratio: 3/2) {
+  html:not(.strip) {
+    main { margin-bottom: 24px; }
+    .top, .sec, footer, .rl { margin-right: calc(84px + var(--in-r)); }
+    .hero, .next { padding-right: calc(84px + var(--in-r)); }
+    .hm { min-height: 100svh; }
+    #say { bottom: 24px; }
+    body > .ct-appbar { top: 0; bottom: 0; left: auto; right: calc(8px + var(--in-r)); width: 60px; height: 156px; margin: auto 0; flex-direction: column; border-radius: 30px; transition: none; }
+    body > .ct-appbar a { flex: none; width: 44px; height: 44px; gap: 0; border-radius: 22px; transition: none; }
+    body > .ct-appbar small { height: 0; }
+    body > .chapters:not([hidden]) { left: auto; right: calc(76px + var(--in-r)); bottom: calc(8px + var(--in-b)); width: min(320px, 100vw - 92px); max-height: calc(100dvh - 16px - var(--in-b) - var(--in-t)); }
+  }
+}
+
+/* The folded iPhone Duo. Safari cuts off anything fixed or sticky at the strip, but shows what scrolls with the page.
+   So color is made wider than the page, and the bar is an ordinary block that scripts/bar.js holds in place,
+   in the gap between Safari's own buttons. */
+.strip { touch-action: pan-y pinch-zoom; }
+.strip :is(.scroll, .stage, .sca p) { touch-action: pan-x pan-y pinch-zoom; overscroll-behavior-x: contain; }
+.strip body { overflow-x: visible; }
+.strip :is(.hero, .next) { margin-right: calc(-1 * var(--strip)); padding-right: calc(16px + var(--strip)); }
+.strip .hm { min-height: 100svh; }
+.strip main { margin-bottom: 24px; }
+.strip #say { bottom: 24px; }
+.strip body > .ct-appbar { position: absolute; top: 334px; bottom: auto; left: calc(100% + 6px); right: auto; width: 60px; height: 156px; margin: 0; flex-direction: column; border-radius: 30px; transition: none; will-change: transform; }
+.strip body > .ct-appbar a { flex: none; width: 44px; height: 44px; gap: 0; border-radius: 22px; transition: none; }
+.strip body > .ct-appbar small { height: 0; }
+.strip body > .chapters:not([hidden]) { bottom: 8px; max-height: calc(100dvh - 16px); }
+.strip .cutter, .strip.entering #film { position: absolute; inset: var(--at, 0px) auto auto 0; width: calc(100% + var(--strip)); height: 125vh; }

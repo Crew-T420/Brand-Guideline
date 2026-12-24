@@ -1,0 +1,66 @@
+{
+  "name": "Resources",
+  "heading": "Take what you need",
+  "intro": "These are the finished files. Use them as they are, so you never have to redraw anything. Each download is one file, with the licenses inside where there are any.",
+  "description": "These are the finished files. Use them as they are, so you never have to redraw anything. Each download is one file, with the licenses inside where there are any.",
+  "download": "Download",
+  "files": [
+    {
+      "zip": "logo",
+      "title": "Logo",
+      "what": "Mark in black, mark in off-white, the avatar tile and the construction drawing.",
+      "when": "For anything with our name on it. If you only take one file, take the black mark.",
+      "format": "SVG"
+    },
+    {
+      "zip": "colors",
+      "title": "Colors",
+      "what": "All seven colors, plus the text sizes and spacing, as named values.",
+      "when": "For code. Designers can copy the hex values from the Color chapter instead.",
+      "format": "CSS, JSON"
+    },
+    {
+      "zip": "fonts",
+      "title": "Fonts",
+      "what": "NK57 Monospace, IBM Plex Sans, IBM Plex Mono and Anuphan, with their licenses.",
+      "when": "Install these before you open any Crew-T file, or the text will move.",
+      "format": "OTF, TTF"
+    },
+    {
+      "link": "https://lucide.dev/icons/",
+      "open": "Open Lucide",
+      "title": "Icons",
+      "what": "Line icons from Lucide, a free set. Set the line to 1.5px.",
+      "when": "For buttons and menus. In Graphic elements you can copy them with our line already set.",
+      "format": "SVG"
+    },
+    {
+      "zip": "patterns",
+      "title": "Patterns",
+      "what": "Dial, static, halftone and meter, each on black, orange and cobalt.",
+      "when": "For covers, posters and slides. They’re 1600 by 1000 and scale to any size.",
+      "format": "SVG"
+    },
+    {
+      "zip": "motion",
+      "title": "Motion",
+      "what": "The 3-second logo intro and the 15-second film. Both are silent.",
+      "when": "Put the intro at the start of a video. Use the film as an example, or as it is.",
+      "format": "MP4"
+    },
+    {
+      "zip": "components",
+      "title": "Components",
+      "what": "The HTML for 31 parts, and the CSS they need.",
+      "when": "For building an app or a dashboard. Open a part in your browser to see it.",
+      "format": "HTML, CSS"
+    },
+    {
+      "zip": "book",
+      "title": "Design Book",
+      "what": "Every rule and drawing on 70 pages.",
+      "when": "For reading offline or sending to a printer.",
+      "format": "PDF"
+    }
+  ]
+}

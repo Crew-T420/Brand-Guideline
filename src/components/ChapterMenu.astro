@@ -1,0 +1,17 @@
+---
+// The phone's list of chapters. It opens above the tab bar, so nobody has to go Home to change chapter (scripts/menu.js).
+// On Home the tab goes to the list on the page instead, and without JavaScript it always does.
+import Icon from './Icon.astro';
+import { chapters, text, href } from '../site.js';
+const { current } = Astro.props;
+const locale = Astro.currentLocale;
+const t = text(locale, 'site');
+---
+<nav class="ct-rail ct-rail--open chapters" id="chapters" aria-label={t.menu} hidden>
+  {chapters.map((c) => (
+    <>
+      {c.id === 'tools' && <hr />}
+      <a href={href(locale, c.id)} aria-current={c.id === current ? 'page' : undefined}><Icon name={c.icon} /><span>{t.names[c.id]}</span></a>
+    </>
+  ))}
+</nav>

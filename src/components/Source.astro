@@ -1,0 +1,5 @@
+---
+// Prints its content as HTML code.
+const html = (await Astro.slots.render('default')).trim();
+---
+{html}

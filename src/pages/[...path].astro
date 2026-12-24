@@ -1,0 +1,14 @@
+---
+// Every page, in every language that has its text.
+import Home from '../components/Home.astro';
+import Chapter from '../components/Chapter.astro';
+import Tools from '../components/Tools.astro';
+import Resources from '../components/Resources.astro';
+import License from '../components/License.astro';
+import { chapters, locales, has } from '../site.js';
+export const getStaticPaths = () => locales.flatMap((locale) => ['home', ...chapters.map((c) => c.id)]
+  .filter((id) => has(locale, id))
+  .map((id) => ({ params: { path: [locale === 'en' ? '' : locale, id === 'home' ? '' : id].filter(Boolean).join('/') || undefined }, props: { id } })));
+const { id } = Astro.props;
+---
+{id === 'home' ? <Home /> : id === 'tools' ? <Tools /> : id === 'resources' ? <Resources /> : id === 'license' ? <License /> : <Chapter id={id} />}

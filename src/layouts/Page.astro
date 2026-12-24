@@ -1,0 +1,103 @@
+---
+// The frame every page shares: menu, bars, footer, head.
+import '../styles/fonts.css';
+import '../styles/tokens.css';
+import '../styles/parts.css';
+import '../styles/page.css';
+import '../styles/links.css';
+import '../styles/phone.css';
+import '../styles/edges.css';
+import '../styles/opener.css';
+import '../styles/working.css';
+import '../styles/thai.css';
+import SideRail from '../components/SideRail.astro';
+import AppTabBar from '../components/AppTabBar.astro';
+import ChapterMenu from '../components/ChapterMenu.astro';
+import Icon from '../components/Icon.astro';
+import { chapters, text, href, twins, site } from '../site.js';
+const { id, title, description, move = 'none', share = true } = Astro.props;
+const locale = Astro.currentLocale;
+const ui = text(locale, 'site');
+const langs = share ? twins(id) : [];
+const full = id === 'home' ? ui.title : `${title} - ${ui.title}`;
+// Home has one picture for both languages
+const home = id === 'home', picture = `${site}/share/${home ? 'home' : `${locale}-${id}`}.png`;
+---
+<!doctype html>
+<html lang={locale}>
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width,initial-scale=1,viewport-fit=cover" />
+    <title>{full}</title>
+    <meta name="description" content={description} />
+    <link rel="icon" href="/favicon.svg" type="image/svg+xml" />
+    {share && (
+      <>
+        <link rel="canonical" href={site + href(locale, id)} />
+        {langs.length > 1 && langs.map((l) => <link rel="alternate" hreflang={l} href={site + href(l, id)} />)}
+        {langs.length > 1 && <link rel="alternate" hreflang="x-default" href={site + href('en', id)} />}
+        <meta property="og:type" content="website" />
+        <meta property="og:title" content={full} />
+        <meta property="og:description" content={description} />
+        <meta property="og:url" content={site + href(locale, id)} />
+        <meta property="og:image" content={picture} />
+        <meta property="og:image:width" content={home ? 1280 : 1200} />
+        <meta property="og:image:height" content={home ? 640 : 630} />
+        <meta property="og:image:alt" content={full} />
+        <meta name="twitter:card" content="summary_large_image" />
+      </>
+    )}
+    <slot name="head" />
+    {/* The folded iPhone Duo keeps a strip on the right for the clock and Safari's buttons, and gives the page the rest. See styles/edges.css. */}
+    <script is:inline>
+      {
+        const root = document.documentElement;
+        const look = () => {
+          const strip = screen.width - innerWidth;
+          const on = /iPhone/.test(navigator.userAgent) && !/CriOS|FxiOS|EdgiOS|OPiOS|DuckDuckGo/.test(navigator.userAgent) && innerWidth < innerHeight && screen.width / screen.height > 0.6 && strip > 60 && strip < 120 && 'ScrollTimeline' in window;
+          root.classList.toggle('strip', on);
+          on ? root.style.setProperty('--strip', `${strip}px`) : root.style.removeProperty('--strip');
+        };
+        look();
+        addEventListener('resize', look);
+        addEventListener('DOMContentLoaded', look);
+      }
+    </script>
+    {/* The film's first scene plays when someone arrives or refreshes, but not when they come back with the back button. The black cover is up before anything is drawn, and comes down by itself if a script fails, or after 15 seconds. */}
+    <script is:inline>
+      try {
+        if (!matchMedia('(prefers-reduced-motion:reduce)').matches && performance.getEntriesByType('navigation')[0]?.type !== 'back_forward') {
+          const c = document.documentElement.classList;
+          c.add('entering');
+          const lift = () => { if (document.querySelector('#film:empty')) c.remove('entering'); };
+          addEventListener('error', (e) => { if (e.target.tagName === 'SCRIPT') lift(); }, true);
+          setTimeout(lift, 15000);
+        }
+      } catch {}
+    </script>
+    {/* Hides the opener's moving pieces until its move starts, so the finished frame never flashes first. */}
+    <script is:inline>
+      if (!matchMedia('(prefers-reduced-motion:reduce)').matches && !location.hash) {
+        const c = document.documentElement.classList;
+        c.add('arriving');
+        setTimeout(() => c.remove('arriving'), 1500);
+      }
+    </script>
+  </head>
+  <body data-theme="black" data-copied={ui.copied} class:list={{ 'at-home': id === 'home' }}>
+    <div id="film" aria-hidden="true"></div>
+    <SideRail current={id} />
+    <main>
+      <article class="view" id={id === 'home' ? undefined : id} data-chapter={id} data-move={move}>
+        <slot />
+        <footer><span>{ui.title}</span><a class="ct-btn" href="#top"><Icon name="arrow-right" size={20} turn={-90} />{ui.backToTop}</a></footer>
+      </article>
+    </main>
+    <AppTabBar current={id} />
+    <ChapterMenu current={id} />
+    <div id="say" role="status" aria-live="polite" data-blocked={ui.copyBlocked}></div>
+    <script>
+      import '../scripts/main.js';
+    </script>
+  </body>
+</html>

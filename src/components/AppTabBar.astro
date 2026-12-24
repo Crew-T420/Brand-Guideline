@@ -1,0 +1,19 @@
+---
+import Icon from './Icon.astro';
+import { text, href, twins } from '../site.js';
+const { current } = Astro.props;
+const locale = Astro.currentLocale;
+const t = text(locale, 'site');
+const places = [
+  { id: 'home', icon: 'house', label: t.home, to: href(locale) },
+  { id: 'contents', icon: 'book-open', label: t.menu, to: href(locale) + '#contents' },
+];
+const here = current === 'home' ? current : 'contents';
+// The last place switches to the other language
+const other = twins(current).find((l) => l !== locale);
+const names = { en: 'English', th: 'ภาษาไทย' };
+---
+<nav class="ct-appbar" aria-label={t.phoneMenu}>
+  {places.map((p) => <a href={p.to} aria-current={p.id === here ? 'page' : undefined}><span><Icon name={p.icon} /></span><small>{p.label}</small></a>)}
+  {other && <a class="globe" href={href(other, current)} hreflang={other} lang={other}><span><Icon name="globe" /></span><small>{names[other]}</small></a>}
+</nav>

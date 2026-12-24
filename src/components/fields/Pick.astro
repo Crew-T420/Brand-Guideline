@@ -1,0 +1,5 @@
+---
+// One choice out of a few, for the Tools page
+const { name, words, options, now } = Astro.props;
+---
+<div class="ct-field"><span>{words}</span><div class="ct-tabs" role="group" aria-label={words} data-seg={name}>{options.map(([v, l]) => <button type="button" data-v={v} aria-current={v === now ? 'page' : undefined}>{l}</button>)}</div></div>

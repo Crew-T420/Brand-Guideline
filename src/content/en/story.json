@@ -1,0 +1,483 @@
+{
+  "name": "Story",
+  "intro": "Where the name comes from, what we borrowed, and how we talk. Read this one first: the rest of the rules follow from it.",
+  "description": "Where the name comes from, what we borrowed, and how we talk. Read this one first: the rest of the rules follow from it.",
+  "sections": {
+    "story-1": {
+      "title": "The name, taken apart",
+      "lead": "Crew comes from Crew Demo-2, the 2020 test flight that first carried people in SpaceX’s Crew Dragon. T is for Trithep Ausakul, or Tai: supervisor, opportunity giver. The hyphen holds the two together.",
+      "why": "A name with one spelling is easy to find and hard to get wrong. The longer version, Crew-T420 Guys, was a joke about a nice number. It belongs in this story and nowhere else.",
+      "how": [
+        "Write Crew-T: capital C, capital T, one hyphen.",
+        "Keep it on one line. Never let it break at the hyphen.",
+        "Use the same spelling in sentences, file names and titles."
+      ],
+      "detail": [
+        {
+          "term": "Crew",
+          "text": "A crew is a small group where everyone has a job. The flight is where the word came from, and that’s what it still means here."
+        },
+        {
+          "term": "The hyphen",
+          "text": "In NK57 it’s as wide as any letter, so it works like a small bar between two parts. Without it, the name reads as one odd word."
+        },
+        {
+          "term": "Said out loud",
+          "text": "Crew T. The hyphen is silent."
+        }
+      ],
+      "do": [
+        "Crew-T made this.",
+        "crew-t.css, in a file name or a web address",
+        "A non-breaking hyphen, so the name stays whole"
+      ],
+      "dont": [
+        "CREW-T MADE THIS",
+        "The Crew T Team",
+        "Crew- on one line and T on the next"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Crew T, CrewT and CREW-T are all wrong. So is putting 420 back in.",
+      "replies": {
+        "empty": "Type something first.",
+        "right": "That’s it. Capital C, capital T, one hyphen.",
+        "long": "The long version stays in the story.",
+        "other": "That’s someone else.",
+        "dash": "Close, but that’s the wrong line. Use a plain hyphen.",
+        "space": "The hyphen is missing. A space isn’t enough.",
+        "joined": "That’s one word. It needs a hyphen in the middle.",
+        "shout": "No need to shout. Only the C and the T are capitals.",
+        "capitals": "Right parts, wrong capitals. It’s Crew-T.",
+        "extra": "The name is right. Take away the rest: it’s only Crew-T."
+      },
+      "slots": {
+        "the-name-taken-apart-drawing-from": "The name, taken apart: drawing from the Design Book",
+        "from-spacexs-first-crewed-test-flight": "From SpaceX’s first crewed test flight of the Crew Dragon spacecraft, Crew Demo-2, back in 2020.",
+        "the-hyphen-stays-always": "The hyphen stays. Always.",
+        "for-trithep-ausakul-or-tai-supervisor": "For Trithep Ausakul, or Tai: supervisor, opportunity giver.",
+        "crew-t": "Crew T",
+        "crewt": "CrewT",
+        "crew-t-2": "CREW-T",
+        "crew-t420": "Crew-T420",
+        "the-full-form-was-crew-t420": "The full form was Crew-T420 Guys, because 420 is a nice number. It belongs in this story and nowhere else.",
+        "try-it-can-you-spell-it": "Try it: can you spell it?",
+        "write-our-name": "Write our name",
+        "crew-t-3": "crew T",
+        "try-it-the-way-youd-type": "Try it the way you’d type it in a hurry."
+      }
+    },
+    "story-2": {
+      "title": "Three ideas",
+      "lead": "Crew-T is built on three older ideas. Swiss typography gives it structure, digital brutalism gives it attitude, and functional design decides what gets thrown out.",
+      "why": "Each idea fixes a problem in the others. Structure alone gets polite. Bluntness alone gets messy. Asking what each line is for keeps both of them honest.",
+      "how": [
+        "Start with the grid, and set text from the left.",
+        "Make the main thing large and flat. Add no effects.",
+        "Look at every line and box. If it does no job, delete it."
+      ],
+      "detail": [],
+      "do": [
+        "Flat color, straight edges, text from the left",
+        "One big thing and a few small ones",
+        "A line that measures or separates something"
+      ],
+      "dont": [
+        "Shadows, gradients and glows",
+        "Everything the same medium size",
+        "A line that’s there because the page looked empty"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Brutalist doesn’t mean heavy outlines. We left those out: edges are thin, and blocks never touch.",
+      "replies": {
+        "all": "All three. One number, one color, everything lined up.",
+        "none": "This could be anybody’s.",
+        "s": "Without structure, nothing lines up, and your eye doesn’t know where to start.",
+        "b": "Without bluntness, it’s tidy, small and easy to forget.",
+        "f": "Without function, things appear that nobody asked for.",
+        "two": "And that’s only one of the two."
+      },
+      "slots": {
+        "international-typographic-style": "International Typographic Style",
+        "switzerland-1950s": "Switzerland, 1950s",
+        "also-called-swiss-style-designers-there": "Also called Swiss style. Designers there wanted posters and forms that anyone could follow, so they put everything on a grid, used one plain typeface, and let photos and facts speak. Much of what looks like “normal” clean design today comes from them.",
+        "we-kept": "We kept",
+        "the-grid-the-flat-color-text": "The grid, the flat color, text set from the left, and gaps that are measured and not guessed.",
+        "we-left-out": "We left out",
+        "centered-layouts-decorative-lines-and-the": "Centered layouts, decorative lines, and the neutral tone. Swiss style tries to have no personality. We have one.",
+        "see-it-in": "See it in",
+        "5-1-the-page": "5.1 The page",
+        "4-3-the-scale": "4.3 The scale",
+        "t": "T-",
+        "digital-brutalism": "Digital Brutalism",
+        "the-web-2010s": "The web, 2010s",
+        "the-name-comes-from-brutalist-buildings": "The name comes from brutalist buildings, which leave the raw concrete showing. On the web, it meant pages that show what they’re made of: plain type, hard edges, loud color, nothing polished away. It was partly a reaction to every site starting to look the same.",
+        "the-size-the-bluntness-full-strength": "The size, the bluntness, full-strength color, monospace letters and the hard edge of the page.",
+        "thick-black-outlines-boxes-that-touch": "Thick black outlines, boxes that touch, and being hard to use on purpose. Some brutalist sites are a joke on the visitor. Ours aren’t.",
+        "3-3-three-grounds": "3.3 Three grounds",
+        "4-1-four-voices": "4.1 Four voices",
+        "functional-design": "Functional Design",
+        "workshops-and-factories-1900s-on": "Workshops and factories, 1900s on",
+        "the-idea-that-a-things-job": "The idea that a thing’s job should decide its shape. It’s why a gauge has a needle, a scale and nothing else. If you can remove a part and it still works, the part wasn’t needed.",
+        "big-numbers-small-labels-plain-words": "Big numbers, small labels, plain words, and lines that measure or separate something.",
+        "anything-thats-there-to-fill-space": "Anything that’s there to fill space, and anything that explains itself twice.",
+        "8-2-panels-and-metrics": "8.2 Panels and metrics",
+        "9-3-a-dashboard": "9.3 A dashboard",
+        "try-it-take-one-idea-away": "Try it: take one idea away",
+        "output-today": "Output today",
+        "kwh-up-4": "kWh, up 4%",
+        "since-2020": "Since 2020",
+        "quality": "Quality",
+        "trust": "Trust",
+        "structure-swiss": "Structure (Swiss)",
+        "bluntness-brutalism": "Bluntness (Brutalism)",
+        "function-functional": "Function (Functional)",
+        "switch-one-off-and-see-what": "Switch one off and see what breaks."
+      }
+    },
+    "story-3": {
+      "title": "Why it looks like a sign",
+      "lead": "Safety signs are one of the thoughts behind this design. They have to work on a stranger, in a second, from across a room. We took that attitude and dropped the warning.",
+      "why": "A sign has no time to explain itself. One shape, one flat color and big letters are enough. The same limits make a slide or a poster easier to read.",
+      "how": [
+        "Put one idea on one flat color.",
+        "Make the most important words the biggest thing there.",
+        "Step back three meters. If you can’t read it, simplify it."
+      ],
+      "detail": [
+        {
+          "term": "One color",
+          "text": "A sign uses one background, so your eye finds it before it reads it. We do the same with orange."
+        },
+        {
+          "term": "One word",
+          "text": "DANGER is a whole message. Our stamps work the same way: OK, CHECK, DANGER, OFFLINE."
+        },
+        {
+          "term": "Hard edges",
+          "text": "Signs have no soft shadows. Neither do our pages."
+        },
+        {
+          "term": "Where to see it",
+          "text": "Covers, stamps, the hazard bar and the stories in chapter 9."
+        }
+      ],
+      "do": [
+        "Orange, black and three big words",
+        "A ruler or a hazard bar as a small joke",
+        "One shape people can name"
+      ],
+      "dont": [
+        "A real warning sign as decoration",
+        "A page that needs a legend",
+        "Yellow and red together on something harmless"
+      ],
+      "stamp": "DANGER",
+      "watchOut": "The biohazard symbol is a reference and has no meaning here. Don’t put a real safety sign on something that isn’t dangerous.",
+      "replies": {
+        "start": "Not started.",
+        "looking": "Looking…",
+        "ask": "What did it say?",
+        "good": "“Tank 2 is low.” You got it, didn’t you?",
+        "busy": "The same news was in there: Tank 2 was at 15%.",
+        "ourLine1": "Tank 2",
+        "ourLine2": "is low",
+        "busyEyebrow": "Station monitoring platform, December update",
+        "busyTitle": "Real-time insights for modern teams",
+        "busyText": "Our dashboards give you a complete overview of performance across all of your sites. Some tanks may need attention.",
+        "busyFact1": "Output 142,580 kWh",
+        "busyFact2": "Tank 1 at 70%, Tank 2 at 15%, Tank 3 at 45%",
+        "busyFact3": "Three people on shift",
+        "busyButton1": "Learn more",
+        "busyButton2": "Contact us",
+        "busyButton3": "Download"
+      },
+      "slots": {
+        "why-it-looks-like-a-sign": "Why it looks like a sign: drawing from the Design Book",
+        "biohazard-symbol-black-on-yellow": "Biohazard symbol, black on yellow",
+        "danger-plate-reading-danger-biohazard": "Danger plate reading Danger, Biohazard",
+        "construction-drawing-of-the-biohazard-symbol": "Construction drawing of the biohazard symbol with its proportions",
+        "on-the-sign": "On the sign",
+        "in-crew-t": "In Crew-T",
+        "black-on-one-loud-color": "Black on one loud color.",
+        "flat-color-one-ink-on-it": "Flat color, one ink on it.",
+        "one-signal-word-in-capitals": "One signal word, in capitals.",
+        "stamps-the-word-always-carries-the": "Stamps. The word always carries the state.",
+        "a-drawing-with-its-units-marked": "A drawing with its units marked.",
+        "a-logo-you-can-measure-and": "A logo you can measure, and now and then a ruler.",
+        "yellow-and-black-stripes": "Yellow and black stripes.",
+        "the-hazard-bar-in-chapter-8": "The hazard bar, in chapter 8.",
+        "try-it-the-one-second-test": "Try it: the one-second test",
+        "press-a-button-you-get-one": "Press a button. You get one second.",
+        "then-ask-yourself-what-it-said": "Then ask yourself what it said.",
+        "look-at": "Look at",
+        "our-version": "Our version",
+        "a-busy-version": "A busy version"
+      }
+    },
+    "story-4": {
+      "title": "The voice",
+      "lead": "The voice is who’s talking. Ours is dry, internet-fluent and a little dangerous, like a group chat reading the news. It says the thing, then stops.",
+      "why": "People can tell when a company is performing. Plain facts with a dry edge sound like a person, and they’re quicker to read.",
+      "how": [
+        "Say what happened, with the number: “Tank at 70%. Pump 2 is off.”",
+        "Use lowercase for lines and mottos. Use normal sentences to explain.",
+        "Stop once you’ve said it. Leave out the summary."
+      ],
+      "detail": [],
+      "do": [
+        "Lowercase for a motto, a normal sentence for help",
+        "A footnote asterisk when the line needs a wink",
+        "A list of facts, then one dry line"
+      ],
+      "dont": [
+        "Slang you’d have to explain",
+        "Being funny about somebody’s mistake",
+        "Capital letters for volume"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "No exclamation marks and no emoji. One joke per page at most, and never explain it.",
+      "slots": {
+        "say-it-like-this": "Say it like this",
+        "skip-this": "Skip this",
+        "when-and-why": "When, and why",
+        "tank-at-70-pump-2-is": "Tank at 70%. Pump 2 is off.",
+        "oops-something-went-wrong-with-your": "Oops, something went wrong with your system",
+        "status-say-what-is-true-and": "Status. Say what is true, and where.",
+        "thats-not-a-number": "That’s not a number.",
+        "invalid-input": "Invalid input",
+        "error-say-whats-wrong-so-people": "Error. Say what’s wrong, so people can fix it.",
+        "shift-saved": "Shift saved.",
+        "success-your-shift-has-been-saved": "Success! Your shift has been saved successfully",
+        "done-it-worked-and-thats-all": "Done. It worked, and that’s all anyone wants to know.",
+        "no-shifts": "No shifts.",
+        "nothing-to-see-here-yet-friend": "Nothing to see here yet, friend!",
+        "empty-state-it-a-dry-second": "Empty. State it. A dry second line is allowed.",
+        "abort": "Abort",
+        "click-here-to-cancel-this-operation": "Click here to cancel this operation",
+        "button-one-verb-the-button-already": "Button. One verb. The button already says “click”.",
+        "late-friday-now": "Late. Friday now.",
+        "we-apologize-for-any-inconvenience-caused": "We apologize for any inconvenience caused",
+        "bad-news-the-new-date-is": "Bad news. The new date is the useful part.",
+        "3-people-one-slide": "3 people. One slide.",
+        "a-dynamic-cross-functional-team": "A dynamic, cross-functional team",
+        "about-us-count-things": "About us. Count things.",
+        "stays-critical": "stays critical*",
+        "were-passionate-about-excellence": "We’re passionate about excellence!",
+        "motto-short-and-a-bit-off": "Motto. Short, and a bit off."
+      }
+    },
+    "story-5": {
+      "title": "Tone of voice",
+      "lead": "The tone is how the voice behaves, and it has five rules. They work on a headline, a button and an email.",
+      "why": "A voice is hard to copy from a description. Rules are easier to check. Two people can read the same line and agree on whether it passes.",
+      "how": [
+        "Write the line the way you’d say it.",
+        "Swap adjectives for a number, a name or a verb.",
+        "Read it out loud. If it sounds like an advert, cut again."
+      ],
+      "detail": [],
+      "do": [
+        "“Costs 40 baht. Takes ten minutes.”",
+        "“Fixed. It was the cable.”",
+        "“We don’t know yet. Next update at 15:00.”"
+      ],
+      "dont": [
+        "“Affordable and easy to use”",
+        "“Issues have been addressed”",
+        "“We’re working hard to resolve this!”"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "If nothing is left after you cut the adjectives, there was nothing to say. Leave the line out.",
+      "replies": {
+        "empty": "Type something first.",
+        "marketing": "Marketing words: {words}. Say what it does, with a number.",
+        "emoji": "No emoji. The words have to do the work.",
+        "exclaim": "Take the exclamation mark out. Does it still say something?",
+        "filler": "There’s a filler word in there. Try the line without it.",
+        "long": "That’s long for one line. Split it, or cut the end off.",
+        "start": "You could drop the start: “Built in a weekend” beats “It was built in a weekend”.",
+        "number": "Short, with a number in it. That’s the voice.",
+        "ok": "Nothing to flag. Read it out loud once."
+      },
+      "slots": {
+        "quiet-confidence": "Quiet confidence",
+        "never-boast-if-the-work-is": "Never boast. If the work is good, a plain description is enough. If it isn’t, big words won’t hide it.",
+        "runs-in-40ms": "runs in 40ms",
+        "blazing-fast-performance": "blazing-fast performance",
+        "blazing-fast-is-an-opinion-40ms": "“Blazing-fast” is an opinion. 40ms is something you can check.",
+        "technical-and-exact": "Technical and exact",
+        "use-numbers-names-and-verbs-keep": "Use numbers, names and verbs. Keep adjectives for things you can’t measure.",
+        "three-engineers-sixteen-weeks-one-binary": "Three engineers. Sixteen weeks. One binary.",
+        "a-world-class-team-of-experts": "a world-class team of experts",
+        "the-first-one-tells-you-the": "The first one tells you the size of the team, the time and the result. The second tells you nothing.",
+        "direct-address": "Direct address",
+        "you-is-the-reader-we-is": "“You” is the reader. “We” is the crew. Never “we” for a whole industry, because nobody asked us to speak for it.",
+        "you-run-it-we-fix-it": "You run it. We fix it.",
+        "we-as-an-industry-must-do": "We, as an industry, must do better",
+        "say-who-does-what-and-people": "Say who does what, and people know what to expect.",
+        "drop-articles": "Drop articles",
+        "cut-a-the-and-it-was": "Cut “a”, “the” and “it was” when the line gets tighter and still makes sense.",
+        "built-in-a-weekend": "Built in a weekend",
+        "it-was-built-in-a-single": "It was built in a single weekend",
+        "good-for-headlines-and-labels-in": "Good for headlines and labels. In a longer explanation, keep them, or it reads like a telegram.",
+        "no-marketing-slop": "No marketing slop",
+        "some-words-have-been-used-so": "Some words have been used so much that they mean nothing. We don’t use them, or anything that sounds like them.",
+        "sends-the-report-at-9": "Sends the report at 9",
+        "seamlessly-empowers-your-reporting": "Seamlessly empowers your reporting",
+        "never-unleash-empower-revolutionary-game-changing": "Never: unleash, empower, revolutionary, game-changing, seamlessly, reimagined.",
+        "try-it-does-your-line-sound": "Try it: does your line sound like us?",
+        "your-line": "Your line",
+        "we-empower-teams-with-blazing-fast": "We empower teams with blazing-fast tools!",
+        "or-start-from-one-of-these": "Or start from one of these",
+        "oops-something-went-wrong": "Oops, something went wrong!"
+      }
+    },
+    "story-6": {
+      "title": "Using AI",
+      "lead": "AI is allowed. AI slop is not. Treat it as a fast colleague with no taste: it can draft, measure and draw options, and you do the choosing.",
+      "why": "The tool isn’t the problem. Shipping its first answer is, because the first answer looks like everybody else’s. What makes something ours is the picking, cutting and fixing after that.",
+      "how": [
+        "Give it our parts to start from: the grid, the colors, the words.",
+        "Pick, throw things out and ask again until it’s ours.",
+        "Check every number, name and spelling. Then put your name on it."
+      ],
+      "detail": [],
+      "do": [
+        "Ask for ten options, keep one, then fix it",
+        "Say so when the numbers are made up",
+        "Rewrite its text in our voice"
+      ],
+      "dont": [
+        "Post the first picture it gives you",
+        "Use an AI face as a crew member",
+        "Quote a fact it can’t give a source for"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "No generated people or photos. If nobody in the crew would sign it, don’t send it.",
+      "replies": {
+        "all": "Send it, with your name on it.",
+        "none": "Nothing ticked yet.",
+        "fake": "Made-up people or places. Take a real picture.",
+        "some": "{left} left. It’s a draft until they’re all ticked."
+      },
+      "slots": {
+        "how-we-work-with-it": "How we work with it",
+        "start": "Start",
+        "give-it-our-parts-the-grid": "Give it our parts: the grid, the colors, the fonts, the words. A blank prompt gets a blank idea.",
+        "draft": "Draft",
+        "ask-for-several-options-not-one": "Ask for several options, not one. The first is usually the average of everything it has seen.",
+        "pick": "Pick",
+        "a-person-chooses-and-says-no": "A person chooses, and says no a lot. This is the step that needs taste.",
+        "fix": "Fix",
+        "change-it-until-its-ours-move": "Change it until it’s ours. Move it onto the grid, and rewrite the words.",
+        "check": "Check",
+        "numbers-names-spelling-contrast-if-data": "Numbers, names, spelling, contrast. If data is made up, say so on the page.",
+        "sign": "Sign",
+        "one-name-from-the-crew-who": "One name from the crew, who can explain every line.",
+        "fine": "Fine",
+        "unacceptable": "Unacceptable",
+        "why": "Why",
+        "it-drafts-and-we-decide": "It drafts, and we decide",
+        "we-ship-the-first-output": "We ship the first output",
+        "if-it-took-one-prompt-it": "If it took one prompt, it looks like it.",
+        "it-measures-and-compares": "It measures and compares",
+        "it-tells-us-facts-and-nobody": "It tells us facts, and nobody checks",
+        "it-sounds-sure-either-way-that": "It sounds sure either way. That isn’t a source.",
+        "it-cleans-up-our-own-photo": "It cleans up our own photo",
+        "it-makes-up-people-or-places": "It makes up people or places",
+        "we-have-a-halftone-take-a": "We have a halftone. Take a picture.",
+        "it-shortens-a-line-we-wrote": "It shortens a line we wrote",
+        "it-fills-the-page-with-words": "It fills the page with words",
+        "if-a-line-sounds-finished-and": "If a line sounds finished and says nothing, cut it.",
+        "i-made-this-with-ai": "“I made this, with AI”",
+        "the-ai-did-it": "“The AI did it”",
+        "you-sent-it-you-did-it": "You sent it. You did it.",
+        "try-it-can-you-send-it": "Try it: can you send it?",
+        "a-person-picked-this-from-several": "A person picked this from several options",
+        "its-on-our-grid-in-our": "It’s on our grid, in our colors and fonts",
+        "every-number-name-and-spelling-is": "Every number, name and spelling is checked",
+        "no-made-up-people-places-or": "No made-up people, places or photos",
+        "someone-in-the-crew-would-sign": "Someone in the crew would sign it",
+        "think-of-the-last-thing-you": "Think of the last thing you made with AI. Be honest.",
+        "start-again": "Start again"
+      }
+    },
+    "story-7": {
+      "title": "What we talk about",
+      "lead": "A running list of words we find funny, worrying or both. It fills the static pattern, and it’s the raw material for posts and shirts.",
+      "why": "A list of nouns next to each other makes its own joke. It also dates itself, and that’s fine: the list should sound like the year it was printed.",
+      "how": [
+        "Take a handful of words from the list.",
+        "Set them in one size, with nothing between them.",
+        "End on the name."
+      ],
+      "detail": [],
+      "do": [
+        "tariff, right to repair, brain rot, Crew-T",
+        "Lowercase, in one size",
+        "New words when the news changes"
+      ],
+      "dont": [
+        "tariff (lol)",
+        "A list where every word is bold",
+        "A word that makes fun of a real person"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Don’t add a punchline. If a word stops being funny, replace it.",
+      "replies": {
+        "none": "Pick a few words.",
+        "few": "A bit short. Pick at least three.",
+        "ok": "That’s a post. Don’t explain it.",
+        "many": "Too many. Seven is plenty."
+      },
+      "slots": {
+        "ai": "ai",
+        "agent": "agent",
+        "vibecode": "vibecode",
+        "slop": "slop",
+        "dead-internet-theory": "dead internet theory",
+        "ram": "ram",
+        "super-app": "super app",
+        "enshittification": "enshittification",
+        "chip-smuggling": "chip smuggling",
+        "agi": "agi",
+        "metaverse": "metaverse",
+        "vr": "vr",
+        "cpu": "cpu",
+        "llm": "llm",
+        "passport": "passport",
+        "mcp": "mcp",
+        "smart-glasses": "smart glasses",
+        "stablecoin": "stablecoin",
+        "doomscrolling": "doomscrolling",
+        "rug-pull": "rug pull",
+        "passkey": "passkey",
+        "jailbreak": "jailbreak",
+        "tokenmaxxing": "tokenmaxxing",
+        "robotaxi": "robotaxi",
+        "data-center": "data center",
+        "brain-rot": "brain rot",
+        "tariff": "tariff",
+        "wifi": "wifi",
+        "supercomputer": "supercomputer",
+        "hpc": "hpc",
+        "capex": "capex",
+        "right-to-repair": "right to repair",
+        "backdoor": "backdoor",
+        "roi": "roi",
+        "encryption": "encryption",
+        "antitrust": "antitrust",
+        "ipo": "ipo",
+        "eu": "eu",
+        "attention-economy": "attention economy",
+        "burned": "burned",
+        "ios": "ios",
+        "trade-war": "trade war",
+        "hologram": "hologram",
+        "overclock": "overclock",
+        "pick-for-me": "Pick for me",
+        "clear": "Clear"
+      }
+    }
+  }
+}

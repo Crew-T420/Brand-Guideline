@@ -1,0 +1,50 @@
+/* Thai letters, spaces and colons from Anuphan. NK57's are too wide between Thai words. */
+@font-face { font-family: "Anuphan Thai"; src: url("/fonts/Anuphan-Variable.ttf") format("truetype"); font-weight: 100 700; font-display: swap; unicode-range: U+20, U+3A, U+0E00-0E7F; }
+/* Thai is set in Anuphan, titles included. NK57 has no Thai letters, so numbers and English names stay in NK57. */
+:lang(th) {
+  --font-display: "Anuphan Thai", "NK57 Monospace Expanded", "Anuphan", ui-monospace, monospace;
+  --font-mono: "Anuphan Thai", "NK57 Monospace", "Anuphan", ui-monospace, monospace;
+  --font-mono-sc: "Anuphan Thai", "NK57 Monospace Semi-Condensed", "Anuphan", ui-monospace, monospace;
+  --font-sans: "Anuphan", "IBM Plex Sans", system-ui, sans-serif;
+}
+/* Text that is only in English, or only numbers, keeps the English fonts. src/middleware.js marks it.
+   The text styles repeat tokens.css, because they pick their font where they're declared. */
+:lang(th) :is(:lang(en), [data-figures]) {
+  --font-display: "NK57 Monospace Expanded", "NK57 Monospace", ui-monospace, monospace;
+  --font-mono: "NK57 Monospace", ui-monospace, monospace;
+  --font-mono-sc: "NK57 Monospace Semi-Condensed", "NK57 Monospace", ui-monospace, monospace;
+  --text-display-xl: 700 80px/80px var(--font-display);
+  --text-display-lg: 700 48px/48px var(--font-display);
+  --text-headline: 300 36px/40px var(--font-display);
+  --text-title: 700 24px/32px var(--font-display);
+  --text-statement: 600 64px/64px var(--font-mono);
+  --text-label: 400 14px/20px var(--font-mono);
+  --text-caption: 400 12px/16px var(--font-mono);
+  --text-note: 400 18px/24px var(--font-mono-sc);
+}
+:lang(th) :lang(en) {
+  --font-sans: "IBM Plex Sans", "Anuphan", system-ui, sans-serif;
+  --text-body-lg: 400 20px/30px var(--font-sans);
+  --text-body: 400 18px/28px var(--font-sans);
+  --text-body-sm: 400 15px/22px var(--font-sans);
+}
+/* Line height is 1.7 times the text size. No italics, no added letter spacing. */
+:lang(th) :is(h1, h2, h3, h4, p, li, dt, dd, th, td, small, summary, figcaption, .n, .ct-btn, .ct-field, .ct-choice, .toc a, .sw span, .nx):where(:not(.in *)) { line-height: 1.7; }
+:lang(th):is(.in, .in *):not([data-figures]) { line-height: 1.5 !important; }
+:lang(th):not([data-figures]) { letter-spacing: 0 !important; font-style: normal; }
+/* Labels inside drawings */
+svg text:lang(th):not([data-figures]) { font-family: "Anuphan Thai", "NK57 Monospace", "Anuphan", monospace; }
+.ct-tabs button { white-space: nowrap; }
+.ba .yes span:lang(en):not(html:lang(en) *) { font-family: "NK57 Monospace Expanded", monospace; }
+/* The big letters on the covers sit where they do in English */
+:lang(th) .hero .in > div > div { line-height: 1.2 !important; }
+/* Thai words on an English page. NK57 has no Thai letters, so they come from Anuphan, not from the computer's own font. */
+html:not(:lang(th)) {
+  --font-display: "NK57 Monospace Expanded", "NK57 Monospace", "Anuphan", ui-monospace, monospace;
+  --font-mono: "NK57 Monospace", "Anuphan", ui-monospace, monospace;
+  --font-mono-cd: "NK57 Monospace Condensed", "NK57 Monospace", "Anuphan", ui-monospace, monospace;
+  --font-mono-sc: "NK57 Monospace Semi-Condensed", "NK57 Monospace", "Anuphan", ui-monospace, monospace;
+  --font-mono-se: "NK57 Monospace Semi-Expanded", "NK57 Monospace", "Anuphan", ui-monospace, monospace;
+}
+/* The boxes in 4.4 hold digits and commas only, so they keep their own line height */
+#type-4 .in > div > div:first-child > div > div { line-height: 156px !important; }

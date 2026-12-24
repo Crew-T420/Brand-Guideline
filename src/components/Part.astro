@@ -1,0 +1,39 @@
+---
+// Shows one design system part, live or as code.
+import AppTabBar from './parts/AppTabBar.astro';
+import BarChart from './parts/BarChart.astro';
+import Button from './parts/Button.astro';
+import Checkbox from './parts/Checkbox.astro';
+import DatePicker from './parts/DatePicker.astro';
+import Dialog from './parts/Dialog.astro';
+import DonutChart from './parts/DonutChart.astro';
+import EmptyState from './parts/EmptyState.astro';
+import HazardBar from './parts/HazardBar.astro';
+import HeatGrid from './parts/HeatGrid.astro';
+import Icon from './parts/Icon.astro';
+import LineChart from './parts/LineChart.astro';
+import ListRow from './parts/ListRow.astro';
+import Meter from './parts/Meter.astro';
+import MetricCard from './parts/MetricCard.astro';
+import Panel from './parts/Panel.astro';
+import Radio from './parts/Radio.astro';
+import SearchField from './parts/SearchField.astro';
+import Select from './parts/Select.astro';
+import SideRail from './parts/SideRail.astro';
+import Skeleton from './parts/Skeleton.astro';
+import Slider from './parts/Slider.astro';
+import Sparkline from './parts/Sparkline.astro';
+import Stamp from './parts/Stamp.astro';
+import Switch from './parts/Switch.astro';
+import TabBar from './parts/TabBar.astro';
+import Table from './parts/Table.astro';
+import TextField from './parts/TextField.astro';
+import Timeline from './parts/Timeline.astro';
+import Toast from './parts/Toast.astro';
+import TopBar from './parts/TopBar.astro';
+import Source from './Source.astro';
+const parts = { AppTabBar, BarChart, Button, Checkbox, DatePicker, Dialog, DonutChart, EmptyState, HazardBar, HeatGrid, Icon, LineChart, ListRow, Meter, MetricCard, Panel, Radio, SearchField, Select, SideRail, Skeleton, Slider, Sparkline, Stamp, Switch, TabBar, Table, TextField, Timeline, Toast, TopBar };
+const { name, code } = Astro.props;
+const Found = parts[name];
+---
+{code ? <Source><Found /></Source> : <Found />}

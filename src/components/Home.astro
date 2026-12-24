@@ -1,0 +1,30 @@
+---
+import Page from '../layouts/Page.astro';
+import Icon from './Icon.astro';
+import { chapters, text, href, has, label } from '../site.js';
+import { fragment } from '../lib/fragment.js';
+const locale = Astro.currentLocale;
+const ui = text(locale, 'site');
+const t = text(locale, 'home');
+---
+<Page id="home" title={ui.home} description={t.description} move="turn">
+  {/* First visit: go to the device's language, once. A choice made with the switch is kept. */}
+  {locale === 'en' && has('th', 'home') && (
+    <script is:inline slot="head">
+      try {
+        if (!localStorage.getItem('lang')) {
+          const th = /^th\b/i.test(navigator.language);
+          localStorage.setItem('lang', th ? 'th' : 'en');
+          if (th) location.replace('/th' + location.hash);
+        }
+      } catch {}
+    </script>
+  )}
+  <div class="hero hm" data-theme="orange">
+    <div class="g"><div></div><p class="sub">{t.subtitle}</p></div>
+    <div class="g"><div></div><Fragment set:html={fragment('home.art')} /></div>
+    <h1 class="name" tabindex="-1"><svg viewBox="0 0 1056 200" role="img" aria-label="Crew-T"><text x="-10" y="182" textLength="1076" lengthAdjust="spacingAndGlyphs">Crew-T</text></svg></h1>
+  </div>
+  <div class="top g"><h2>{t.start}</h2><div class="intro"><p class="lead">{t.lead}</p>{t.intro.map((p) => <p><b>{p.bold}</b> {p.text}</p>)}</div></div>
+  <div class="top g ct" id="contents"><h2>{t.contents}</h2><nav class="toc tl" aria-label={t.contents}><ul>{chapters.map((c) => <li><a href={href(locale, c.id)}><span>{label(c)}</span> <b>{ui.names[c.id]} <small>{t.about[c.id]}</small></b><Icon name="arrow-right" /></a></li>)}</ul></nav></div>
+</Page>

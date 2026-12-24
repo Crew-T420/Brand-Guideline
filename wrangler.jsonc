@@ -1,0 +1,6 @@
+{
+  "name": "crew-t-brand-guideline",
+  "compatibility_date": "2026-12-24",
+  "assets": { "directory": "./dist", "not_found_handling": "404-page" },
+  "routes": [{ "pattern": "designs.crew-t.com", "custom_domain": true }]
+}

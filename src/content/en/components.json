@@ -1,0 +1,992 @@
+{
+  "name": "Components",
+  "intro": "Thirty-one parts for apps and dashboards. Each one works on black, orange and cobalt, and you can copy the HTML.",
+  "description": "Thirty-one parts for apps and dashboards. Each one works on black, orange and cobalt, and you can copy the HTML.",
+  "sections": {
+    "components-1": {
+      "title": "Buttons and tabs",
+      "lead": "A button does something. A tab shows something else. Each page gets one acid button, for the thing people came to do.",
+      "why": "If every button shouts, people have to read all of them. One bright button answers the question before it’s asked.",
+      "how": [
+        "Make the main action acid. Leave the rest as glass.",
+        "Name it with a verb: Run, Save, Abort.",
+        "Use tabs for two to five views of the same thing."
+      ],
+      "detail": [],
+      "do": [
+        "One acid Run, one glass Details",
+        "“Abort”, in red",
+        "A tab named with one word"
+      ],
+      "dont": [
+        "Three acid buttons in a row",
+        "“Click here to continue”",
+        "A tab that starts something"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Red is for actions that destroy or stop something, and the button says exactly what. The open tab is filled with ink, never acid.",
+      "parts": {
+        "Button": {
+          "title": "Button: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 40px pill button in sans medium, sentence case, as in the dashboard references.",
+            "**Primary** is `accent` with `on-accent` text and a faint top highlight, once per view for the thing the page is for; the default is a glass pill with a `border-1` hairline; **danger** is `alarm` with `black` text for abort or delete.",
+            "On a phone, use the large size (`ct-btn--lg`, 48px, 16px text), full width when it is the screen's main action.",
+            "Hover tints the glass, brightens the acid button and darkens the red one, with its text in paper.",
+            "Provide a verb in one or two words.",
+            "Focus shows `focus-ring`."
+          ]
+        },
+        "TabBar": {
+          "title": "Tab bar: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A segmented pill: tabs sit in one hairline glass capsule with 3px inner padding, labels in sans medium.",
+            "The current tab is a filled pill in `inverse` with `on-inverse` text; mark it with `aria-current=\"page\"`.",
+            "Provide 2–5 one-word labels or numbers.",
+            "Focus shows `focus-ring`."
+          ]
+        }
+      },
+      "slots": {
+        "buttons-and-tabs-drawing-from-the": "Buttons and tabs: drawing from the Design Book",
+        "details": "Details",
+        "15px-medium-sentence-case": "15px, medium, sentence case",
+        "full-round": "full round",
+        "default": "Default",
+        "run": "Run",
+        "abort": "Abort",
+        "hover": "Hover",
+        "keyboard-focus": "Keyboard focus",
+        "tabs": "Tabs",
+        "overview": "Overview",
+        "log": "Log",
+        "map": "Map"
+      }
+    },
+    "components-2": {
+      "title": "Panels and metrics",
+      "lead": "A panel is a sheet of glass: the background, tinted a little, with a thin edge. A metric card is a panel with one number in it.",
+      "why": "Most dashboards have too many boxes with too much in them. One number per card means you can read it while walking past.",
+      "how": [
+        "Write a small label, then the big number, then a short unit.",
+        "Leave 24px inside, on every side.",
+        "Add a stamp only if the number means trouble."
+      ],
+      "detail": [],
+      "do": [
+        "Output today, 142,580 kWh",
+        "A stamp on the one card that’s wrong",
+        "Four cards in a row, same height"
+      ],
+      "dont": [
+        "A card with a number, a chart and a paragraph",
+        "OK stamps on every card",
+        "142579.88213"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "If a card needs a paragraph to explain it, the number is the wrong one.",
+      "parts": {
+        "Panel": {
+          "title": "Panel: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A glass card: `radius-card`, a `border-1` hairline at about 22% ink, a 7% ink fill and `space-6` padding, with a head row of a `title` at left and a `caption` index (1.4) at right and no rule under it.",
+            "It hugs its content: the same `space-6` above and below, and no fixed height.",
+            "If a row makes it taller, the content is centered so both gaps stay equal.",
+            "The inverse variant fills with `inverse` and sets text in `on-inverse`.",
+            "A data well inside a panel is `well` with `ink` text and `radius-chip`.",
+            "You provide the title, index and content.",
+            "No shadow; never nest a panel in a panel, use a well."
+          ]
+        },
+        "MetricCard": {
+          "title": "Metric card: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A label above one number.",
+            "Label in `label` (sentence case, `ink-muted`); value in `display-lg` (NK57 Expanded Bold) with the unit beside it in IBM Plex Sans 14px `ink-muted`, regular weight, 8px after the value (a margin, not a typed space).",
+            "Every unit follows this one rule (%, °C, MPa, MWe): never set a unit in the display face.",
+            "Padding is `space-6`, and `space-4` between label, value and Stamp; an optional Stamp and a `caption` index under it.",
+            "The card ends `space-6` after its last line: no empty space under the Stamp.",
+            "You provide the label, value, unit and state word.",
+            "One number per card, no color on the number itself; the state is the Stamp.",
+            "Format thousands with commas and keep figures tabular."
+          ]
+        }
+      },
+      "slots": {
+        "panels-and-metrics-drawing-from-the": "Panels and metrics: drawing from the Design Book",
+        "panel": "Panel",
+        "what-this-number-is": "What this number is",
+        "radius-20": "radius 20",
+        "1px-line": "1px line,",
+        "22-ink": "22% ink",
+        "7-ink-fill": "7% ink fill",
+        "yield": "Yield",
+        "kg": "kg",
+        "heart-rate": "Heart rate",
+        "bpm": "bpm",
+        "core": "Core",
+        "c": "°C",
+        "people": "people"
+      }
+    },
+    "components-3": {
+      "title": "Stamps and the hazard bar",
+      "lead": "A stamp says what state something is in: OK, CHECK, DANGER or OFFLINE. The hazard bar is for real danger, or a deliberate joke about it.",
+      "why": "Four words are few enough to remember. A fifth would only blur the line between two of the others.",
+      "how": [
+        "OK: nobody has to do anything.",
+        "CHECK: someone should look today.",
+        "DANGER: stop and deal with it now."
+      ],
+      "detail": [],
+      "do": [
+        "DANGER, for a pump that’s overheating",
+        "CHECK, for a filter that’s due",
+        "One hazard bar, at the top"
+      ],
+      "dont": [
+        "DANGER, for an empty form",
+        "A fifth stamp that says INFO",
+        "Hazard stripes as a border"
+      ],
+      "stamp": "DANGER",
+      "watchOut": "OFFLINE means we have no data. That isn’t the same as OK, so never leave it blank.",
+      "parts": {
+        "Stamp": {
+          "title": "Stamp: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 28px pill state label: a hairline glass pill with a dot and one short word.",
+            "OK is `accent` with `on-accent` text, CHECK is `hazard`, DANGER is `alarm`, CHECK and DANGER with `black` text and no edge; the plain stamp (OFFLINE) is the glass pill with `ink` text.",
+            "The word is the state, the color only supports it, so never use a Stamp without its word.",
+            "Provide one short word."
+          ]
+        },
+        "HazardBar": {
+          "title": "Hazard bar: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 4px `black`-edged bar striped at 45° in `hazard` and `black` (8px bands, a `space-4` pitch), taken from ISO 7010 safety signs, carrying one uppercase label on a solid `hazard` plate.",
+            "Use it only for danger or a stop-and-read notice, one per view, never as decoration.",
+            "You provide a short capitalised phrase; the plate keeps `black` text at 14.4:1."
+          ]
+        }
+      },
+      "slots": {
+        "stamps-and-the-hazard-bar-drawing": "Stamps and the hazard bar: drawing from the Design Book",
+        "dot-8": "dot, 8",
+        "13px-one-word-capitals": "13px, one word, capitals",
+        "fine-use-it-once": "Fine. Use it once.",
+        "look-at-it-today": "Look at it today.",
+        "stop-now": "Stop now.",
+        "no-data-so-glass": "No data, so glass.",
+        "danger-biohazard": "DANGER biohazard",
+        "check-before-use": "CHECK before use"
+      }
+    },
+    "components-4": {
+      "title": "Meters and heat",
+      "lead": "A meter shows how full something is, in twenty blocks of 5%. A heat grid shows when something was busy, with four levels and one empty state.",
+      "why": "Blocks are easier to compare than a smooth bar, because you can count them. The number is still printed, so nobody has to.",
+      "how": [
+        "Put the exact number beside the meter.",
+        "Write Low and High beside the heat grid.",
+        "Use grey for “nobody measured”."
+      ],
+      "detail": [],
+      "do": [
+        "Tank, 70%, fourteen blocks lit",
+        "Grey tiles where nobody measured",
+        "The same scale on every row"
+      ],
+      "dont": [
+        "A meter with no number",
+        "A heat grid with ten shades",
+        "Zero shown as an empty tile"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Grey never means zero. Zero is a measurement, and it gets the lowest color.",
+      "parts": {
+        "Meter": {
+          "title": "Meter: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A row of 20 segments with 3px corners in a `well`: `accent` for the filled share and `line-soft` grey for the rest, with the percentage printed beside the label in `display-lg` scale.",
+            "You provide the value 0–100; the number is always printed, so the bar is never the only carrier.",
+            "Use one per panel for a level or progress.",
+            "Segments are square, 20px tall, 2px apart."
+          ]
+        },
+        "HeatGrid": {
+          "title": "Heat grid: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A grid of 20px tiles with 5px corners, 2px apart, in a `well`, colored by `heat-1` through `heat-4` (alarm); an empty tile is `line-soft` grey.",
+            "Use it for zones, calendars and activity.",
+            "You provide a 0–4 level per tile.",
+            "Always print the legend words Low and High beside the ramp and an index (3.1); the level must never rest on color alone.",
+            "Keep tiles square and never recolor the ramp per theme."
+          ]
+        }
+      },
+      "slots": {
+        "meters-and-heat-drawing-from-the": "Meters and heat: drawing from the Design Book",
+        "tank": "Tank",
+        "70-percent": "70 percent",
+        "coffee": "Coffee",
+        "15-percent": "15 percent",
+        "battery": "Battery",
+        "45-percent": "45 percent",
+        "patience": "Patience",
+        "5-percent": "5 percent",
+        "group-chat-messages-by-hour-example": "Group chat, messages by hour (example data)",
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun",
+        "no-data": "No data",
+        "low": "Low",
+        "high": "High",
+        "segments-in-a-meter-20px-tall": "Segments in a meter. 20px tall, 3px corners, 2px apart.",
+        "levels-of-heat-plus-one-for": "Levels of heat, plus one for no data. 20px tiles, 5px corners, 2px apart.",
+        "words-under-every-heat-grid-low": "Words under every heat grid: Low and High."
+      }
+    },
+    "components-5": {
+      "title": "Tab bar and top bar",
+      "lead": "On a phone, the top bar says where you are and the tab bar says where else you can go.",
+      "why": "The bar sits at the bottom because that’s where thumbs are. The labels never hide, because nobody remembers what an icon meant.",
+      "how": [
+        "Give it three to five places.",
+        "Use one word for each, with an icon above it.",
+        "Fill the place you’re in."
+      ],
+      "detail": [],
+      "do": [
+        "Home, Shifts, Tanks, Alerts",
+        "A back arrow on the left",
+        "The number of new alerts"
+      ],
+      "dont": [
+        "Seven places in the bar",
+        "Icons without words",
+        "Settings hidden behind the logo"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "A badge counts up to 99. After that it’s just “a lot”.",
+      "parts": {
+        "AppTabBar": {
+          "title": "App tab bar: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "The bottom bar of a phone app: 3 to 5 places, each a 24px `Icon` over a 12px sans label.",
+            "It is the SideRail lying down: a 72px glass panel with `radius-card`, floating 8px from the screen’s edges, above the device’s safe area.",
+            "The current place is one 56px block with `radius-chip`, filled with `inverse`, holding both icon and label; mark it with `aria-current=\"page\"`.",
+            "A `ct-badge` counts what is waiting, in `alarm` with black digits, and never above 99.",
+            "Every label stays visible.",
+            "Use TabBar to switch views inside one page, and AppTabBar to move between places.",
+            "You provide the icons, one-word labels and counts."
+          ]
+        },
+        "TopBar": {
+          "title": "Top bar: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "The 60px bar at the top of a screen: one 44px icon button at left, a title in NK57 Expanded Bold 18px, and one action at right.",
+            "Flush left, never centered.",
+            "Back uses `arrow-left`; the first screen uses `menu` or nothing.",
+            "Long titles are cut with an ellipsis, so keep them to two words.",
+            "You provide the title and the action; every icon button needs an `aria-label`."
+          ]
+        }
+      },
+      "slots": {
+        "tab-bar-and-top-bar-drawing": "Tab bar and top bar: drawing from the Design Book",
+        "back": "Back",
+        "tank-2": "Tank 2",
+        "settings": "Settings",
+        "loading": "Loading",
+        "main": "Main",
+        "home": "Home",
+        "shifts": "Shifts",
+        "tanks": "Tanks",
+        "alerts": "Alerts",
+        "44-to-tap": "44 to tap",
+        "fill-56-tall": "fill, 56 tall",
+        "label-12px": "label, 12px",
+        "menu": "Menu",
+        "3-to-5": "3 to 5",
+        "places-in-the-bar": "places in the bar",
+        "word-for-each": "word for each",
+        "is-as-high-as-a-badge": "is as high as a badge counts"
+      }
+    },
+    "components-6": {
+      "title": "Side rail and rows",
+      "lead": "On a desktop, the tab bar moves to the side. Closed, it’s 72px of icons. Open, it’s 240px with the words back. The menu on this site is one.",
+      "why": "Side menus have room for more places and don’t take height away from the work. Rows follow the same idea: one thing on each, and where it leads.",
+      "how": [
+        "Fill the place you’re in with ink.",
+        "Give a row an arrow only if it opens something.",
+        "Keep every row at least 60px tall, so it’s easy to hit."
+      ],
+      "detail": [],
+      "do": [
+        "The place you’re in, filled",
+        "Settings and your name at the bottom",
+        "A count at the right edge"
+      ],
+      "dont": [
+        "A line down the side in place of the panel",
+        "Rows smaller than 48px",
+        "An acid row"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "The current place is never acid. Being somewhere isn’t an action.",
+      "parts": {
+        "SideRail": {
+          "title": "Side rail: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "The desktop version of AppTabBar: a glass column, 72px with icons only or 240px with labels.",
+            "Rows are 48px; the current one is filled with `inverse` and marked `aria-current=\"page\"`.",
+            "Settings and the person sit at the bottom, after an `<hr>`.",
+            "Icon-only rows need an `aria-label`.",
+            "A count sits at the right edge in `label`.",
+            "It is always the floating glass panel, in every app: never a flat column split off by a line, never smaller rows.",
+            "Use it from 900px wide; below that, use AppTabBar."
+          ]
+        },
+        "ListRow": {
+          "title": "List row: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 60px row in a glass list: icon, text with an optional second line, a value or Stamp, and an arrow when the row opens something.",
+            "No arrow means nothing opens.",
+            "Rows share one `radius-card` outline and are split by hairlines.",
+            "Make a tappable row a `button` or `a` inside the list.",
+            "You provide the icon, text, value and destination."
+          ]
+        }
+      },
+      "slots": {
+        "side-rail-and-rows-drawing-from": "Side rail and rows: drawing from the Design Book",
+        "main": "Main",
+        "home": "Home",
+        "output": "Output",
+        "tanks": "Tanks",
+        "shifts": "Shifts",
+        "alerts": "Alerts",
+        "settings": "Settings",
+        "wiputdanai": "Wiputdanai",
+        "day-shift-until-16-00": "Day shift, until 16:00",
+        "pat": "Pat",
+        "evening-shift-from-16-00": "Evening shift, from 16:00",
+        "chartinai": "Chatinai",
+        "not-answering": "Not answering",
+        "units": "Units",
+        "c": "°C",
+        "night-alerts": "Night alerts",
+        "wakes-you-up": "Wakes you up",
+        "passcode": "Passcode",
+        "on": "On",
+        "sign-out": "Sign out",
+        "60px": "60px",
+        "a-row-never-less": "a row, never less",
+        "48px": "48px",
+        "a-rail-item": "a rail item",
+        "off": "Off"
+      }
+    },
+    "components-7": {
+      "title": "Typing",
+      "lead": "A field is a label, a box and one line of help. The label stays when you start typing.",
+      "why": "Labels that vanish make people delete what they wrote to check the question. A line that stays costs 20px and saves that.",
+      "how": [
+        "Write the label as a plain noun: Tank name.",
+        "Use the help line for where to find the answer.",
+        "When something is wrong, say what: “That’s not a number.”"
+      ],
+      "detail": [],
+      "do": [
+        "Label: Tank name. Example: Tank 4",
+        "“That’s not a number.”",
+        "The unit inside the box, on the right"
+      ],
+      "dont": [
+        "A placeholder used as the label",
+        "“Invalid input”",
+        "An error before someone has finished typing"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Never write “Invalid input”. It tells people they failed, but not how to fix it.",
+      "parts": {
+        "TextField": {
+          "title": "Text field: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A label, a 48px box and one line of help.",
+            "The box has `radius-chip` and a 1px edge at 3:1 or better on every ground.",
+            "Focus shows `focus-ring`.",
+            "An error thickens the edge to 2px and turns the help line into an `alarm` tag that says what is wrong; set `aria-invalid`.",
+            "Disabled drops to 45%.",
+            "Units sit inside at right in mono.",
+            "The label is always there: a placeholder is an example, never the label."
+          ]
+        },
+        "SearchField": {
+          "title": "Search field: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 48px pill with the search icon and a clear button once there is text.",
+            "The placeholder says what can be found.",
+            "Results open under it in a `ct-menu` or a ListRow list.",
+            "When there are none, say so in one line: “Nothing called tank 9.”"
+          ]
+        }
+      },
+      "slots": {
+        "typing-drawing-from-the-design-book": "Typing: drawing from the Design Book",
+        "empty": "empty",
+        "tank-name": "Tank name",
+        "tank-4": "Tank 4",
+        "filled": "filled",
+        "level": "Level",
+        "read-it-off-the-glass": "Read it off the glass.",
+        "focused": "focused",
+        "checked-by": "Checked by",
+        "wiputdanai": "Wiputdanai",
+        "wrong": "wrong",
+        "litres": "Litres",
+        "lots": "lots",
+        "thats-not-a-number": "That’s not a number.",
+        "off": "off",
+        "site": "Site",
+        "chengdu": "Chengdu",
+        "with-an-icon": "with an icon",
+        "shift-date": "Shift date",
+        "24-dec-2026": "24 Dec 2026",
+        "search-crew-tanks-shifts": "Search crew, tanks, shifts",
+        "search": "Search",
+        "clear": "Clear",
+        "tank-1": "Tank 1",
+        "tank-2": "Tank 2",
+        "nothing": "Nothing by that name.",
+        "range": "Between 0 and 100.",
+        "not-a-date": "That’s not a date.",
+        "pat": "Pat",
+        "chartinai": "Chatinai",
+        "day": "Day",
+        "evening": "Evening",
+        "night": "Night",
+        "no-data": "no data"
+      }
+    },
+    "components-8": {
+      "title": "Choosing",
+      "lead": "Boxes when any number can be true. Circles when only one can. A switch when it happens right away. A dropdown when there are four or more.",
+      "why": "Each shape already means something to people. Using the wrong one makes them stop and think about the form instead of the answer.",
+      "how": [
+        "Count the options and how many can be picked.",
+        "Two or three: keep them all in view.",
+        "If it needs a save button, use a box, not a switch."
+      ],
+      "detail": [],
+      "do": [
+        "A switch for Night alerts",
+        "Circles for Litres or Percent",
+        "The usual choice already picked"
+      ],
+      "dont": [
+        "A switch next to a Save button",
+        "Circles where two answers are fine",
+        "A dropdown for Yes and No"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "What you picked is filled with ink, never acid. Acid is for the one thing to press.",
+      "parts": {
+        "Checkbox": {
+          "title": "Checkbox: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 24px square with a 2px edge and 6px corners, in a 44px row.",
+            "Ticked, it fills with `inverse`.",
+            "Use it when any number can be true.",
+            "Selection is never acid: acid is for the one thing to press.",
+            "It wraps a native `input`, so the keyboard and screen readers work."
+          ]
+        },
+        "Radio": {
+          "title": "Radio: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 24px circle in a 44px row, for picking exactly one of two to four.",
+            "Picked, it fills with `inverse` around a dot.",
+            "Give the group one `name`, and one option already picked.",
+            "More than four options: use Select."
+          ]
+        },
+        "Switch": {
+          "title": "Switch: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 52×32 pill that turns one thing on or off at once, with its label at left.",
+            "On, it fills with `inverse` and the dot moves right, so position tells you as well as color.",
+            "If it needs a Save button, use Checkbox."
+          ]
+        },
+        "Select": {
+          "title": "Select: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 48px button that opens a `ct-menu`: 44px options, the current one filled with `inverse` and ticked.",
+            "Use it from four options up; for two or three use Radio or TabBar.",
+            "On a phone, a native `<select>` styled with `ct-input` is fine.",
+            "Arrow keys move, Enter picks, Escape closes: you wires these."
+          ]
+        },
+        "Slider": {
+          "title": "Slider: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 4px track and a 24px thumb in a 44px row, for a value where rough is fine.",
+            "Always print the number beside it.",
+            "If the exact number matters, use TextField.",
+            "It wraps a native range input; `--v` holds the filled share."
+          ]
+        },
+        "DatePicker": {
+          "title": "Date picker: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A month grid of 44px days and a time stepper.",
+            "The week starts on Monday.",
+            "The picked day is `inverse`, a range is tinted between its two ends, today has an outline, and days outside the month are disabled.",
+            "Time is 24-hour, in display type, stepped with plus and minus.",
+            "You provide the month, the picked days and what the arrows do."
+          ]
+        }
+      },
+      "slots": {
+        "choosing-drawing-from-the-design-book": "Choosing: drawing from the Design Book",
+        "pick-a-day": "Pick a day",
+        "previous-month": "Previous month",
+        "december": "December",
+        "next-month": "Next month",
+        "mo": "Mo",
+        "tu": "Tu",
+        "we": "We",
+        "th": "Th",
+        "fr": "Fr",
+        "sa": "Sa",
+        "su": "Su",
+        "pick-a-time": "Pick a time",
+        "time": "Time",
+        "hour-up": "Hour up",
+        "hour-down": "Hour down",
+        "minutes-up": "Minutes up",
+        "minutes-down": "Minutes down",
+        "right-now": "Right now",
+        "night-alerts": "Night alerts",
+        "sound": "Sound",
+        "warn-below": "Warn below",
+        "shift": "Shift",
+        "day": "Day",
+        "evening": "Evening",
+        "night": "Night",
+        "on-call": "On call",
+        "any-number": "Any number",
+        "valve-closed": "Valve closed",
+        "lid-on": "Lid on",
+        "told-pat": "Told Pat",
+        "just-one": "Just one",
+        "litres": "Litres",
+        "percent": "Percent"
+      }
+    },
+    "components-9": {
+      "title": "Bars and lines",
+      "lead": "Bars compare things. Lines show a change over time. Everything in the chart is quiet, except the one thing it’s about.",
+      "why": "A chart with one highlight has a point. The title says the same thing in words, so nobody has to find it.",
+      "how": [
+        "Write the finding as the title: “Thursday was busy”.",
+        "Highlight that one bar or line.",
+        "Print the number on every bar."
+      ],
+      "detail": [],
+      "do": [
+        "“Thursday was busy”",
+        "One bright bar, six quiet ones",
+        "Two lines: this year and last year"
+      ],
+      "dont": [
+        "“Weekly data”",
+        "A color for every bar",
+        "A bar chart for one number"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "On orange, the highlight is black. Acid on orange can’t be seen.",
+      "parts": {
+        "BarChart": {
+          "title": "Bar chart: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "Bars in one grey with one bar that matters in `--chart-hi`: acid on Black and Blue, black on Orange, where acid is too faint.",
+            "Every bar prints its value, so there is no axis.",
+            "Bars start at zero, always.",
+            "Set each bar’s share with `--v` from 0 to 1.",
+            "Upright for time, lying down (`ct-bars--h`) for names.",
+            "Seven upright bars at most on a phone.",
+            "Sort lying bars by size unless the order means something."
+          ]
+        },
+        "LineChart": {
+          "title": "Line chart: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "One line that matters, 3px in `--chart-hi` with a dot on the last value, over one 2px grey line to compare with.",
+            "Two lines at most.",
+            "Three grid lines, axis text in `caption`.",
+            "Name the lines in words next to them, not in a legend box.",
+            "Limits are a dotted line with its number.",
+            "SVG with the `ct-chart` classes: `grid`, `base`, `hi`, `area`, `dot`."
+          ]
+        }
+      },
+      "slots": {
+        "bars-and-lines-drawing-from-the": "Bars and lines: drawing from the Design Book",
+        "thursday-was-busy": "Thursday was busy",
+        "mon": "Mon",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "sat": "Sat",
+        "sun": "Sun",
+        "tank-2-is-low": "Tank 2 is low",
+        "tank-1": "Tank 1",
+        "tank-4": "Tank 4",
+        "tank-3": "Tank 3",
+        "tank-5": "Tank 5",
+        "tank-2": "Tank 2",
+        "output-this-year-against-last-year": "Output, this year against last year",
+        "thick": ", thick",
+        "2025-thin": "2025, thin",
+        "output-by-month-2026-against-2025": "Output by month, 2026 against 2025, example data",
+        "jan": "Jan",
+        "feb": "Feb",
+        "mar": "Mar",
+        "apr": "Apr",
+        "may": "May",
+        "jun": "Jun",
+        "jul": "Jul",
+        "aug": "Aug",
+        "sep": "Sep",
+        "oct": "Oct",
+        "nov": "Nov",
+        "dec": "Dec"
+      }
+    },
+    "components-10": {
+      "title": "Shares and shifts",
+      "lead": "A donut shows parts of one whole. A sparkline hints at up, down or flat. A timeline shows who’s on, and when.",
+      "why": "Each of these answers one small question. They sit next to a number or a name, and they don’t replace it.",
+      "how": [
+        "Donut: four parts at most, biggest first.",
+        "Sparkline: always beside the number it belongs to.",
+        "Timeline: mark now with a line."
+      ],
+      "detail": [],
+      "do": [
+        "55% day shift, in the middle of the donut",
+        "A sparkline beside 142,580",
+        "A line on the timeline for now"
+      ],
+      "dont": [
+        "Seven slices",
+        "A sparkline with no number",
+        "Two donuts to compare"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "If the parts don’t add up to 100%, it can’t be a donut. Use bars.",
+      "parts": {
+        "DonutChart": {
+          "title": "Donut chart: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A ring for parts of one whole: two to four parts, biggest first, starting at the top.",
+            "The part that matters is `--chart-hi` and its number is in the middle; the rest step down in grey.",
+            "Always with a `ct-key` that prints every share, because the greys alone are close.",
+            "More than four parts: use BarChart lying down."
+          ]
+        },
+        "Sparkline": {
+          "title": "Sparkline: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 120×36 line with no axis, in grey, ending in one `--chart-hi` dot.",
+            "It sits beside the number it explains, inside a MetricCard or a table row.",
+            "It shows a direction, not values.",
+            "If someone will ask “how much”, use LineChart."
+          ]
+        },
+        "Timeline": {
+          "title": "Timeline: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "Who is on and when: a row for each person, 24 hour columns, blocks placed with `grid-column`.",
+            "The block that matters now is `--chart-hi`; the rest are outlined.",
+            "A 2px line marks the current time.",
+            "The label goes inside the block.",
+            "Overnight shifts split into two blocks.",
+            "Below 600px wide, show 12 hours at a time."
+          ]
+        }
+      },
+      "slots": {
+        "shares-and-shifts-drawing-from-the": "Shares and shifts: drawing from the Design Book",
+        "hours-by-shift": "Hours by shift",
+        "hours-by-shift-day-55-evening": "Hours by shift: day 55, evening 25, night 12, on call 8 percent",
+        "day-shift": "day shift",
+        "day": "Day",
+        "evening": "Evening",
+        "night": "Night",
+        "on-call": "On call",
+        "output-12-days": "Output, 12 days",
+        "kwh": "kWh",
+        "going-up": "Going up",
+        "core": "Core",
+        "c": "°C",
+        "flat": "Flat",
+        "tank-2": "Tank 2",
+        "going-down": "Going down",
+        "thursday-24-december": "Thursday 24 December",
+        "the-line-is-now-14-00": "The line is now, 14:00",
+        "wiputdanai": "Wiputdanai",
+        "pat": "Pat",
+        "chartinai": "Chatinai"
+      }
+    },
+    "components-11": {
+      "title": "Chart rules",
+      "lead": "A chart makes one point. If it makes two, it’s two charts. The top row shows what works, the bottom row what doesn’t.",
+      "why": "Red and yellow already have jobs here: DANGER and CHECK. In a chart they’d sound the alarm by accident, so most of it stays grey.",
+      "how": [
+        "Start bars at zero, every time.",
+        "Use two lines at most.",
+        "Look at it in grey. If it still reads, it’s right."
+      ],
+      "detail": [
+        {
+          "term": "The title",
+          "text": "Write what you found, not what you measured. “Thursday was busy”, not “Messages by day”."
+        },
+        {
+          "term": "Order",
+          "text": "Biggest first, unless the order means something, like days of the week."
+        },
+        {
+          "term": "Limits",
+          "text": "One point, two lines, four donut parts, seven bars."
+        },
+        {
+          "term": "The grey test",
+          "text": "Print it in black and white. If the point is gone, color was doing the work alone."
+        }
+      ],
+      "do": [
+        "Bars that start at zero",
+        "The number printed on each bar",
+        "One sentence as the title"
+      ],
+      "dont": [
+        "An axis that starts at 40",
+        "3D, gradients or shadows",
+        "A legend with nine colors"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "A cut-off axis makes a small difference look huge. That’s a lie, even when the numbers are true.",
+      "slots": {
+        "chart-rules-drawing-from-the-design": "Chart rules: drawing from the Design Book",
+        "one-highlight": "One highlight",
+        "tue": "Tue",
+        "wed": "Wed",
+        "thu": "Thu",
+        "fri": "Fri",
+        "start-at-zero": "Start at zero",
+        "two-lines-at-most": "Two lines at most",
+        "a-rainbow": "A rainbow",
+        "a-cut-off-axis": "A cut-off axis",
+        "spaghetti": "Spaghetti",
+        "point-for-each-chart": "point for each chart",
+        "lines-4-donut-parts-7-bars": "lines, 4 donut parts, 7 bars",
+        "3d-gradients-or-shadows": "3D, gradients or shadows"
+      }
+    },
+    "components-12": {
+      "title": "The table",
+      "lead": "Words go left and numbers go right. Thin lines separate the rows, and that’s all the decoration there is.",
+      "why": "In a monospace, numbers set from the right line up by themselves, so the longest one is the biggest one. You can compare them without reading them.",
+      "how": [
+        "Rows are 52px tall, and the header is 40px.",
+        "Sort by one column, and mark it with an arrow.",
+        "On a phone, turn each row into a list row."
+      ],
+      "detail": [],
+      "do": [
+        "Tank 7, 4%, DANGER at the top",
+        "“no data” where nobody measured",
+        "Units in the header"
+      ],
+      "dont": [
+        "A stripe on every second row",
+        "An empty cell",
+        "Centered numbers"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "A missing number says “no data”. An empty cell looks like a mistake, and a zero is a lie.",
+      "parts": {
+        "Table": {
+          "title": "Table: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "Rows of 52px split by hairlines, with 14px muted headers.",
+            "Numbers go right in mono, so units line up; words go left.",
+            "The sorted column has an arrow and `aria-sort`.",
+            "State is a Stamp, but in a long list stamp only the exceptions and write OK in `ink-muted`.",
+            "A picked row is tinted 16%.",
+            "No stripes and no vertical lines.",
+            "On a phone, scroll it sideways or turn each row into a ListRow."
+          ]
+        }
+      },
+      "slots": {
+        "the-table-drawing-from-the-design": "The table: drawing from the Design Book",
+        "tanks": "Tanks",
+        "find-a-tank": "Find a tank",
+        "search": "Search",
+        "tank": "Tank",
+        "level": "Level",
+        "litres": "Litres",
+        "checked": "Checked",
+        "state": "State",
+        "tank-1": "Tank 1",
+        "tank-4": "Tank 4",
+        "tank-3": "Tank 3",
+        "tank-5": "Tank 5",
+        "tank-2": "Tank 2",
+        "tank-7": "Tank 7",
+        "tank-6": "Tank 6",
+        "no-data": "no data",
+        "on-a-phone-each-row-turns": "On a phone, each row turns into a list row",
+        "checked-08-50": "Checked 08:50",
+        "checked-08-15": "Checked 08:15",
+        "checked-07-58": "Checked 07:58",
+        "checked-06-20": "Checked 06:20",
+        "52px": "52px",
+        "a-row-40-for-the-header": "a row, 40 for the header",
+        "ink-behind-the-picked-row": "tint behind the picked row",
+        "sorted-column-with-an-arrow": "sorted column, with an arrow",
+        "nothing": "Nothing by that name."
+      }
+    },
+    "components-13": {
+      "title": "Talking back",
+      "lead": "How the app answers you. A pop-up asks, a toast tells, and empty or loading pages say what’s going on.",
+      "why": "A pop-up stops everything, so it’s expensive. Use one only when nothing can happen until you answer. For the rest, a toast says it and leaves after five seconds.",
+      "how": [
+        "Repeat the verb on the button: Abort, not OK.",
+        "Put the safe way out on the left.",
+        "Show one toast at a time, with Undo if it can be undone."
+      ],
+      "detail": [],
+      "do": [
+        "Abort? Keep going / Abort",
+        "“Shift saved.” Undo",
+        "Grey blocks in the shape of what’s coming"
+      ],
+      "dont": [
+        "Are you sure? OK / Cancel",
+        "A pop-up that says it worked",
+        "A joke on an error page"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "A joke is fine when a page is empty. Never joke when something broke.",
+      "parts": {
+        "Dialog": {
+          "title": "Dialog: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A 340px card for a question that can’t wait.",
+            "The title is the question, one or two lines say what will happen, and the button repeats the verb: Abort, never OK.",
+            "The safe choice is at left.",
+            "Only a destructive action uses the red button; otherwise it is acid.",
+            "Dim the page behind with black at 60%.",
+            "Focus starts on the safe choice, Escape picks it, and `role=\"alertdialog\"` announces it."
+          ]
+        },
+        "Toast": {
+          "title": "Toast: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "One short line in an `inverse` pill, 16px above the AppTabBar, gone after five seconds.",
+            "It reports what already happened and can offer one action, such as Undo.",
+            "One at a time.",
+            "If the person must answer, use Dialog.",
+            "Announce it with `role=\"status\"`."
+          ]
+        },
+        "EmptyState": {
+          "title": "Empty state: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "What a list shows when there is nothing in it: icon, a short title that says what is missing, one dry line, and the button that fixes it.",
+            "A dashed edge says something belongs here.",
+            "The joke is allowed once, and never when something went wrong."
+          ]
+        },
+        "Skeleton": {
+          "title": "Skeleton: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "Grey blocks in the shape of what is coming, stepping between two tints.",
+            "Show it after 300ms and swap it for the real thing in place, so nothing jumps.",
+            "It stops moving when the person prefers reduced motion.",
+            "If it takes over ten seconds, say what is taking so long."
+          ]
+        }
+      },
+      "slots": {
+        "talking-back-drawing-from-the-design": "Talking back: drawing from the Design Book",
+        "abort": "Abort?",
+        "pump-2-stops-now-tank-2": "Pump 2 stops now. Tank 2 stays at 15%.",
+        "keep-going": "Keep going",
+        "abort-2": "Abort",
+        "shift-saved": "Shift saved.",
+        "undo": "Undo",
+        "tank-2-is-low": "Tank 2 is low.",
+        "look": "Look",
+        "16px-above-the-tab-bar-for": "16px above the tab bar, for five seconds",
+        "no-shifts": "No shifts.",
+        "nobody-is-on-thats-either-a": "Nobody is on. That’s either a holiday or a problem.",
+        "add-a-shift": "Add a shift",
+        "loading": "Loading",
+        "grey-blocks-in-the-shape-of": "Grey blocks in the shape of what’s coming. After 300ms, not before.",
+        "toast-at-a-time": "toast at a time",
+        "5s": "5s",
+        "then-it-goes": "then it goes",
+        "esc": "Esc",
+        "always-picks-the-safe-side": "always picks the safe side",
+        "on-name": "Wiputdanai",
+        "on-time": "Day shift, until 16:00"
+      }
+    }
+  }
+}

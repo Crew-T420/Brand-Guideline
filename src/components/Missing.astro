@@ -1,0 +1,11 @@
+---
+// The page for an address that doesn't exist. Cloudflare shows the Thai one for anything under /th/.
+import Page from '../layouts/Page.astro';
+import { text, href } from '../site.js';
+const locale = Astro.currentLocale;
+const ui = text(locale, 'site');
+---
+<Page id="404" title={ui.notFound} description={ui.notFoundText} share={false}>
+  <div class="hero" data-theme="orange"><div class="g"><p class="big">404</p><h1 class="big" tabindex="-1">{ui.notFound}</h1></div></div>
+  <div class="top g"><h2>{ui.notFound}</h2><div><p class="lead">{ui.notFoundText}</p><div class="acts"><a class="ct-btn" href={href(locale) + '#contents'}>{ui.allChapters}</a></div></div></div>
+</Page>

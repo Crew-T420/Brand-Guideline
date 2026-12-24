@@ -1,0 +1,280 @@
+{
+  "name": "Graphic elements",
+  "intro": "What to use when words aren’t enough: icons, dotted photos and patterns made from our own parts.",
+  "description": "What to use when words aren’t enough: icons, dotted photos and patterns made from our own parts.",
+  "sections": {
+    "graphics-1": {
+      "title": "Icons",
+      "lead": "Line icons from Lucide, a free set of over two thousand. Search for one, then copy it as SVG with our 1.5px line.",
+      "why": "Plain outline icons are quiet, so the words stay in charge. One line thickness makes them look like one person drew them all.",
+      "how": [
+        "Search for what you need.",
+        "Use 16px in dense tables, 20px beside a label, 24px alone.",
+        "Put a word next to it. Close, search and menu can stand alone."
+      ],
+      "detail": [
+        {
+          "term": "Line",
+          "text": "1.5px at 24px. If you scale an icon to 48px, the line grows to 3px, and that’s fine."
+        },
+        {
+          "term": "Color",
+          "text": "The same as the words beside it. Never acid by itself."
+        },
+        {
+          "term": "Touch",
+          "text": "The icon can be 24px, but the area you tap is 44px."
+        },
+        {
+          "term": "Which one?",
+          "text": "The plainest one that says it. If two would do, take the one with fewer lines."
+        }
+      ],
+      "do": [
+        "A bell beside the word Alerts",
+        "20px icons next to 15px text",
+        "The same icon for the same thing everywhere"
+      ],
+      "dont": [
+        "A gear with no label",
+        "A filled icon beside a line icon",
+        "An icon on every row, to fill space"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Never fill them in or make the line thicker. Icons copied here are ready. From lucide.dev, set the line to 1.5px first.",
+      "downloads": {
+        "lucide": "Open lucide.dev"
+      },
+      "parts": {
+        "Icon": {
+          "title": "Icon: use it, copy it",
+          "heading": "The details",
+          "details": [
+            "A Lucide line icon, 24px with a 1.5px round stroke, inlined as `<svg class=\"ct-icon\" viewBox=\"0 0 24 24\" fill=\"none\" stroke=\"currentColor\" stroke-width=\"1.5\" stroke-linecap=\"round\" stroke-linejoin=\"round\">` so it takes the text color through `currentColor`.",
+            "Use `ct-icon--sm` (20px) beside a label inside a Button or tab, 24px on its own, and leave `space-2` between icon and word.",
+            "Icons sit beside words, never replace them, except close, search and menu.",
+            "Never fill an icon and never color it apart from its text.",
+            "Copy any icon from the search in 6.1, or get it from lucide.dev (ISC).",
+            "Lucide draws at 2px by default, so set the line to 1.5px."
+          ]
+        }
+      },
+      "slots": {
+        "find-an-icon": "Find an icon",
+        "bell-arrow-lock": "bell, arrow, lock",
+        "nothing-here-by-that-name-lucide": "Nothing by that name. Try another word.",
+        "the-icons-didnt-load": "The icons didn’t load. Type again to retry.",
+        "search-words": "Search words",
+        "grid": "Grid",
+        "line": "Line",
+        "license": "License",
+        "close-to-it": "Close to it",
+        "copy-svg": "Copy SVG"
+      }
+    },
+    "graphics-2": {
+      "title": "Halftone",
+      "lead": "Photos become dots. One color, no grey, cut square and placed straight on the background.",
+      "why": "Dots put a phone picture and a press photo on the same level. They also hide bad light and low quality.",
+      "how": [
+        "Take a photo with a clear shape and strong light.",
+        "Turn it into dots big enough to see up close.",
+        "Use black dots on orange and cobalt, grey dots on black."
+      ],
+      "detail": [
+        {
+          "term": "Good subjects",
+          "text": "One object, a clear outline, light from one side."
+        },
+        {
+          "term": "Bad subjects",
+          "text": "Crowds, landscapes and anything with small text."
+        },
+        {
+          "term": "Dot size",
+          "text": "Bigger for posts, smaller for print. You should be able to count a row."
+        },
+        {
+          "term": "The crop",
+          "text": "Square, with straight edges. No circle, no frame."
+        }
+      ],
+      "do": [
+        "A mug, from the side, in strong light",
+        "Dots you can count up close",
+        "A square crop"
+      ],
+      "dont": [
+        "A group photo with ten small faces",
+        "Grey dots on orange",
+        "A soft edge or a frame around the picture"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "It should still read from across the room. If the shape is gone, the dots are too big.",
+      "replies": {
+        "small": "Dots this small look like a bad photo. Go bigger.",
+        "big": "Step back. If you can’t tell what it is, the dots are too big.",
+        "ok": "You can see the dots and the picture.",
+        "unreadable": "That file isn’t a picture we can read. Try a JPG or PNG."
+      },
+      "slots": {
+        "halftone-drawing-from-the-design-book": "Halftone: drawing from the Design Book",
+        "a-coffee-mug-drawn-in-halftone": "A coffee mug drawn in halftone dots",
+        "try-it-turn-your-photo-into": "Try it: turn your photo into dots",
+        "your-picture-as-dots": "Your picture as dots",
+        "choose-a-photo": "Choose a photo",
+        "dot-size": "Dot size",
+        "20px": "20px",
+        "contrast": "Contrast",
+        "background": "Background",
+        "black": "Black",
+        "orange": "Orange",
+        "cobalt": "Cobalt",
+        "your-photo-stays-in-your-browser": "Your photo stays in your browser. Nothing is sent anywhere.",
+        "save-png": "Save PNG"
+      }
+    },
+    "graphics-3": {
+      "title": "Patterns",
+      "lead": "Four patterns, all made from parts we already have. Dial comes from the mark, static from the word list, halftone from the photos, and meter from the meter.",
+      "why": "Borrowed patterns look like decoration. Ours are made of the brand, so a poster still looks like us with the name covered up.",
+      "how": [
+        "Loud job, such as a cover: use dial or static.",
+        "Quiet job, such as a slide: use halftone or meter.",
+        "Use one pattern on one background, with one highlight at most."
+      ],
+      "detail": [
+        {
+          "term": "Dial",
+          "text": "Quarter circles and rings, cut from the mark. The mark appears once and stays straight. Loud."
+        },
+        {
+          "term": "Static",
+          "text": "The word list, with every letter in its own box. A few words light up. Loud."
+        },
+        {
+          "term": "Halftone",
+          "text": "The dots from our photos, without a photo. Quiet."
+        },
+        {
+          "term": "Meter",
+          "text": "Rows of meter blocks that make a wave. Quiet."
+        }
+      ],
+      "do": [
+        "Dial on a cover, name beside it",
+        "Meter next to a number",
+        "One acid tile, or none"
+      ],
+      "dont": [
+        "Dial and static on one poster",
+        "A pattern from a stock site",
+        "Four colors in one pattern"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "If a new pattern doesn’t come from the mark, the meter, the dots or the words, it isn’t ours.",
+      "downloads": {
+        "patterns": "All patterns"
+      },
+      "replies": {
+        "three": "One highlight at most. Three is a decoration.",
+        "many": "Small tiles are fine for a wall. On a post, use fewer.",
+        "ok": "The mark stays straight, and only the pieces around it turn."
+      },
+      "slots": {
+        "patterns-drawing-from-the-design-book": "Patterns: drawing from the Design Book",
+        "dial-pattern": "dial pattern",
+        "dial": "dial",
+        "quarters-and-rings-cut-from-the": "Quarters and rings cut from the mark.",
+        "loud-covers-posters-stickers": "Loud. Covers, posters, stickers",
+        "static-pattern": "static pattern",
+        "static": "static",
+        "the-word-list-every-letter-in": "The word list, every letter in its box.",
+        "loud-posts-t-shirts-back-covers": "Loud. Posts, T-shirts, back covers",
+        "halftone-pattern": "halftone pattern",
+        "halftone": "halftone",
+        "the-photo-dots-without-the-photo": "The photo dots, without the photo.",
+        "quiet-stories-around-one-big-word": "Quiet. Stories, around one big word",
+        "meter-pattern": "meter pattern",
+        "meter": "meter",
+        "the-meter-stacked-until-it-waves": "The meter, stacked until it waves.",
+        "quiet-slides-and-headers": "Quiet. Slides and headers",
+        "try-it-make-a-dial-pattern": "Try it: make a dial pattern",
+        "tiles-across": "Tiles across",
+        "background": "Background",
+        "black": "Black",
+        "orange": "Orange",
+        "cobalt": "Cobalt",
+        "highlight": "Highlight",
+        "none": "None",
+        "one-acid-tile": "One acid tile",
+        "three": "Three",
+        "shuffle": "Shuffle",
+        "save-svg": "Save SVG"
+      }
+    },
+    "graphics-4": {
+      "title": "Patterns in use",
+      "lead": "A pattern sits beside the message or fills the whole thing. It can run off the edge, but it always stays straight.",
+      "why": "Words on top of a pattern make people work to read them. Side by side, each one can be as loud as it likes.",
+      "how": [
+        "Give the words their own flat block.",
+        "Let the pattern fill the rest, right up to the edge.",
+        "Scale it all together, so the gaps grow with the shapes."
+      ],
+      "detail": [
+        {
+          "term": "Posts",
+          "text": "Fill the whole tile with static or dial. No extra text needed."
+        },
+        {
+          "term": "Stories",
+          "text": "Pattern on top, words below."
+        },
+        {
+          "term": "Slides",
+          "text": "A strip of meter under a big number."
+        },
+        {
+          "term": "Stickers and shirts",
+          "text": "Dial or halftone, in one color."
+        }
+      ],
+      "do": [
+        "Pattern on the left, words on the right",
+        "A pattern running off the edge",
+        "The same pattern across a set of posts"
+      ],
+      "dont": [
+        "A title on top of a pattern",
+        "A pattern tilted 45 degrees",
+        "A pattern behind a dashboard"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Never use a pattern inside an app or a dashboard. People there are trying to do something.",
+      "slots": {
+        "patterns-in-use-drawing-from-the": "Patterns in use: drawing from the Design Book",
+        "dial-pattern": "dial pattern",
+        "stays": "stays",
+        "critical": "critical*",
+        "story-dial": "story, dial",
+        "meter-pattern": "meter pattern",
+        "crew-t-mark": "Crew-T mark",
+        "output-december": "Output, December",
+        "2-214-mwh": "2,214 MWh",
+        "slide-meter": "slide, meter",
+        "round-dial-sticker": "Round dial sticker",
+        "halftone-pattern": "halftone pattern",
+        "stickers-dial-and-halftone": "stickers, dial and halftone",
+        "static-pattern": "static pattern",
+        "post-static": "post, static",
+        "one-pattern-one-ground": "One pattern, one ground",
+        "behind-text-people-have-to-read": "Behind text people have to read",
+        "at-most-one-highlight": "At most one highlight",
+        "inside-an-app-screen": "Inside an app screen",
+        "straight-off-the-edge-if-you": "Straight, off the edge if you like",
+        "hazard-stripes-or-red-and-yellow": "Hazard stripes, or red and yellow"
+      }
+    }
+  }
+}

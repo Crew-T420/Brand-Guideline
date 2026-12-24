@@ -1,0 +1,95 @@
+{
+  "name": "Tools",
+  "heading": "Make it here",
+  "intro": "Type your words and save the file. The sizes, gaps and colors are already right, so you can’t get them wrong.",
+  "description": "Make a name beside the mark, a title card or a number card, and save it as SVG or PNG.",
+  "rule": "The rule",
+  "private": "Nothing you type leaves your browser. The letters are saved as shapes, so the file looks the same without our fonts.",
+  "ui": {
+    "background": "Background",
+    "size": "Size",
+    "post": "Post",
+    "story": "Story",
+    "slide": "Slide",
+    "pattern": "Pattern",
+    "dial": "Dial",
+    "static": "Static",
+    "halftone": "Halftone",
+    "meter": "Meter",
+    "none": "None",
+    "on": "On",
+    "off": "Off",
+    "saveSvg": "Save SVG",
+    "savePng": "Save PNG",
+    "copySvg": "Copy SVG",
+    "shuffle": "Shuffle",
+    "black": "Black",
+    "orange": "Orange",
+    "cobalt": "Cobalt",
+    "paper": "Paper",
+    "hazard": "Hazard",
+    "alarm": "Alarm",
+    "acid": "Acid"
+  },
+  "tools": {
+    "lockup": {
+      "title": "Mark and name",
+      "lead": "Your words beside the mark, for a team, an event or a place. The gap and the letters are measured from the ring.",
+      "words": "Your words",
+      "start": "Crew-T",
+      "kind": "What to make",
+      "pair": "Mark and words",
+      "alone": "Words alone",
+      "back": "Background in the file",
+      "show": "Measurements",
+      "replies": {
+        "empty": "Type something. The mark alone is in Resources.",
+        "missing": "Our typefaces don’t have {letters}, so it’s left out.",
+        "spelling": "Our name is Crew-T: capital C, capital T, and a hyphen.",
+        "long": "That’s long for a name. Try two words.",
+        "ok": "With a 100px mark, the gap is 41px and the capitals are 38px.",
+        "alone": "Alone, the words go bold and wide. Use this on covers and titles."
+      }
+    },
+    "card": {
+      "title": "Title card",
+      "lead": "One line of words under a pattern. The words get as large as the space allows, and break where they need to.",
+      "words": "Your line",
+      "start": "Refill it before nine",
+      "replies": {
+        "empty": "Type a line. One thought is enough.",
+        "missing": "Our typefaces don’t have {letters}, so it’s left out.",
+        "long": "The words are down to {size}px. Cut some and they’ll grow.",
+        "pattern": "The pattern didn’t load, so here’s the mark. Try again in a moment.",
+        "ok": "One line, one pattern, one background. The words are {size}px."
+      }
+    },
+    "number": {
+      "title": "Number card",
+      "lead": "One number, what it counts, and a meter. For a report, or good news.",
+      "figure": "The number",
+      "figureStart": "70%",
+      "counts": "What it counts",
+      "countsStart": "of Tank 4 is left",
+      "level": "Meter",
+      "replies": {
+        "empty": "It needs a number.",
+        "missing": "Our typefaces don’t have {letters}, so it’s left out.",
+        "word": "That’s a word. Use the title card for words.",
+        "counts": "A number of what? Say what it counts.",
+        "long": "Round it. Nobody remembers more than four digits.",
+        "wordy": "Too many words under the number. Cut some.",
+        "ok": "One number, and it’s clear what it counts."
+      }
+    }
+  },
+  "more": {
+    "title": "More in the chapters",
+    "lead": "These tools sit next to the rule they follow.",
+    "list": {
+      "graphics-1": "Find an icon and copy it",
+      "graphics-2": "Turn a photo into dots",
+      "graphics-3": "Make a dial pattern"
+    }
+  }
+}

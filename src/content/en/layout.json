@@ -1,0 +1,186 @@
+{
+  "name": "Layout",
+  "intro": "Where things go, and how far apart. The rule in one line: close outside, roomy inside.",
+  "description": "Where things go, and how far apart. The rule in one line: close outside, roomy inside.",
+  "sections": {
+    "layout-1": {
+      "title": "The page",
+      "lead": "Every page sits on twelve columns and eight rows, with 8px between all of them and a 50px margin around the edge. The faint boxes show it.",
+      "why": "A shared grid means nobody has to decide where the edge of a box goes. It also makes pages line up when you flip through them.",
+      "how": [
+        "Put the title and the reasons in columns 1 to 3, on black.",
+        "Put the thing you’re showing in columns 5 to 12.",
+        "If there’s color, cut it straight, from edge to edge."
+      ],
+      "detail": [
+        {
+          "term": "Columns",
+          "text": "Twelve, each 103.5 wide on the 1430 page."
+        },
+        {
+          "term": "Rows",
+          "text": "Eight, each 99.25 tall. Only big pages need them. A website only uses the columns."
+        },
+        {
+          "term": "Margin",
+          "text": "50 on a page like the book, 60 on slides and stories, 24 to 48 on a screen."
+        },
+        {
+          "term": "On this site",
+          "text": "The rule number and name sit on the left, and the thing itself on the right. That’s the same split."
+        }
+      ],
+      "do": [
+        "Edges that start and end on a column",
+        "A title in columns 1 to 3",
+        "Color cut straight from top to bottom"
+      ],
+      "dont": [
+        "A box that’s “about there”",
+        "A title crossing from black onto orange",
+        "Two blocks touching"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Never let a title sit half on one color and half on another.",
+      "slots": {
+        "the-page-drawing-from-the-design": "The page: drawing from the Design Book",
+        "the-page-drawn-to-scale-1430": "The page drawn to scale: 1430 by 1000, margins of 50, twelve columns and eight rows",
+        "columns-103-5-wide": "columns, 103.5 wide",
+        "rows-99-25-tall": "rows, 99.25 tall",
+        "between-all-of-them": "between all of them",
+        "margin-all-around": "margin, all around"
+      }
+    },
+    "layout-2": {
+      "title": "Close outside, roomy inside",
+      "lead": "Blocks stand 8px apart. Inside each one there’s 24px of space before the content starts.",
+      "why": "The small gap makes a group look like one object. The space inside keeps it calm. Do the opposite, with wide gaps and tight boxes, and the page falls apart.",
+      "how": [
+        "Leave 8px between blocks in a group.",
+        "Leave 24px inside each block, on every side.",
+        "Leave 32px between one group and the next."
+      ],
+      "detail": [
+        {
+          "term": "4 and 8",
+          "text": "Inside one thing: an icon and its word, or two blocks side by side."
+        },
+        {
+          "term": "12 and 16",
+          "text": "Between buttons, and from a title to its text."
+        },
+        {
+          "term": "24 and 32",
+          "text": "Inside a panel, and between groups."
+        },
+        {
+          "term": "48 and 64",
+          "text": "The edge of a page, and the top of a big one."
+        }
+      ],
+      "do": [
+        "Four cards, 8px apart",
+        "24px inside each one",
+        "32px, then the next group"
+      ],
+      "dont": [
+        "Cards 40px apart with 8px inside",
+        "Different space at the top and the bottom",
+        "Two cards sharing one edge"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Stop the block where its content stops. A tall box with an empty bottom looks unfinished.",
+      "replies": {
+        "right": "8 between, 24 inside. Four cards, one object.",
+        "touching": "They’re touching. Blocks never touch.",
+        "apart": "Wide outside, tight inside. That’s the wrong way round, and it falls apart.",
+        "gapRight": "The gaps are right. Now set the inside to 24.",
+        "padRight": "The inside is right. Now set the gaps to 8.",
+        "close": "Close. The numbers are 8 and 24."
+      },
+      "slots": {
+        "close-outside-roomy-inside-drawing-from": "Close outside, roomy inside: drawing from the Design Book",
+        "space-1": "space-1",
+        "icon-to-text": "Icon to text",
+        "space-2": "space-2",
+        "between-blocks": "Between blocks",
+        "space-3": "space-3",
+        "between-buttons": "Between buttons",
+        "space-4": "space-4",
+        "title-to-content": "Title to content",
+        "space-6": "space-6",
+        "inside-a-panel": "Inside a panel",
+        "space-8": "space-8",
+        "between-groups": "Between groups",
+        "space-12": "space-12",
+        "page-margin-on-screen": "Page margin, on screen",
+        "space-16": "space-16",
+        "top-of-a-big-page": "Top of a big page",
+        "8-between-24-inside": "8 between, 24 inside",
+        "pumps": "Pumps",
+        "off": "Off",
+        "tank": "Tank",
+        "heat": "Heat",
+        "40-between-8-inside": "40 between, 8 inside",
+        "try-it-break-the-spacing-then": "Try it: break the spacing, then fix it",
+        "40px": "40px",
+        "inside-blocks": "Inside blocks",
+        "8px": "8px",
+        "set-it-right": "Set it right"
+      }
+    },
+    "layout-3": {
+      "title": "Formats",
+      "lead": "Four frames cover almost everything we make: a slide, a page, a story and a square tile. They’re drawn here at the same scale, so you can compare them.",
+      "why": "A story is much narrower than a slide. Type that works on one won’t fit the other, so shrinking a slide into a story never works.",
+      "how": [
+        "Pick the frame first.",
+        "Then pick one background, and one thing to say.",
+        "Use a 60px margin on slides and stories."
+      ],
+      "detail": [
+        {
+          "term": "Slide, 1920 × 1080",
+          "text": "Talks and decks. The mark sits in the top right corner at 50px."
+        },
+        {
+          "term": "Page, 1430 × 1000",
+          "text": "The book. 1.43 times as wide as it is tall."
+        },
+        {
+          "term": "Story, 1080 × 1920",
+          "text": "Instagram. Words go in the lower part."
+        },
+        {
+          "term": "Tile, 1000 × 1000",
+          "text": "Avatars and square posts. One thing only."
+        }
+      ],
+      "do": [
+        "A story written as a story",
+        "One big line per frame",
+        "The slide’s idea, set again for the tile"
+      ],
+      "dont": [
+        "A slide with black bars above and below",
+        "A slide shrunk to fit a phone",
+        "A story with a paragraph on it"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Keep words out of the top 264px of a story. The app puts its own buttons there.",
+      "slots": {
+        "formats-drawing-from-the-design-book": "Formats: drawing from the Design Book",
+        "slide": "Slide",
+        "talks-and-decks": "Talks and decks",
+        "page": "Page",
+        "this-book": "This book",
+        "same-scale": "Same scale",
+        "so-you-can-see-how-much": "So you can see how much narrower a story is than a slide. Type that works on one won’t fit the other.",
+        "story": "Story",
+        "instagram": "Instagram",
+        "tile": "Tile",
+        "avatar-square-post": "Avatar, square post"
+      }
+    }
+  }
+}

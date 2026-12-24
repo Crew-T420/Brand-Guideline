@@ -1,0 +1,155 @@
+/* The design system styles the rail and the phone bar as buttons. Ours are real links, so they work
+   without JavaScript. These are the same rules from parts.css, for `a`. Change parts.css first, then this. */
+.ct-rail a { position: relative; flex: none; height: 48px; padding: 0 var(--space-3); display: flex; align-items: center; gap: var(--space-3); border-radius: var(--radius-chip); color: var(--ink); font: 500 15px/20px var(--font-sans); }
+.ct-appbar a { flex: 1; min-width: 0; height: 56px; display: flex; flex-direction: column; align-items: center; justify-content: center; gap: 2px; border-radius: var(--radius-chip); color: var(--ink); font: 500 12px/16px var(--font-sans); }
+.ct-rail a:hover, .ct-appbar a:hover { background: var(--glass-2); }
+.ct-rail a[aria-current="page"], .ct-appbar a[aria-current="page"] { background: var(--inverse); color: var(--on-inverse); }
+.logo svg { display: block; }
+
+/* Language switch: the design system's TabBar, with links */
+.head { display: flex; justify-content: space-between; align-items: center; }
+.lang .ct-tabs { padding: 1px; }
+.lang .ct-tabs a { min-width: 44px; height: 44px; box-sizing: border-box; padding: 0 12px; display: flex; align-items: center; justify-content: center; border-radius: var(--radius-pill); font: 500 15px/20px var(--font-sans); }
+.lang .ct-tabs a:hover { background: var(--glass-2); }
+.lang .ct-tabs a[aria-current="page"] { background: var(--inverse); color: var(--on-inverse); }
+
+/* The Black swatch draws its own edge, which would hide the focus ring */
+.sw [role="button"]:focus-visible { box-shadow: var(--focus-ring) !important; }
+/* On a touch screen, everything you tap is at least 44px */
+@media (pointer: coarse) {
+  .ct-tabs button:not(.in *, .live .stage *) { height: 44px; }
+  .ln { padding-block: 12px; }
+  .v { min-width: 44px; }
+}
+/* The browser's own player keeps its focus inside, so :focus-visible doesn't always match */
+video:is(:focus-visible, :focus-within) { outline: 2px solid transparent; box-shadow: var(--focus-ring); }
+/* The logo's left edge lines up with the menu icons */
+.head .logo { margin-left: 26px; }
+
+/* Narrow desktop windows and tablets: the rail shows icons only, and the language switch moves to its bottom as a globe */
+.side .globe { display: none; }
+@media (min-width: 900px) and (max-width: 1180px) {
+  .side { width: 72px; }
+  /* Pointing at it, or reaching it with the keyboard, opens the full menu as a layer over the page.
+     It moves like the rest of the brand: 4 ticks of a 12-a-second clock, the same steps as OUT in motion.js. */
+  .side .ct-rail { --ticks: 333ms; width: 72px; overflow-x: hidden; background: linear-gradient(var(--glass), var(--glass)), var(--ground); transition: width var(--ticks) linear(0 0% .1%, .738 .1% 25%, .908 25% 50%, 1 50% 75%, 1 75% 100%); }
+  .side .ct-rail a { padding: 0 11px; }
+  /* The moving edge uncovers the names. They go once the menu has closed. */
+  .side .ct-rail span { white-space: nowrap; opacity: 0; transition: opacity 0s var(--ticks); }
+  .side .ct-rail:is(:hover, :has(:focus-visible)) { width: 240px; }
+  .side .ct-rail:is(:hover, :has(:focus-visible)) span { opacity: 1; transition-delay: 0s; }
+  .side .globe { display: flex; }
+  .head .lang { display: none; }
+  .head .logo { margin-left: 12px; }
+  main { margin-left: 120px; }
+  .cutter { left: 120px; }
+}
+/* In a short window the icons sit closer, so the globe stays in view */
+@media (min-width: 900px) and (max-height: 840px) { .side .ct-rail a { height: 40px; } }
+@media (min-width: 900px) and (max-height: 720px) { .side .ct-rail { gap: 0; } }
+/* Contents lists: the hover highlight reaches past the row on both sides, so the text keeps its line and still gets room */
+.toc a { position: relative; isolation: isolate; }
+.toc a:hover { background: none; }
+.toc a:hover::before { content: ''; position: absolute; inset: 0 -16px; z-index: -1; background: var(--glass-2); }
+@media (max-width: 899px) { .toc a:hover::before { inset: 0 -12px; } }
+@media (prefers-reduced-motion: reduce) { .side .ct-rail { --ticks: 0s !important; } }
+/* Tables start on the text's line. A table wider than its column keeps its words on one line and scrolls sideways,
+   off the right edge of the window, so it's clear there's more. */
+.wide .show:has(> .scroll) { grid-column: 2; }
+.show > .scroll { --edge: 48px; margin-right: calc(var(--edge) * -1); padding-right: var(--edge); overscroll-behavior-x: contain; }
+.show > .scroll table { min-width: max-content; }
+.show > .scroll :is(th, td):first-child { padding-left: 0; }
+.show > .scroll :is(th, td):last-child { padding-right: 0; }
+.show > .scroll:focus-visible { outline: 2px solid var(--ink); outline-offset: -2px; }
+@media (max-width: 899px) { .show > .scroll { --edge: 16px; } }
+/* While a table can scroll, its first column stays in place and the rest slides under it.
+   The borders have to be separate, or they'd slide away from the column. */
+.show > .scroll table { border-collapse: separate; border-spacing: 0; }
+.show > .scroll[role="region"] :is(th, td):first-child { position: sticky; left: 0; z-index: 1; background: var(--ground); border-right: 1px solid var(--hair); }
+.show > .scroll[role="region"] :is(th, td):nth-child(2) { padding-left: 16px; }
+/* 6.1: one icon on its 24px grid, with its details beside it */
+.lu-one { display: grid; grid-template-columns: minmax(0, 384px) minmax(0, 1fr); gap: 32px; align-items: start; }
+.lu-one[hidden] { display: none; }
+.lu-pic { aspect-ratio: 1; border: 1px solid var(--hair); background: linear-gradient(var(--hair) 1px, transparent 1px) 0 -1px / calc(100% / 24) calc(100% / 24), linear-gradient(90deg, var(--hair) 1px, transparent 1px) -1px 0 / calc(100% / 24) calc(100% / 24); }
+.lu-pic svg { display: block; width: 100%; height: 100%; }
+.lu-name { font: var(--text-title); font-family: var(--font-display); overflow-wrap: anywhere; margin: 0 0 16px; }
+.lu-one dl { margin: 0; }
+.lu-one [data-one="others"] { display: flex; flex-wrap: wrap; column-gap: 24px; margin-block: -11px; }
+.lu-one dl > [hidden] { display: none; }
+.lu-one > * { min-width: 0; }
+.lu-one .v { max-width: 100%; white-space: normal; overflow-wrap: anywhere; }
+.lu-one .ct-btn { margin-top: 16px; }
+@media (min-width: 900px) { .lu-one .mo > div { grid-template-columns: 112px minmax(0, 1fr); } .lu-one .v { height: auto; min-height: 32px; } .lu-one [data-one="others"] { margin-block: -4px; } }
+@media (max-width: 1500px) { .lu-one { grid-template-columns: minmax(0, 280px) minmax(0, 1fr); } }
+@media (max-width: 1240px) { .lu-one { grid-template-columns: minmax(0, 200px) minmax(0, 1fr); gap: 24px; } }
+@media (max-width: 899px) { .lu-one { grid-template-columns: minmax(0, 1fr); gap: 24px; } .lu-pic { max-width: 240px; } }
+/* Up to three choices share one row, each as wide as its words need */
+.try .ct-tabs:not(:has(> :nth-child(4))) button { flex: 1 0 auto; }
+/* 4.3: in a narrower window each sample gets its own row, so none is cut off at its real size */
+@media (min-width: 900px) and (max-width: 1440px) {
+  .sca > div { grid-template-columns: 96px 64px minmax(0, 1fr); gap: 4px 16px; }
+  .sca p { grid-column: 1/-1; grid-row: 1; }
+}
+/* A narrow Try it box puts the preview above its controls, so the preview isn't squeezed */
+.try { container-type: inline-size; }
+@container (max-width: 700px) { .try .tb { grid-template-columns: minmax(0, 1fr); } }
+/* Resources: every row shares the same columns, so the formats and buttons line up whatever a button says */
+@media (min-width: 900px) {
+  .rl { display: grid; grid-template-columns: 62px 112px minmax(0, 1fr) 88px auto; column-gap: 24px; }
+  .rl > .rs { grid-column: 1 / -1; grid-template-columns: subgrid; }
+  .rs .ct-btn { justify-content: center; }
+}
+@media (min-width: 900px) and (max-width: 1180px) { .rl { grid-template-columns: 48px 112px minmax(0, 1fr) auto; } }
+@media (max-width: 899px) { .rs .n { display: block; grid-column: 1 / -1; } }
+/* License */
+.lic { margin-top: 32px; border-bottom: 1px solid var(--hair); }
+.lic > div { display: grid; grid-template-columns: minmax(0, 260px) minmax(0, 1fr) auto; gap: 16px 32px; padding: 24px 0; border-top: 1px solid var(--hair); }
+.lic h3 { font: 700 18px/26px var(--font-display); } .lic p { margin-top: 4px; font: var(--text-body-sm); text-wrap: balance; }
+.lic ul { margin: 0; padding: 0; list-style: none; display: grid; gap: 8px; max-width: 560px; font: 400 16px/24px var(--font-sans); text-wrap: pretty; }
+.lic .end { display: flex; flex-direction: column; align-items: flex-end; gap: 12px; min-width: 176px; } .lic .end b { font: 400 14px/26px var(--font-mono); }
+.law { margin: 0 0 24px; padding: 24px; border: 1px solid var(--hair); border-radius: 20px; white-space: pre-wrap; overflow-wrap: anywhere; font: 400 13px/20px var(--font-mono); }
+.next.after { margin-top: 96px; }
+@media (max-width: 1440px) { .lic > div { grid-template-columns: minmax(0, 1fr) auto; } .lic ul { grid-column: 1; } .lic .end { grid-column: 2; grid-row: 1 / 3; } }
+@media (max-width: 700px) { .lic > div { grid-template-columns: minmax(0, 1fr); } .lic .end { grid-column: 1; grid-row: auto; align-items: flex-start; } .next.after { margin-top: 48px; } }
+/* Tools: the preview stays in view beside its controls, whatever shape it is */
+.maker .stage { min-height: 420px; padding: 24px; align-self: stretch; }
+.made { display: grid; place-items: center; width: 100%; height: 100%; min-width: 0; }
+.made svg { display: block; max-width: 100%; height: auto; max-height: 560px; width: auto; }
+.maker [data-demo="lockup"] .made svg, .maker[data-demo="lockup"] .made svg { width: 100%; }
+.maker .chips { grid-template-columns: repeat(auto-fill, 44px); }
+.maker button:disabled { opacity: .45; cursor: default; }
+.hint a { color: var(--ink); text-underline-offset: 4px; }
+@media (max-width: 1440px) { .maker .stage { min-height: 0; } }
+/* The phone's tab bar shrinks to its icons while someone scrolls down (scripts/bar.js). Same four ticks as the side menu.
+   The names are only out of sight: screen readers still say them, and reaching the bar with the keyboard brings them back. */
+@media (max-width: 899px) {
+  body > .ct-appbar { --move: 333ms linear(0 0% .1%, .738 .1% 25%, .908 25% 50%, 1 50% 75%, 1 75% 100%); width: calc(100% - 16px); margin-inline: auto; transition: width var(--move), height var(--move); }
+  body > .ct-appbar a { transition: height var(--move), gap var(--move); }
+  body > .ct-appbar small { height: 16px; overflow: hidden; font: inherit; white-space: nowrap; transition: height var(--move); }
+  .reading body > .ct-appbar:not(:has(:focus-visible)) { width: 224px; height: 60px; }
+  .reading body > .ct-appbar:not(:has(:focus-visible)) a { height: 44px; gap: 0; }
+  .reading body > .ct-appbar:not(:has(:focus-visible)) small { height: 0; }
+}
+@media (prefers-reduced-motion: reduce) { body > .ct-appbar, body > .ct-appbar :is(a, small) { transition: none !important; } }
+/* The phone's list of chapters, right above the tab bar */
+body > .chapters { display: none; }
+@media (max-width: 899px) {
+  body > .chapters:not([hidden]) { display: flex; position: fixed; z-index: 6; left: 8px; right: 8px; bottom: 88px; width: auto; max-width: 400px; max-height: calc(100vh - 104px); max-height: calc(100dvh - 104px); margin-inline: auto; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: none; background: color-mix(in srgb, var(--ink) 7%, var(--ground)); }
+}
+/* The blocks between chapters, on their way out: a black edge follows each one down */
+.cutter { overflow: hidden; }
+.cutter.leaving i { position: relative; }
+.cutter.leaving i::before { content: ""; position: absolute; left: 0; right: 0; bottom: 100%; height: 34%; background: var(--black); }
+/* Real lists, so a browser's reader mode shows their bullets. As blocks, the items have none here. */
+.dd ul, .nt ul, .toc ul, ul.acts { list-style-type: disc; padding: 0; }
+.dd li, .nt li, .toc li, .acts li { display: block; }
+.toc ul { margin: 0; }
+.sec > header .n { display: block; }
+.mo dt b { font: inherit; font-family: var(--font-sans); }
+.sec > header h2 > span:not(.n) { font-family: var(--font-display); }
+ul.acts { margin-bottom: 0; }
+.wo b.ct-stamp { font-weight: 400; }
+[role="button"][data-copy] { cursor: pointer; }
+[role="button"][data-copy]:focus-visible { outline: 2px solid transparent; box-shadow: var(--focus-ring); }
+.sw p { margin: 0; }
+.v[role="button"] { display: inline-flex; align-items: center; }

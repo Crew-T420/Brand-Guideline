@@ -1,0 +1,11 @@
+---
+// English or Thai: a small TabBar made of links. Empty until a page has both languages.
+import { text, href, twins } from '../site.js';
+const { id } = Astro.props;
+const locale = Astro.currentLocale;
+const names = { en: ['EN', 'English'], th: ['ไทย', 'ภาษาไทย'] };
+const langs = twins(id);
+---
+<div class="lang">{langs.length > 1 && (
+  <nav class="ct-tabs" aria-label={text(locale, 'site').language}>{langs.map((l) => <a href={href(l, id)} hreflang={l} lang={l} aria-label={names[l][1]} aria-current={l === locale ? 'page' : undefined}>{names[l][0]}</a>)}</nav>
+)}</div>

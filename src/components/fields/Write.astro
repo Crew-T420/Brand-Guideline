@@ -1,0 +1,5 @@
+---
+// A line to type in, for the Tools page
+const { name, words, start, most } = Astro.props;
+---
+<label class="ct-field"><span>{words}</span><span class="ct-input"><input type="text" data-k={name} value={start} maxlength={most} autocomplete="off" spellcheck="false" /></span></label>

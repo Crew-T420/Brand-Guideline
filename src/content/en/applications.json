@@ -1,0 +1,386 @@
+{
+  "name": "Applications",
+  "intro": "All of it put to work: slides, stories, a dashboard, an app, and how to behave on someone else’s phone.",
+  "description": "All of it put to work: slides, stories, a dashboard, an app, and how to behave on someone else’s phone.",
+  "sections": {
+    "applications-1": {
+      "title": "Slides",
+      "lead": "Four kinds of slide cover most talks: the name, the mark, one idea, and one number.",
+      "why": "People can read a slide or listen to you, but not both. One idea in large type lets them do it in that order.",
+      "how": [
+        "Open with the name and a pattern.",
+        "Give each idea its own slide, on one flat background.",
+        "Show one number at a time, as big as it fits."
+      ],
+      "detail": [
+        {
+          "term": "Name slide",
+          "text": "Dial pattern on top, the name below. For the start and the end."
+        },
+        {
+          "term": "Mark slide",
+          "text": "The mark, a halftone and a lot of black. For a pause."
+        },
+        {
+          "term": "Idea slide",
+          "text": "A thin column for the note, a big line for the idea."
+        },
+        {
+          "term": "Number slide",
+          "text": "One number, what it counts, and a strip of meter under it."
+        }
+      ],
+      "do": [
+        "One line in large type",
+        "One number and what it counts",
+        "The mark in the top right corner"
+      ],
+      "dont": [
+        "Six bullet points",
+        "A chart with its data table under it",
+        "A pattern behind the text"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Keep reading text narrower than a third of the slide. The slide people read has no pattern on it.",
+      "slots": {
+        "slides-drawing-from-the-design-book": "Slides: drawing from the Design Book",
+        "dial-pattern": "dial pattern",
+        "halftone-pattern": "halftone pattern",
+        "crew-t-mark": "Crew-T mark",
+        "a-slide-holds-one-idea-reading": "A slide holds one idea. Reading text goes in this column, never wider than a third of the frame.",
+        "stays": "stays",
+        "critical": "critical*",
+        "messages-this-week": "Messages this week",
+        "example-data": "Example data",
+        "meter-pattern": "meter pattern"
+      }
+    },
+    "applications-2": {
+      "title": "Stories",
+      "lead": "One background and one line of words. A pattern can fill the space above.",
+      "why": "A story is on screen for a few seconds, often with a thumb over it. One line is all that gets through.",
+      "how": [
+        "Pick one background.",
+        "Write one line, as large as the width allows.",
+        "Let a pattern run under the app’s buttons at the top."
+      ],
+      "detail": [
+        {
+          "term": "Top 264px",
+          "text": "The app’s name bar and buttons cover it. Patterns are fine there."
+        },
+        {
+          "term": "Bottom",
+          "text": "Keep the last words clear of the reply box."
+        },
+        {
+          "term": "Three examples",
+          "text": "The name under static, a motto under halftone, and two words over a mug."
+        },
+        {
+          "term": "Moving stories",
+          "text": "One move at the top, then hold. The words don’t move."
+        }
+      ],
+      "do": [
+        "“Nerd Dangerous”, on orange",
+        "A halftone mug and two words",
+        "Words in the lower half"
+      ],
+      "dont": [
+        "Three lines of small text",
+        "Words under the app’s buttons",
+        "A link nobody can tap"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Words stay out of the top 264px. If it moves, the words stay still from the first frame.",
+      "slots": {
+        "stories-drawing-from-the-design-book": "Stories: drawing from the Design Book",
+        "static-pattern": "static pattern",
+        "halftone-pattern": "halftone pattern",
+        "stays": "stays",
+        "critical": "critical*",
+        "a-coffee-mug-drawn-in-halftone": "A coffee mug drawn in halftone dots",
+        "nerd": "Nerd",
+        "dangerous": "Dangerous"
+      }
+    },
+    "applications-3": {
+      "title": "A dashboard",
+      "lead": "A tool for every day, built only from the parts in chapter 8. The numbers are made up.",
+      "why": "The worst tank is at the top, because that’s why someone opened the page. Everything that’s fine is further down, and quiet.",
+      "how": [
+        "Put the problem first, sorted by how bad it is.",
+        "Keep the main action at the top right, in acid.",
+        "Put the slower numbers to the side."
+      ],
+      "detail": [
+        {
+          "term": "The side",
+          "text": "The SideRail, open, with a count on Tanks."
+        },
+        {
+          "term": "The middle",
+          "text": "A table, sorted with the worst first. Only the exceptions have a stamp."
+        },
+        {
+          "term": "The right",
+          "text": "Two numbers that change slowly, and who’s on."
+        },
+        {
+          "term": "The one acid thing",
+          "text": "Add a tank. It’s the only action on the page that creates something."
+        }
+      ],
+      "do": [
+        "Tank 7 at the top, in DANGER",
+        "One acid button: Add a tank",
+        "Last week’s totals on their own page"
+      ],
+      "dont": [
+        "Tank 1 at the top, because it’s first",
+        "A welcome message",
+        "A pattern in the header"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "No patterns, no big art, no movement. It’s a tool, so it should feel fast and a bit boring.",
+      "slots": {
+        "a-dashboard-drawing-from-the-design": "A dashboard: drawing from the Design Book",
+        "main": "Main",
+        "home": "Home",
+        "output": "Output",
+        "tanks": "Tanks",
+        "shifts": "Shifts",
+        "alerts": "Alerts",
+        "settings": "Settings",
+        "wiputdanai": "Wiputdanai",
+        "add-a-tank": "Add a tank",
+        "find-a-tank": "Find a tank",
+        "search": "Search",
+        "all": "All",
+        "low": "Low",
+        "offline": "Offline",
+        "tank": "Tank",
+        "level": "Level",
+        "litres": "Litres",
+        "checked": "Checked",
+        "state": "State",
+        "tank-7": "Tank 7",
+        "tank-2": "Tank 2",
+        "tank-5": "Tank 5",
+        "tank-3": "Tank 3",
+        "tank-4": "Tank 4",
+        "tank-1": "Tank 1",
+        "tank-6": "Tank 6",
+        "no-data": "no data",
+        "output-today": "Output today",
+        "mwh": "MWh",
+        "core": "Core",
+        "c": "°C",
+        "on-now": "On now",
+        "pat": "Pat",
+        "evening": "Evening",
+        "chartinai": "Chatinai",
+        "night": "Night",
+        "nothing": "Nothing by that name."
+      }
+    },
+    "applications-4": {
+      "title": "A phone app",
+      "lead": "The same station on a phone, with one job for each screen: how it’s going, one tank, who’s on.",
+      "why": "A phone gets looked at for ten seconds, often standing up. One job per screen means one answer per look.",
+      "how": [
+        "Decide the one question the screen answers.",
+        "Put that answer in the biggest type.",
+        "Turn tables into rows people can tap."
+      ],
+      "detail": [
+        {
+          "term": "Station",
+          "text": "How’s it going? One number, one chart, and one row that needs a look."
+        },
+        {
+          "term": "Tank 2",
+          "text": "What’s wrong with this tank? The level, how it dropped, and Refill."
+        },
+        {
+          "term": "Shifts",
+          "text": "Who do I call? The person on now is the largest thing on the screen."
+        },
+        {
+          "term": "What’s shared",
+          "text": "The same tab bar at the bottom, with the current place filled."
+        }
+      ],
+      "do": [
+        "15%, as big as the screen allows",
+        "One button at the bottom: Refill",
+        "Three places in the tab bar"
+      ],
+      "dont": [
+        "The full table, tiny",
+        "Two acid buttons",
+        "A menu behind a menu"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Don’t shrink the dashboard to fit. Choose what matters and leave the rest on the desktop.",
+      "slots": {
+        "a-phone-app-drawing-from-the": "A phone app: drawing from the Design Book",
+        "menu": "Menu",
+        "station": "Station",
+        "output-today": "Output today",
+        "kwh": "kWh",
+        "tank-2-is-low": "Tank 2 is low",
+        "main": "Main",
+        "home": "Home",
+        "shifts": "Shifts",
+        "tanks": "Tanks",
+        "back": "Back",
+        "tank-2": "Tank 2",
+        "level": "Level",
+        "tank-2-falling-from-70-to": "Tank 2, falling from 70 to 15 percent",
+        "refill": "Refill",
+        "on-now": "On now",
+        "wiputdanai": "Wiputdanai",
+        "until-16-00": "Until 16:00",
+        "next": "Next",
+        "pat": "Pat",
+        "evening": "Evening",
+        "chartinai": "Chatinai",
+        "night": "Night"
+      }
+    },
+    "applications-5": {
+      "title": "Other platforms",
+      "lead": "On someone else’s phone, be a good guest. The platform owns the bars, menus and gestures. We own the color, the titles and the words.",
+      "why": "People already know how their phone works. On iOS that means Liquid Glass bars, and on Android it means Material. Rebuilding those to look like us only makes them harder to use.",
+      "how": [
+        "Use the system’s own bars, sheets and pickers.",
+        "Run our color underneath, so it shows through.",
+        "Keep our titles, numbers and voice."
+      ],
+      "detail": [
+        {
+          "term": "Theirs",
+          "text": "Tab bars, sheets, menus, pickers, gestures, and the reader’s text size."
+        },
+        {
+          "term": "Ours",
+          "text": "Ground colors, one acid, NK57 titles and numbers, stamps, and the words."
+        },
+        {
+          "term": "On iOS",
+          "text": "Liquid Glass bars float over our color, so the orange shows through them."
+        },
+        {
+          "term": "On Android",
+          "text": "Material bars. Keep their shapes and use our color."
+        }
+      ],
+      "do": [
+        "Liquid Glass bars over our orange",
+        "Their date picker, our title",
+        "The system’s own back gesture"
+      ],
+      "dont": [
+        "A home-made iOS tab bar",
+        "Our four moves inside their app",
+        "Ignoring the reader’s larger text setting"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "The test: cover the mark. It should still feel like Crew-T, and still feel like their phone.",
+      "slots": {
+        "other-platforms-drawing-from-the-design": "Other platforms: drawing from the Design Book",
+        "ios": "iOS",
+        "liquid-glass-bars-a-sketch": "Liquid Glass bars, a sketch",
+        "messages": "Messages",
+        "quiet-hours": "Quiet hours",
+        "23-00-to-07-00": "23:00 to 07:00",
+        "on": "On",
+        "messages-this-week": "Messages this week",
+        "home": "Home",
+        "shifts": "Shifts",
+        "tanks": "Tanks",
+        "me": "Me",
+        "android": "Android",
+        "material-3-bars-a-sketch": "Material 3 bars, a sketch",
+        "theirs": "theirs",
+        "tab-bar-top-bar-sidebar": "Tab bar, top bar, sidebar",
+        "sheets-alerts-menus-pickers": "Sheets, alerts, menus, pickers",
+        "gestures-motion-haptics": "Gestures, motion, haptics",
+        "text-size-and-contrast-settings": "Text size and contrast settings",
+        "ours": "ours",
+        "black-orange-cobalt-one-acid": "Black, orange, cobalt, one acid",
+        "nk57-titles-and-numbers": "NK57 titles and numbers",
+        "stamps-meters-charts-panels": "Stamps, meters, charts, panels",
+        "the-words-and-the-mark": "The words and the mark",
+        "never": "never",
+        "glass-on-our-content-panels": "Glass on our content panels",
+        "a-fake-of-their-tab-bar": "A fake of their tab bar",
+        "our-fills-behind-their-bars": "Our fills behind their bars",
+        "their-style-without-checking-it": "Their style without checking it",
+        "off": "Off",
+        "back": "Back",
+        "settings": "Settings",
+        "add": "Add a message"
+      }
+    },
+    "applications-6": {
+      "title": "Before it ships",
+      "lead": "Twelve questions to ask before anything goes out. They take about a minute.",
+      "why": "Most mistakes are small and easy to see, but only if you look for them one at a time.",
+      "how": [
+        "Go down the list with the finished thing in front of you.",
+        "If you can’t tick one, go back to its chapter.",
+        "Ask someone else to do it too."
+      ],
+      "detail": [
+        {
+          "term": "Who checks",
+          "text": "Whoever made it goes first. Then someone who didn’t."
+        },
+        {
+          "term": "When",
+          "text": "Before it’s sent, printed or put online. Not after."
+        },
+        {
+          "term": "If one fails",
+          "text": "Fix it, then go through the whole list again. Fixes break other things."
+        }
+      ],
+      "do": [
+        "Check it on the screen people will use",
+        "Fix it, then start the list again",
+        "Do it before you send it"
+      ],
+      "dont": [
+        "Tick from memory",
+        "“It’s only a small post”",
+        "Check your own work at 2 in the morning"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "If you disagree with a question, change the guideline, not the answer.",
+      "replies": {
+        "all": "All twelve. Ship it.",
+        "none": "Nothing checked yet.",
+        "some": "{n} of 12. {left} to go.",
+        "one": "One"
+      },
+      "slots": {
+        "is-the-reading-on-black-with": "Is the reading on black, with color in one flat block?",
+        "is-text-on-black-grey-and": "Is text on black grey, and text on cobalt paper?",
+        "is-there-only-one-acid-thing": "Is there only one acid thing on the page?",
+        "does-every-line-do-a-job": "Does every line do a job?",
+        "is-it-8px-between-blocks-and": "Is it 8px between blocks and 24px inside them?",
+        "are-all-the-blocks-kept-apart": "Are all the blocks kept apart, with none touching?",
+        "is-the-name-written-crew-t": "Is the name written Crew-T, with its hyphen?",
+        "is-a-quarter-of-the-marks": "Is a quarter of the mark’s width clear around it?",
+        "are-titles-in-expanded-and-reading": "Are titles in Expanded, and reading text in Plex?",
+        "does-every-state-have-its-word": "Does every state have its word?",
+        "is-it-free-of-shadows-blur": "Is it free of shadows, blur, gradients and emoji?",
+        "have-you-cut-every-line-you": "Have you cut every line you could?",
+        "start-again": "Start again"
+      }
+    }
+  }
+}

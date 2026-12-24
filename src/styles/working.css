@@ -1,0 +1,35 @@
+/* The Components page: what the working parts need besides parts.css */
+.go { cursor: pointer; }
+.go:not(button):focus-visible, .sort:focus-visible { outline: 2px solid transparent; box-shadow: var(--focus-ring); }
+.go:not(button):is(.ct-chart, tr):focus-visible { outline: 2px solid var(--ink); outline-offset: 2px; box-shadow: none; }
+.shut { visibility: hidden; }
+#components-1 .large:hover { background: var(--glass-2) !important; }
+.ct-list > .go:hover, .ct-list > [aria-current="true"], .ct-table tbody .go:hover td { background: var(--glass-2); }
+.ct-list > .go:focus-visible { position: relative; box-shadow: none; outline: 2px solid var(--ink); outline-offset: -4px; border-radius: var(--radius-card); }
+:is(.ct-meter, .ct-bars, .ct-heat, .ct-chart, .hours).go { touch-action: pan-y; user-select: none; -webkit-user-select: none; }
+.ct-meter.go { padding: 8px 0; margin: -8px 0; }
+.at { outline: 2px solid var(--ink); outline-offset: 1px; }
+.hours { position: absolute; inset: 20px 0 0 88px; display: flex; cursor: ew-resize; } .hours s { flex: 1; }
+.ct-timeline .hours.go { cursor: ew-resize; }
+.ct-topbar:has(.bar-menu) { position: relative; }
+.bar-menu { position: absolute; z-index: 1; top: 56px; left: 8px; right: 8px; display: grid; grid-template-columns: 1fr 1fr; } .bar-menu[hidden] { display: none; }
+.ct-cal .six button { height: 36px; }
+.sort { width: 100%; height: 100%; padding: 0; border: 0; background: none; color: inherit; font: inherit; letter-spacing: inherit; text-align: inherit; border-radius: 6px; }
+.sort:hover { color: var(--ink); }
+.ask { position: absolute; top: 50%; left: 50%; translate: -50% -50%; } .ask[hidden] { display: none; }
+.ct-empty { position: relative; } .ct-empty.full > :not(.added) { visibility: hidden; }
+.added { position: absolute; left: 24px; right: 24px; top: 50%; translate: 0 -50%; } .added[hidden], .loaded[hidden] { display: none; }
+.ct-skeleton { position: relative; } .ct-skeleton i.shut { animation: none; }
+.loaded { position: absolute; inset: 0; display: flex; flex-direction: column; gap: 12px; color: var(--ink); font-family: var(--font-mono); font-size: 14px; line-height: 16px; }
+.loaded :nth-child(2) { font-family: var(--font-display); font-weight: 700; font-size: 32px; line-height: 36px; }
+/* Safari and Chrome add a cross of their own to a search field */
+.ct-input:has(> button) input::-webkit-search-cancel-button { display: none; -webkit-appearance: none; }
+/* Two rows and part of a third, so it's clear there's more */
+.found { box-sizing: border-box; max-height: 116px; overflow-y: auto; overscroll-behavior: contain; scrollbar-width: thin; } .found li { cursor: pointer; }
+.stage .found.later { display: none; }
+.ct-field:has(> .under) { position: relative; } .ct-field > .under { position: absolute; top: 100%; left: 0; margin-top: 8px; white-space: nowrap; }
+/* The Applications page */
+.screen { display: contents; } .screen[hidden] { display: none; } .screen .ct-topbar { position: relative; }
+.bar-menu.one { display: block; right: auto; width: 200px; } .bar-menu.one[hidden] { display: none; }
+.in .ct-btn:disabled { opacity: .45; cursor: default; }
+:is(#applications-1, #applications-2) .in .go:focus-visible { outline: 4px solid var(--ink); outline-offset: -4px; box-shadow: none; }

@@ -1,0 +1,307 @@
+{
+  "name": "Motion",
+  "intro": "Things click like a clock, then hold still. The logo itself never moves.",
+  "description": "Things click like a clock, then hold still. The logo itself never moves.",
+  "sections": {
+    "motion-1": {
+      "title": "The four moves",
+      "lead": "Every pattern gets one move. The dial turns, the meter fills, the static flips and the grid cuts.",
+      "why": "Fades and bounces belong to everyone. These four come from our own parts, so a two-second clip still looks like us.",
+      "how": [
+        "Covers: turn. Numbers: fill.",
+        "Names and titles: flip. Changing scenes: cut.",
+        "Use one move at a time, then stop."
+      ],
+      "detail": [
+        {
+          "term": "Turn",
+          "text": "Tiles click round a quarter at a time. It opens the logo intro."
+        },
+        {
+          "term": "Fill",
+          "text": "Blocks light up one by one and stop on the number. The only move an app uses."
+        },
+        {
+          "term": "Flip",
+          "text": "Letters shuffle through noise until the word locks in."
+        },
+        {
+          "term": "Cut",
+          "text": "Flat blocks land until they’ve become the next scene."
+        }
+      ],
+      "do": [
+        "Tiles turn, then stop",
+        "A meter fills to its number, once",
+        "A title flips in, letter by letter"
+      ],
+      "dont": [
+        "A title that fades up",
+        "A meter that fills and empties for fun",
+        "Turn, flip and cut in the same second"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "If a move doesn’t come from a pattern, leave it out. Nothing fades, floats or bounces.",
+      "slots": {
+        "the-four-moves-drawing-from-the": "The four moves: drawing from the Design Book",
+        "quarter-tiles-turning-around-the-mark": "Quarter tiles turning around the mark",
+        "turn": "Turn",
+        "tiles-click-round-a-quarter-at": "Tiles click round, a quarter at a time.",
+        "covers-and-the-way-into-the": "Covers, and the way into the logo.",
+        "a-meter-filling": "A meter filling",
+        "fill": "Fill",
+        "segments-light-up-and-stop-on": "Segments light up and stop on the number.",
+        "numbers-progress-loading": "Numbers, progress, loading.",
+        "letters-flipping-until-they-read-crew": "Letters flipping until they read crew-t",
+        "flip": "Flip",
+        "noise-until-one-word-locks-in": "Noise, until one word locks in.",
+        "names-and-titles": "Names and titles.",
+        "color-blocks-landing-on-a-grid": "Color blocks landing on a grid",
+        "cut": "Cut",
+        "blocks-land-until-they-are-the": "Blocks land until they are the next scene.",
+        "getting-from-one-thing-to-another": "Getting from one thing to another.",
+        "try-it-play-each-move": "Try it: play each move",
+        "each-move-plays-once-then-holds": "Each move plays once, then holds. That’s the whole idea."
+      }
+    },
+    "motion-2": {
+      "title": "Easing",
+      "lead": "Easing is how a move speeds up and slows down. We use three curves: one for arriving, one for leaving, one for crossing the screen.",
+      "why": "Something that moves at one speed looks dead. We draw a smooth curve, then keep only twelve points a second, so it clicks from one to the next like a machine.",
+      "how": [
+        "Coming in: ease out. It starts fast, then settles.",
+        "Leaving: ease in. It starts slow, then it’s gone.",
+        "Moving across: ease in-out. It’s slow at both ends."
+      ],
+      "detail": [
+        {
+          "term": "Ease out",
+          "text": "0, 0.7, 0.4, 1. For blocks landing and bars filling."
+        },
+        {
+          "term": "Ease in",
+          "text": "0.6, 0, 1, 0.3. For tiles closing and bars emptying."
+        },
+        {
+          "term": "Ease in-out",
+          "text": "0.7, 0, 0.3, 1. For turns, and anything that stays on screen."
+        },
+        {
+          "term": "What the numbers are",
+          "text": "Two points that bend the curve. Paste all four into a design app or into CSS."
+        }
+      ],
+      "do": [
+        "A block that lands and stays",
+        "The same curve for the same kind of move",
+        "A tile that leaves faster than it came"
+      ],
+      "dont": [
+        "A button that bounces",
+        "A panel that floats in slowly",
+        "One speed from start to end"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "No springs, and nothing that goes too far and comes back. A machine doesn’t miss.",
+      "slots": {
+        "easing-drawing-from-the-design-book": "Easing: drawing from the Design Book",
+        "ease-out-curve": "Ease out curve",
+        "ease-out": "Ease out",
+        "coming-in": "Coming in",
+        "fast-then-settles-blocks-landing-bars": "Fast, then settles. Blocks landing, bars filling.",
+        "ease-in-curve": "Ease in curve",
+        "ease-in": "Ease in",
+        "leaving": "Leaving",
+        "slow-then-gone-tiles-closing-bars": "Slow, then gone. Tiles closing, bars emptying.",
+        "ease-in-out-curve": "Ease in-out curve",
+        "ease-in-out": "Ease in-out",
+        "moving-across": "Moving across",
+        "slow-at-both-ends-turns-and": "Slow at both ends. Turns, and anything that stays on screen.",
+        "one-block-four-ticks": "One block, slowed to twelve ticks"
+      }
+    },
+    "motion-3": {
+      "title": "Timing",
+      "lead": "Everything runs on one clock with twelve ticks a second. One tick is 83 milliseconds.",
+      "why": "Films, slides and screens feel related when they share a beat. A long rest after a short move gives people time to read.",
+      "how": [
+        "One letter or one segment: 1 tick.",
+        "A tile turning or a block landing: 4 ticks, a third of a second.",
+        "Then hold for at least 12 ticks, one second."
+      ],
+      "detail": [
+        {
+          "term": "1 tick, 83ms",
+          "text": "One letter flips. One block lights."
+        },
+        {
+          "term": "4 ticks, 333ms",
+          "text": "A tile turns. A block lands or leaves."
+        },
+        {
+          "term": "12 ticks, 1 second",
+          "text": "A meter fills to its number."
+        },
+        {
+          "term": "Hold, 1 second or more",
+          "text": "Long enough to read the words twice."
+        }
+      ],
+      "do": [
+        "A third of a second to move, two seconds to read",
+        "Tiles that start one tick apart",
+        "A cut on the beat"
+      ],
+      "dont": [
+        "A two-second slide between screens",
+        "Everything starting at once",
+        "The next line arriving before you’ve read the last"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "The rest is always longer than the move before it. Start neighbors one tick apart, so they move like a wave.",
+      "slots": {
+        "timing-drawing-from-the-design-book": "Timing: drawing from the Design Book",
+        "1-tick": "1 tick",
+        "83-ms": "83 ms",
+        "one-letter-flips-one-segment-lights": "One letter flips. One segment lights.",
+        "4-ticks": "4 ticks",
+        "333-ms": "333 ms",
+        "a-tile-turns-a-block-lands": "A tile turns. A block lands or leaves.",
+        "12-ticks": "12 ticks",
+        "1-second": "1 second",
+        "a-meter-fills-to-its-number": "A meter fills to its number.",
+        "12-or-more": "12 or more",
+        "1-second-2": "1 second +",
+        "words-hold-still-so-people-can": "Words hold still, so people can read them.",
+        "the-logo-intro-tick-by-tick": "The logo intro, tick by tick",
+        "tiles-open": "Tiles open",
+        "tiles-turn": "Tiles turn",
+        "tiles-close": "Tiles close",
+        "name-flips-in": "Name flips in",
+        "hold": "Hold",
+        "0-s": "0 s",
+        "3-s": "3 s"
+      }
+    },
+    "motion-4": {
+      "title": "The film",
+      "lead": "Two finished pieces to use or learn from: a 15-second film and a 3-second logo intro. The strip shows which move happens when.",
+      "why": "Rules are easier to copy when you can see them working. Each scene in the film uses one move, and a cut gets you to the next.",
+      "how": [
+        "Start your own video with the logo intro.",
+        "Give each scene one move and one thing to say.",
+        "End on the name, and stop there."
+      ],
+      "detail": [
+        {
+          "term": "Size",
+          "text": "1920 by 1080, 24 frames a second. Every drawing stays for two frames, which makes twelve ticks."
+        },
+        {
+          "term": "Sound",
+          "text": "None. If you add music, cut on the beat."
+        },
+        {
+          "term": "In the film",
+          "text": "Flip, cut, fill, turn, then the name. One move per scene."
+        },
+        {
+          "term": "In the intro",
+          "text": "Tiles open, turn and close, then the name flips in and holds."
+        }
+      ],
+      "do": [
+        "Logo intro, your film, the name",
+        "One number in one scene",
+        "Holding the last frame"
+      ],
+      "dont": [
+        "The logo intro at the start and the end",
+        "Music that fights the ticks",
+        "Quoting the 87%"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "Both are silent. The 87% in the film is a made-up number, so don’t quote it.",
+      "slots": {
+        "the-film-15-seconds": "The film, 15 seconds",
+        "the-logo-intro-3-seconds": "The logo intro, 3 seconds",
+        "the-film-drawing-from-the-design": "The film: drawing from the Design Book",
+        "film-15-seconds": "Film, 15 seconds",
+        "film-frame-flip-one-letter-a": "Film frame: flip, one letter a tick",
+        "flip-one-letter-a-tick": "flip, one letter a tick",
+        "film-frame-hold": "Film frame: hold",
+        "hold": "hold",
+        "film-frame-cut": "Film frame: cut",
+        "cut": "cut",
+        "film-frame-fill-ease-out": "Film frame: fill, ease out",
+        "fill-ease-out": "fill, ease out",
+        "film-frame-tiles-open": "Film frame: tiles open",
+        "tiles-open": "tiles open",
+        "film-frame-turn-ease-in-out": "Film frame: turn, ease in-out",
+        "turn-ease-in-out": "turn, ease in-out",
+        "film-frame-name-and-stop": "Film frame: name, and stop",
+        "name-and-stop": "name, and stop",
+        "logo-intro-3-seconds": "Logo intro, 3 seconds",
+        "film-frame-open": "Film frame: open",
+        "open": "open",
+        "film-frame-turn": "Film frame: turn",
+        "turn": "turn",
+        "film-frame-close-ease-in": "Film frame: close, ease in",
+        "close-ease-in": "close, ease in"
+      }
+    },
+    "motion-5": {
+      "title": "Where it moves",
+      "lead": "Posters and films move. Tools don’t. In an app, only loading and changing values get a move, and that move is fill.",
+      "why": "Movement asks for attention. In a film that’s the job. In a dashboard it’s a delay, and nobody wants to wait for a tool to finish its trick.",
+      "how": [
+        "Find your format in the table.",
+        "Use the move listed there, and nothing else.",
+        "Check that the piece still works as a still picture."
+      ],
+      "detail": [],
+      "do": [
+        "A poster loop that rests for longer than it moves",
+        "Numbers in an app that change at once",
+        "A still picture that works by itself"
+      ],
+      "dont": [
+        "A pattern moving behind a form",
+        "Anything that flashes more than three times a second",
+        "A loop that never stops in a dashboard"
+      ],
+      "stamp": "DANGER",
+      "watchOut": "Some people get sick from motion. If their device asks for less, show the finished frame. Never flash more than three times a second.",
+      "slots": {
+        "where": "Where",
+        "what-moves": "What moves",
+        "and": "And",
+        "why": "Why",
+        "film-and-posts": "Film and posts",
+        "all-four-one-at-a-time": "All four, one at a time",
+        "a-cut-between-scenes": "A cut between scenes",
+        "people-came-to-watch": "People came to watch.",
+        "slides": "Slides",
+        "a-cut-between-slides": "A cut between slides",
+        "one-move-on-a-slide-once": "One move on a slide, once",
+        "youre-talking-the-slide-shouldnt": "You’re talking. The slide shouldn’t.",
+        "stories": "Stories",
+        "one-move-then-hold": "One move, then hold",
+        "words-stay-still-from-the-start": "Words stay still from the start",
+        "theyre-gone-in-seconds": "They’re gone in seconds.",
+        "app-and-dashboard": "App and dashboard",
+        "fill-for-loading-and-values": "Fill, for loading and values",
+        "everything-else-changes-at-once": "Everything else changes at once",
+        "people-are-working": "People are working.",
+        "someone-elses-platform": "Someone else’s platform",
+        "theirs": "Theirs",
+        "their-bars-and-sheets-move-their": "Their bars and sheets move their way",
+        "its-their-phone": "It’s their phone.",
+        "less-motion-switched-on": "Less motion switched on",
+        "nothing": "Nothing",
+        "show-the-finished-frame": "Show the finished frame",
+        "some-people-get-sick-from-motion": "Some people get sick from motion."
+      }
+    }
+  }
+}

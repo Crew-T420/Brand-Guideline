@@ -1,0 +1,23 @@
+---
+// The design system parts of a section: live on three grounds, the details, and the HTML to copy.
+import Icon from './Icon.astro';
+import Part from './Part.astro';
+import { text } from '../site.js';
+import { inline } from '../lib/fragment.js';
+const { names, t } = Astro.props;
+const ui = text(Astro.currentLocale, 'site');
+const grounds = [['black', ui.black], ['orange', ui.orange], ['blue', ui.cobalt]];
+---
+<div class="srcs">
+  {names.map((name) => (
+    <details>
+      <summary><span>{t[name].title}</span><Icon name="chevron-down" size={20} /></summary>
+      <div class="live entry-unrelated">
+        <div class="lh"><div class="ct-tabs" role="group" aria-label={ui.background} data-ground>{grounds.map(([v, label], i) => <button type="button" data-v={v} aria-current={i === 0 ? 'page' : undefined}>{label}</button>)}</div></div>
+        <div class="stage" data-theme="black"><Part name={name} /></div>
+      </div>
+      {t[name].details && <div class="nt"><h4>{t[name].heading}</h4><ul>{t[name].details.map((x) => <li set:html={inline(x)} />)}</ul></div>}
+      <div class="cd entry-unrelated"><button type="button" class="ct-btn" data-code>{ui.copy}</button><pre><code><Part name={name} code /></code></pre></div>
+    </details>
+  ))}
+</div>

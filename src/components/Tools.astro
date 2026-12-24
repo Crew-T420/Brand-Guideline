@@ -1,0 +1,77 @@
+---
+// Three makers. Each one draws in the browser with src/scripts/try/<name>.js and saves SVG or PNG.
+import Page from '../layouts/Page.astro';
+import Opener from './Opener.astro';
+import Icon from './Icon.astro';
+import Pick from './fields/Pick.astro';
+import Write from './fields/Write.astro';
+import { chapters, href, label, text } from '../site.js';
+const locale = Astro.currentLocale, t = text(locale, 'tools'), ui = text(locale, 'site'), u = t.ui;
+const me = chapters.find((c) => c.id === 'tools'), next = chapters.find((c) => c.id === 'resources');
+// "2.3 Mark and name", from the id of a section
+const section = (id) => {
+  const [chapter, n] = id.split('-');
+  return { to: `${href(locale, chapter)}#${id}`, number: `${label(chapters.find((c) => c.id === chapter))}.${n}`, title: text(locale, chapter).sections[id].title };
+};
+const tools = [{ id: 'lockup', rule: 'logo-3' }, { id: 'card', rule: 'graphics-4' }, { id: 'number', rule: 'applications-1' }];
+const colors = { orange: '#ff3d00', black: '#000000', paper: '#f5f5f5', cobalt: '#0762c8', hazard: '#ffd100', alarm: '#ff0727', acid: '#b0f700' };
+const sizes = ['post', 'story', 'slide'].map((v) => [v, u[v]]), grounds = [['black', u.black], ['orange', u.orange], ['blue', u.cobalt]];
+const patterns = ['dial', 'static', 'halftone', 'meter', 'none'].map((v) => [v, u[v]]), onOff = [['on', u.on], ['off', u.off]];
+---
+<Page id="tools" title={t.name} description={t.description} move="cut">
+  <Opener id="tools" number={label(me)} title={t.name} />
+  <div class="top g"><h2>{t.heading}</h2><div>
+    <p class="lead">{t.intro}</p><p class="hint">{t.private}</p>
+    <nav class="toc" aria-label={ui.onThisPage}><ul>{[...tools.map(({ id }) => t.tools[id].title), t.more.title].map((title, i) => <li><a href={`#tools-${i + 1}`}><span>{label(me)}.{i + 1}</span> {title}<Icon name="arrow-right" size={20} turn={90} /></a></li>)}</ul></nav>
+  </div></div>
+  {tools.map(({ id, rule }, i) => {
+    const own = t.tools[id], from = section(rule);
+    return (
+      <section class="sec" id={`tools-${i + 1}`}>
+        <header><h2><span class="n">{label(me)}.{i + 1}</span> <span>{own.title}</span></h2></header>
+        <p class="lead">{own.lead}</p>
+        <div class="try maker" data-demo={id} data-replies={JSON.stringify(own.replies)}>
+          <div class="tb">
+            <div class="stage" data-theme="black"><div class="made"></div></div>
+            <div class="ctl">
+              {id === 'lockup' && <>
+                <Write name="words" words={own.words} start={own.start} most={40} />
+                <Pick name="with" words={own.kind} options={[['pair', own.pair], ['alone', own.alone]]} now="pair" />
+                <div class="ct-field"><span>{u.background}</span><div class="chips" role="group" aria-label={u.background} data-seg="bg">{Object.entries(colors).map(([c, hex]) => <button type="button" data-v={hex} aria-label={u[c]} title={u[c]} style={`background:${hex}`} aria-current={c === 'black' ? 'page' : undefined}></button>)}</div></div>
+                <Pick name="show" words={own.show} options={onOff} now="on" />
+                <Pick name="back" words={own.back} options={onOff} now="on" />
+              </>}
+              {id === 'card' && <>
+                <Write name="words" words={own.words} start={own.start} most={90} />
+                <Pick name="size" words={u.size} options={sizes} now="post" />
+                <Pick name="on" words={u.background} options={grounds} now="orange" />
+                <Pick name="over" words={u.pattern} options={patterns} now="dial" />
+              </>}
+              {id === 'number' && <>
+                <Write name="figure" words={own.figure} start={own.figureStart} most={12} />
+                <Write name="counts" words={own.counts} start={own.countsStart} most={80} />
+                <label class="ct-field"><span class="rl2">{own.level}<output data-out="level">70%</output></span><span class="ct-slider" style="--v:70%"><i></i><i></i><input class="ct-hit" type="range" data-k="level" data-u="%" min="0" max="100" step="5" value="70" /><b></b></span></label>
+                <Pick name="size" words={u.size} options={sizes} now="slide" />
+                <Pick name="on" words={u.background} options={grounds} now="blue" />
+              </>}
+              <div class="acts">
+                {id === 'card' && <button type="button" class="ct-btn" data-do="mix"><Icon name="refresh-cw" size={20} />{u.shuffle}</button>}
+                <button type="button" class="ct-btn ct-btn--primary" data-do="png"><Icon name="download" size={20} />{u.savePng}</button>
+                <button type="button" class="ct-btn" data-do="svg"><Icon name="download" size={20} />{u.saveSvg}</button>
+                {id === 'lockup' && <button type="button" class="ct-btn" data-svg data-copy=""><Icon name="copy" size={20} /><span data-lab>{u.copySvg}</span></button>}
+              </div>
+            </div>
+          </div>
+          <p class="ver" role="status"><span class="ct-stamp" data-st>OK</span><span data-say></span></p>
+        </div>
+        <p class="hint">{t.rule}: <a href={from.to}>{from.number} {from.title}</a></p>
+      </section>
+    );
+  })}
+  <section class="sec" id="tools-4">
+    <header><h2><span class="n">{label(me)}.4</span> <span>{t.more.title}</span></h2></header>
+    <p class="lead">{t.more.lead}</p>
+    <nav class="toc" aria-label={t.more.title}><ul>{Object.entries(t.more.list).map(([id, words]) => <li><a href={section(id).to}><span>{section(id).number}</span> {words}<Icon name="arrow-right" size={20} /></a></li>)}</ul></nav>
+  </section>
+  <a class="next" data-theme="orange" href={href(locale, 'resources')}><span class="n">{ui.appendix}</span><span class="g"><span class="big">{label(next)}</span><span class="big nx">{ui.names.resources}<Icon name="arrow-right" size={48} /></span></span></a>
+</Page>

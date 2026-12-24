@@ -1,0 +1,360 @@
+{
+  "name": "ตัวอักษร",
+  "intro": "ฟอนต์สี่แบบ สเกลเดียว ตัวหนึ่งพูด ตัวหนึ่งอธิบาย ตัวหนึ่งสำหรับโค้ด และอีกตัวสำหรับภาษาไทย",
+  "description": "ฟอนต์สี่แบบ สเกลเดียว ตัวหนึ่งพูด ตัวหนึ่งอธิบาย ตัวหนึ่งสำหรับโค้ด และอีกตัวสำหรับภาษาไทย",
+  "sections": {
+    "type-1": {
+      "title": "เสียงสี่แบบ",
+      "lead": "NK57 Monospace พูดเรื่องใหญ่ IBM Plex Sans อธิบาย IBM Plex Mono ใช้กับอะไรก็ตามที่คุณจะคัดลอกหรือพิมพ์ Anuphan ใช้กับภาษาไทย",
+      "why": "NK57 กว้าง แข็งแบบเครื่องจักร และห้วนนิด ๆ ดีมากกับหัวเรื่อง แต่อ่านทั้งย่อหน้าแล้วเหนื่อย เลยให้ฟอนต์ที่นิ่งกว่าทำหน้าที่อ่าน",
+      "how": [
+        "ชื่อ หัวเรื่อง หรือตัวเลข: NK57",
+        "มากกว่าหนึ่งบรรทัด: IBM Plex Sans",
+        "โค้ด ชื่อไฟล์ หรือค่าสี: IBM Plex Mono"
+      ],
+      "detail": [],
+      "do": [
+        "หัวเรื่องใช้ NK57 ย่อหน้าใช้ Plex Sans",
+        "ชื่อไฟล์ใช้ Plex Mono",
+        "ภาษาไทยใช้ Anuphan"
+      ],
+      "dont": [
+        "ทั้งย่อหน้าเป็น NK57",
+        "หัวเรื่องเป็น Plex Sans",
+        "Arial เพราะมันมีอยู่แล้ว"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "อย่าเพิ่มตัวที่ห้า ฟอนต์ทั้งสี่แบบใช้ฟรี และมาพร้อมใบอนุญาต",
+      "downloads": {
+        "fonts": "ฟอนต์ทั้งหมด"
+      },
+      "slots": {
+        "nk57-monospace-sample-click-to-edit": "ตัวอย่าง NK57 Monospace คลิกเพื่อแก้",
+        "tank-at-70": "Tank at 70%",
+        "nk57-monospace": "NK57 Monospace",
+        "job": "หน้าที่",
+        "it-speaks-the-name-titles-big": "มันพูด ชื่อ หัวเรื่อง ตัวเลขใหญ่ ป้าย และตรา",
+        "character": "นิสัย",
+        "wide-mechanical-slightly-rude-every-letter": "กว้าง แข็งแบบเครื่องจักร ห้วนนิด ๆ ทุกตัวอักษรกินที่เท่ากัน",
+        "good-to-know": "ควรรู้",
+        "five-widths-and-several-weights-no": "ความกว้างห้าแบบ น้ำหนักหลายแบบ ไม่มีตัวอักษรไทย ใช้ฟรี",
+        "ibm-plex-sans-sample-click-to": "ตัวอย่าง IBM Plex Sans คลิกเพื่อแก้",
+        "pump-2-is-off-since-14": "Pump 2 is off since 14:00.",
+        "ibm-plex-sans": "IBM Plex Sans",
+        "it-explains-running-text-buttons-tables": "มันอธิบาย เนื้อความ ปุ่ม ตาราง คำแนะนำ",
+        "calm-a-bit-square-easy-to": "นิ่ง เหลี่ยมนิด ๆ อ่านนาน ๆ ได้สบาย",
+        "if-the-text-is-longer-than": "ถ้าข้อความยาวเกินหนึ่งบรรทัด ใช้ตัวนี้",
+        "ibm-plex-mono-sample-click-to": "ตัวอย่าง IBM Plex Mono คลิกเพื่อแก้",
+        "pump-2-off-0o-1li": "pump_2 = off  # 0O 1lI",
+        "ibm-plex-mono": "IBM Plex Mono",
+        "its-for-the-machine-code-commands": "สำหรับเครื่อง โค้ด คำสั่ง ชื่อไฟล์ ค่าสี ชื่อโทเคน",
+        "neutral-the-zero-has-a-dot": "เป็นกลาง เลขศูนย์มีจุด เลยไม่สับสนกับตัว O",
+        "if-someone-will-copy-it-or": "ถ้าจะมีคนคัดลอกหรือพิมพ์ตาม ใช้ตัวนี้",
+        "anuphan-sample-click-to-edit": "ตัวอย่าง Anuphan คลิกเพื่อแก้",
+        "anuphan": "Anuphan",
+        "all-thai-text-at-any-size": "ภาษาไทยทั้งหมด ทุกขนาด รวมถึงหัวเรื่อง",
+        "modern-and-open-close-in-feeling": "ทันสมัย โปร่ง ให้ความรู้สึกใกล้กับ Plex Sans",
+        "it-needs-taller-lines-1-7": "ต้องใช้บรรทัดสูงกว่า: 1.7 เท่าของขนาดตัวหนังสือ"
+      }
+    },
+    "type-2": {
+      "title": "ตระกูลเดียว ความกว้างห้าแบบ",
+      "lead": "NK57 มีความกว้างห้าแบบ ตั้งแต่ Condensed ถึง Expanded ตัวเลขข้าง ๆ คือความกว้างของตัวอักษรหนึ่งตัวเทียบกับขนาดตัวหนังสือ",
+      "why": "ความกว้างทำงานเหมือนน้ำเสียง Expanded ประกาศ Normal บอก Semi-Condensed พึมพำ ได้อารมณ์ห้าแบบโดยไม่ต้องเปลี่ยนฟอนต์",
+      "how": [
+        "ใช้ Expanded Bold กับชื่อและหัวเรื่อง",
+        "ใช้ Normal กับป้ายและข้อความใหญ่",
+        "ใช้ Semi-Condensed กับหมายเหตุ และ Condensed กับตารางแน่น ๆ"
+      ],
+      "detail": [
+        {
+          "term": "Condensed, 0.486",
+          "text": "ใส่ตัวอักษรต่อบรรทัดได้ราวสองเท่าของ Expanded ใช้กับตาราง"
+        },
+        {
+          "term": "Semi-Condensed, 0.582",
+          "text": "หมายเหตุและข้อความแบรนด์สั้น ๆ"
+        },
+        {
+          "term": "Normal, 0.677",
+          "text": "ป้าย ตรา และข้อความใหญ่ เช่น stays critical*"
+        },
+        {
+          "term": "Semi-Expanded, 0.773",
+          "text": "ตัวสำรอง แทบไม่ได้ใช้"
+        },
+        {
+          "term": "Expanded, 0.869",
+          "text": "ชื่อ หัวเรื่อง และตัวเลขใหญ่"
+        }
+      ],
+      "do": [
+        "ใช้ความกว้างที่แคบลงเมื่อหัวเรื่องไม่พอดี",
+        "Expanded กับหนึ่งหรือสองคำ",
+        "Condensed ในตารางแน่น ๆ"
+      ],
+      "dont": [
+        "บีบตัวอักษรเองเหลือ 80%",
+        "ความกว้างสามแบบในหัวข้อเดียว",
+        "Expanded กับประโยคเต็มที่ตัวเล็ก"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "ข้อความไม่พอดี? ลองความกว้างที่แคบลงก่อนลดขนาด อย่าบีบตัวอักษรเอง",
+      "replies": {
+        "over": "ไม่พอดี ลองความกว้างที่แคบลงก่อนลดขนาด",
+        "title": "Expanded Bold: หัวเรื่องของเราหน้าตาแบบนี้",
+        "small": "Expanded ใช้กับคำใหญ่ คำเล็กใช้ Normal",
+        "ok": "{n} ตัวอักษร กว้าง {width}px ทุกตัวกินที่เท่ากัน"
+      },
+      "slots": {
+        "one-family-five-widths-drawing-from": "ตระกูลเดียว ความกว้างห้าแบบ: ภาพจาก Design Book",
+        "condensed": "Condensed",
+        "tight-tables": "ตารางแน่น ๆ",
+        "critical": "critical*",
+        "semi-condensed": "Semi-Condensed",
+        "side-notes": "หมายเหตุ",
+        "normal": "Normal",
+        "labels-statements": "ป้าย ข้อความใหญ่",
+        "semi-expanded": "Semi-Expanded",
+        "spare": "ตัวสำรอง",
+        "expanded": "Expanded",
+        "the-name-titles": "ชื่อ หัวเรื่อง",
+        "the-number-is-how-wide-one": "ตัวเลขคือความกว้างของตัวอักษรหนึ่งตัวเทียบกับขนาดตัวหนังสือ ความกว้างคือน้ำเสียง: Expanded ประกาศ Semi-Condensed พึมพำ เปลี่ยนความกว้างก่อนเปลี่ยนขนาด",
+        "light": "Light",
+        "book": "Book",
+        "regular": "Regular",
+        "semibold": "SemiBold",
+        "bold": "Bold",
+        "extrabold": "ExtraBold",
+        "try-it-set-your-own-words": "ลองดู: เรียงคำของคุณเอง",
+        "your-words": "คำของคุณ (NK57 มีแต่ตัวอักษรอังกฤษ)",
+        "width": "ความกว้าง",
+        "semi": "Semi",
+        "wide": "Wide",
+        "weight": "น้ำหนัก",
+        "size": "ขนาด",
+        "48px": "48px"
+      }
+    },
+    "type-3": {
+      "title": "สเกล",
+      "lead": "สไตล์ตัวหนังสือสิบสี่แบบ ตั้งแต่ 80px ลงมาถึง 12px แต่ละแบบกำหนดขนาด ความสูงบรรทัด และฟอนต์ไว้แล้ว ไม่ต้องคิดเอง ใน “18 / 28” 18 คือขนาดตัวหนังสือ 28 คือความสูงบรรทัด หน่วยเป็นพิกเซลทั้งคู่",
+      "why": "ขนาดที่เกือบเท่ากันดูเหมือนทำพลาด รายการตายตัวทำให้แต่ละขั้นต่างกันชัด และทำให้หน้าของสองคนดูเหมือนคนเดียวทำ",
+      "how": [
+        "เลือกสไตล์ใหญ่หนึ่งแบบให้สิ่งหลัก",
+        "เลือกสไตล์อ่านหนึ่งแบบให้ที่เหลือ ปกติคือ body",
+        "เพิ่มแบบที่สาม เช่น caption เฉพาะเมื่อจำเป็น"
+      ],
+      "detail": [],
+      "do": [
+        "display-xl กับ body",
+        "title กับ body-sm",
+        "caption ใต้กราฟ"
+      ],
+      "dont": [
+        "17px เพราะ 18 ใหญ่ไป",
+        "ตัวหนังสือห้าขนาดในการ์ดเดียว",
+        "ตัวหนังสือเล็กกว่า 12px"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "อย่าคิดขนาดระหว่างกลางขึ้นเอง ถ้าทั้งสิบสี่แบบไม่พอดี ปัญหามักอยู่ที่การจัดวาง",
+      "slots": {
+        "copy-the-token": "คัดลอกโทเคน",
+        "display-xl": "display-xl",
+        "the-name-and-one-hero-word": "ชื่อ และคำเด่นหนึ่งคำในหน้า",
+        "statement": "statement",
+        "stays-critical": "stays critical*",
+        "one-line-mottos-set-from-the": "คำขวัญบรรทัดเดียว จัดชิดซ้าย",
+        "display-lg": "display-lg",
+        "chapter-names-and-the-number-in": "ชื่อบท และตัวเลขในการ์ดตัวเลข",
+        "headline": "headline",
+        "launch-window-opens": "Launch window opens",
+        "light-slide-headlines": "ตัวบาง ใช้กับหัวข้อสไลด์",
+        "title": "title",
+        "panel-title": "Panel title",
+        "panels-sections-and-table-names": "ชื่อแผง หัวข้อ และตาราง",
+        "thai": "thai",
+        "thai-reading-text": "ข้อความภาษาไทย",
+        "body-lg": "body-lg",
+        "lead-paragraphs-in-ibm-plex-sans": "Lead paragraphs in IBM Plex Sans",
+        "the-first-lines-of-a-page": "บรรทัดแรก ๆ ของหน้า แบบที่ใช้ในเว็บนี้",
+        "body": "body",
+        "running-text-in-ibm-plex-sans": "Running text in IBM Plex Sans",
+        "the-default-use-this-if-youre": "ค่าเริ่มต้น ไม่แน่ใจก็ใช้อันนี้",
+        "note": "note",
+        "side-notes-beside-a-big-headline": "Side notes, beside a big headline",
+        "short-brand-copy-next-to-something": "ข้อความแบรนด์สั้น ๆ ข้างของใหญ่",
+        "body-sm": "body-sm",
+        "table-cells-helper-text-footnotes": "Table cells, helper text, footnotes",
+        "small-text-people-still-have-to": "ตัวหนังสือเล็กที่คนยังต้องอ่าน",
+        "code": "code",
+        "background-var-ground": "background: var(--ground);",
+        "code-blocks-and-values-to-copy": "บล็อกโค้ดและค่าที่ให้คัดลอก",
+        "label": "label",
+        "field-labels-and-units": "Field labels and units",
+        "names-of-things-above-or-beside": "ชื่อของสิ่งต่าง ๆ อยู่ข้างบนหรือข้าง ๆ",
+        "code-sm": "code-sm",
+        "fonts-ibmplexmono-regular-woff2": "fonts/IBMPlexMono-Regular.woff2",
+        "code-inside-tables": "โค้ดในตาราง",
+        "caption": "caption",
+        "2-1-09-41-axis-ticks": "2.1   09:41   axis ticks",
+        "page-numbers-and-chart-axes-the": "เลขหน้าและแกนกราฟ ขนาดเล็กที่สุดที่มี",
+        "click-a-styles-name-to-copy": "คลิกชื่อสไตล์เพื่อคัดลอกโทเคน"
+      }
+    },
+    "type-4": {
+      "title": "ทุกตัวอักษรคือกล่อง",
+      "lead": "ในฟอนต์ monospace ทุกตัวอักษรกว้างเท่ากัน ลูกน้ำกว้างเท่ากับเลขแปด",
+      "why": "ตัวเลขตรงแนวกันเอง หลักหน่วยอยู่ใต้หลักหน่วย เลยเทียบได้ในแวบเดียว นับได้ด้วย: หมายเหตุแบบ Semi-Condensed ใส่ได้ 33 ตัวอักษรต่อบรรทัด",
+      "how": [
+        "จัดคอลัมน์ตัวเลขชิดขวา",
+        "นับตัวอักษรดูว่าหัวเรื่องพอดีไหม ก่อนวางจริง",
+        "เช็กความกว้างที่คุณใช้ในตาราง"
+      ],
+      "detail": [
+        {
+          "term": "คิดเลข",
+          "text": "ขนาดตัวหนังสือคูณเลขความกว้าง ได้ความกว้างของตัวอักษรหนึ่งตัว 48px Expanded: 48 × 0.869 = 41.7px"
+        },
+        {
+          "term": "จะพอดีไหม",
+          "text": "เอาพื้นที่หารด้วยเลขนั้น ในที่กว้าง 346px ใส่ 48px Expanded ได้ 8 ตัวอักษร"
+        },
+        {
+          "term": "ลูกน้ำกับจุด",
+          "text": "กินเต็มกล่องเหมือนกัน 4,200 เลยเป็นห้ากล่อง ไม่ใช่สี่"
+        }
+      ],
+      "do": [
+        "4,200 อยู่บน 900 จัดชิดขวา",
+        "ใส่หน่วยที่หัวตารางครั้งเดียว",
+        "หัวเรื่องในที่แคบไม่เกิน 22 ตัวอักษร"
+      ],
+      "dont": [
+        "ตัวเลขจัดชิดซ้าย",
+        "ตัวเลขจัดกลางในคอลัมน์",
+        "ถ่างตัวอักษรให้เต็มบรรทัด"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "อย่าปรับระยะระหว่างตัวอักษร กล่องคือหัวใจของเรื่องนี้",
+      "slots": {
+        "every-letter-is-a-box-drawing": "ทุกตัวอักษรคือกล่อง: ภาพจาก Design Book",
+        "width-at-18px": "ความกว้างที่ 18px",
+        "one-character": "ตัวอักษรหนึ่งตัว",
+        "in-346px": "ในที่กว้าง 346px",
+        "in-1330px": "ในที่กว้าง 1330px",
+        "condensed": "Condensed",
+        "8-7px": "8.7px",
+        "semi-condensed": "Semi-Condensed",
+        "10-5px": "10.5px",
+        "normal": "Normal",
+        "12-2px": "12.2px",
+        "semi-expanded": "Semi-Expanded",
+        "13-9px": "13.9px",
+        "expanded": "Expanded",
+        "15-6px": "15.6px"
+      }
+    },
+    "type-5": {
+      "title": "โค้ด",
+      "lead": "IBM Plex Mono ใช้กับโค้ด คำสั่ง ชื่อไฟล์ ค่าสี และชื่อโทเคน ถ้าจะมีคนคัดลอกหรือพิมพ์ตาม ใช้ตัวนี้",
+      "why": "NK57 ก็เป็น monospace แต่เลือกมาเพราะท่าที โค้ดต้องการฟอนต์ที่ไม่ขวางทาง และเลขศูนย์ที่ไม่มีทางสับสนกับตัว O",
+      "how": [
+        "วางโค้ดบนแผงเข้ม ใช้สีเดียว",
+        "ให้คอมเมนต์เบากว่าโค้ด",
+        "คงทุกเว้นวรรคและตัวพิมพ์ใหญ่เล็กไว้ตามที่พิมพ์"
+      ],
+      "detail": [
+        {
+          "term": "ศูนย์กับ O",
+          "text": "Plex Mono ใส่จุดในเลขศูนย์ เลยไม่ปนกับตัวอักษร"
+        },
+        {
+          "term": "1, l และ I",
+          "text": "ทั้งสามตัวหน้าตาต่างกัน ในรหัสผ่านหรือชื่อไฟล์ เรื่องนี้สำคัญ"
+        },
+        {
+          "term": "ขนาด",
+          "text": "code คือ 15 บน 24 ใช้กับบล็อก code-sm คือ 13 บน 20 ใช้กับตาราง"
+        },
+        {
+          "term": "น้ำหนัก",
+          "text": "ใช้ Regular เกือบทั้งหมด คอมเมนต์จะใช้ Italic ก็ได้ Bold นาน ๆ ที"
+        }
+      ],
+      "do": [
+        "fonts/IBMPlexMono-Regular.woff2",
+        "คอมเมนต์เป็นสีเทาที่เบากว่า",
+        "ปุ่มคัดลอกข้างโค้ดยาว ๆ"
+      ],
+      "dont": [
+        "คำสั่งกลางประโยค เป็น NK57",
+        "เครื่องหมายคำพูดแบบโค้งในโค้ด",
+        "สีเจ็ดแบบสำหรับคำเจ็ดชนิด"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "ไม่ใช้สีรุ้งกับโค้ด สีแอซิดกับสีอลามมีความหมายอื่นอยู่แล้ว",
+      "slots": {
+        "code-drawing-from-the-design-book": "โค้ด: ภาพจาก Design Book",
+        "crew-t-css": "crew-t.css",
+        "css": "css",
+        "one-flat-ground-one-acid-thing": "/* one flat ground, one acid thing */",
+        "page-background-var-ground-color-var": ".page {\n  background: var(--ground);\n  color: var(--ink);\n  padding: var(--space-12);\n}\n\n.run {\n  background: var(--accent);\n  color: var(--on-accent);\n  border-radius: var(--radius-pill);\n}",
+        "0o-1li": "0O 1lI",
+        "nk57-monospace": "NK57 Monospace",
+        "the-name-titles-big-numbers-labels": "ชื่อ หัวเรื่อง ตัวเลขใหญ่ ป้าย ตรา",
+        "ibm-plex-mono": "IBM Plex Mono",
+        "code-commands-file-names-hex-tokens": "โค้ด คำสั่ง ชื่อไฟล์ ค่าสี โทเคน",
+        "crew": "crew",
+        "regular": "Regular",
+        "italic": "Italic",
+        "medium": "Medium",
+        "semibold": "SemiBold",
+        "bold": "Bold"
+      }
+    },
+    "type-6": {
+      "title": "ภาษาไทย",
+      "lead": "ภาษาไทยทั้งหมดใช้ Anuphan รวมถึงหัวเรื่อง เพราะ NK57 ไม่มีตัวอักษรไทย ให้ความสูงบรรทัด 1.7 เท่าของขนาดตัวหนังสือ",
+      "why": "ภาษาไทยวางสระกับวรรณยุกต์ไว้เหนือตัวอักษร บางทีซ้อนสองชั้น ถ้าใช้ความสูงบรรทัดแบบอังกฤษ วรรณยุกต์จะไปชนบรรทัดบน",
+      "how": [
+        "ใช้ Anuphan กับคำไทยทุกคำ",
+        "ตัวหนังสือ 20px วางบนบรรทัดสูง 34px",
+        "หัวเรื่องใช้ตัวหนา ระยะระหว่างตัวอักษรปล่อยไว้อย่างเดิม"
+      ],
+      "detail": [
+        {
+          "term": "ทำไมต้อง 1.7",
+          "text": "ภาษาอังกฤษราว 1.5 ก็พอ ภาษาไทยต้องมีที่ให้สระกับวรรณยุกต์ซ้อนบนตัวอักษร และบางทีก็มีสระข้างล่างด้วย"
+        },
+        {
+          "term": "บรรทัดที่ปนกัน",
+          "text": "ไทยกับอังกฤษอยู่บรรทัดเดียวกันได้ ใช้ความสูงบรรทัดของไทยกับทั้งคู่"
+        },
+        {
+          "term": "น้ำหนัก",
+          "text": "Light, Regular, SemiBold และ Bold หัวเรื่องใช้ Bold เนื้อความใช้ Regular"
+        }
+      ],
+      "do": [
+        "ตัวหนังสือ 20px บนบรรทัดสูง 34px",
+        "หัวเรื่องไทยใช้ Anuphan Bold",
+        "ไทยปนอังกฤษในบรรทัดเดียว ตัวตรงทั้งคู่"
+      ],
+      "dont": [
+        "ภาษาไทยที่ความสูงบรรทัดแบบอังกฤษ",
+        "ภาษาไทยตัวเอียง",
+        "ภาษาไทยในฟอนต์ที่ยืมตัวอักษรจากฟอนต์อื่น"
+      ],
+      "stamp": "CHECK",
+      "watchOut": "ไม่ใช้ตัวเอียง ไม่ถ่างตัวอักษร ทั้งสองอย่างทำให้ภาษาไทยอ่านยากขึ้น",
+      "slots": {
+        "drawing-from-the-design-book": "ภาษาไทย: ภาพจาก Design Book",
+        "light-300": "Light 300",
+        "regular-400": "Regular 400",
+        "semibold-600": "SemiBold 600",
+        "bold-700": "Bold 700"
+      }
+    }
+  }
+}

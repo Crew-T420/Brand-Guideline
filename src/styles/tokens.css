@@ -1,0 +1,197 @@
+/* [1 TOKENS] */
+/* Crew-T Design System — generated from tokens.json */
+:root, [data-theme="black"] {
+  --ground: var(--black); /* Page and panel ground, the fig colors: black (default), safety orange or cobalt. */
+  --ink: #bdbdbd; /* Primary text and rules on ground. On Black it is a soft grey, not white: 11.2:1 on black. 5.9:1 on orange, 5.4:1 on cobalt. */
+  --ink-muted: #8c8c8c; /* Labels, units and captions on ground: 6.3:1 on black, 5.2:1 on orange, 5.2:1 on cobalt. */
+  --line-soft: #3a3a3a; /* Decorative lines and empty meter segments on ground. Never the only mark of a control. */
+  --inverse: #bdbdbd; /* Selected tab and inverted block. Text on it is on-inverse. */
+  --on-inverse: var(--black); /* Text on inverse: 11:1 or better in every theme. */
+  --on-inverse-muted: #4a4a4a; /* Captions on inverse. */
+  --black: #000000; /* The fixed black. Text on every signal fill (acid, hazard, orange, alarm), and the data well in all themes. Not on cobalt (3.6:1). */
+  --paper: #f5f5f5; /* The fixed off-white: ink in Black and Blue themes, inverse in Black and Blue, text on black. */
+  --acid: #b0f700; /* Acid lime, the brand lead. Fill for the primary button, OK stamp, best heat level, meter value. Text on it is black (16.2:1). As text it reads only on black (16.2:1). */
+  --orange: #ff3d00; /* Safety orange, the loudest ground and the third heat level. Black on it is 5.9:1; orange text on black is 5.9:1. */
+  --alarm: #ff0727; /* Alarm red: danger stamp, worst heat level. Text on it is black (5.3:1); red text on black is 5.3:1. Always with the word DANGER. */
+  --cobalt: #0762c8; /* Cobalt, the Blue theme ground. Paper on it is 5.4:1. Never under black text. */
+  --hazard: #ffd100; /* Hazard yellow: warning stamp, hazard stripes, second heat level. Text on it is black (14.4:1). */
+  --heat-1: var(--acid); /* Lowest level in a heat grid. Tiles sit in a black well; read with the legend words Low and High. */
+  --heat-2: var(--hazard); /* Second heat level, in a black well. */
+  --heat-3: var(--orange); /* Third heat level, in a black well. */
+  --heat-4: var(--alarm); /* Highest heat level, in a black well; print its number or the word High beside it. */
+  --accent: var(--acid); /* The one lead color per view: primary button, OK stamp, filled meter segments. Always acid, the fig lead. Text on it is on-accent. */
+  --on-accent: var(--black); /* Text on accent: black on acid, 15:1. */
+  --well: #151515; /* Data well inside a panel: near-black on Black, black on Orange and Blue. Text in it is paper. */
+  --focus-ring: 0 0 0 2px #000000, 0 0 0 4px #f5f5f5; /* Keyboard focus on any control: a solid black 2px ring then a solid paper 2px ring, readable on black, paper, orange and cobalt. No decorative shadows exist. */
+}
+[data-theme="orange"] {
+  --ground: var(--orange);
+  --ink: var(--black);
+  --ink-muted: #2b0a00;
+  --line-soft: #b32b00;
+  --inverse: var(--black);
+  --on-inverse: var(--paper);
+  --on-inverse-muted: #a3a3a3;
+  --heat-1: var(--acid);
+  --heat-2: var(--hazard);
+  --heat-3: var(--orange);
+  --heat-4: var(--alarm);
+  --accent: var(--acid);
+  --on-accent: var(--black);
+  --well: var(--black);
+}
+[data-theme="blue"] {
+  --ground: var(--cobalt);
+  --ink: var(--paper);
+  --ink-muted: #ebf3fd;
+  --line-soft: #3f86e0;
+  --inverse: var(--paper);
+  --on-inverse: var(--black);
+  --on-inverse-muted: #525252;
+  --heat-1: var(--acid);
+  --heat-2: var(--hazard);
+  --heat-3: var(--orange);
+  --heat-4: var(--alarm);
+  --accent: var(--acid);
+  --on-accent: var(--black);
+  --well: var(--black);
+}
+:root {
+  --space-1: 4px; /* Gap between heat tiles; icon-to-text gap. */
+  --space-2: 8px; /* Gap inside stamps and between small controls. */
+  --space-3: 12px; /* Button padding block; stacked label gap. */
+  --space-4: 16px; /* Panel padding; stripe pitch; default gutter. */
+  --space-6: 24px; /* Large panel padding; section gap. */
+  --space-8: 32px; /* Gap between panel groups. */
+  --space-12: 48px; /* Page margin. */
+  --space-16: 64px; /* Hero spacing; page-top offset. */
+  --radius-card: 20px; /* Panels and tiles. */
+  --radius-chip: 12px; /* Wells, inner tiles and inputs inside a panel. */
+  --radius-pill: 999px; /* Buttons, tabs and stamps, as in the dashboard references. */
+  --radius-round: 999px; /* Status dots. */
+  --radius-none: 0; /* Hazard bar, full-bleed blocks and the occasional ruler only. */
+  --border-1: 1px; /* Every control and panel edge, drawn as a hairline at about 22% ink over the ground, never a solid ink line. */
+  --border-2: 2px; /* Emphasis only: selected states and the focus ring. */
+  --border-4: 4px; /* Hazard bar edge and the inverted block rule. */
+  --font-display: "NK57 Monospace Expanded", "NK57 Monospace", ui-monospace, monospace;
+  --font-mono: "NK57 Monospace", ui-monospace, monospace;
+  --font-sans: "IBM Plex Sans", "Anuphan", system-ui, sans-serif;
+  --font-thai: "Anuphan", "IBM Plex Sans", system-ui, sans-serif;
+  --font-mono-cd: "NK57 Monospace Condensed", "NK57 Monospace", ui-monospace, monospace;
+  --font-mono-sc: "NK57 Monospace Semi-Condensed", "NK57 Monospace", ui-monospace, monospace;
+  --font-mono-se: "NK57 Monospace Semi-Expanded", "NK57 Monospace", ui-monospace, monospace;
+  --font-code: "IBM Plex Mono", "Anuphan", ui-monospace, monospace;
+  --text-display-xl: 700 80px/80px var(--font-display); /* The name and one hero word per view, in NK57 Expanded Bold. Set lowercase or as written: Crew-T. */
+  --text-display-lg: 700 48px/48px var(--font-display); /* Section openers and the big number in a metric. */
+  --text-headline: 300 36px/40px var(--font-display); /* Slide and page headlines in NK57 Expanded Light; bold the key word. */
+  --text-title: 700 24px/32px var(--font-display); /* Panel titles, section titles and table headers in NK57 Expanded Bold. */
+  --text-statement: 600 64px/64px var(--font-mono); /* One-line manifesto lines in NK57 SemiBold, flush left: stays critical*. */
+  --text-label: 400 14px/20px var(--font-mono); /* Field labels and captions in panels, buttons, tabs and stamps. Sentence case; uppercase only on signage. */
+  --text-caption: 400 12px/16px var(--font-mono); /* Index numbers (2.1), page numbers, timestamps, axis ticks. */
+  --text-note: 400 18px/24px var(--font-mono-sc); /* Side notes and brand copy beside a big headline, in NK57 Semi-Condensed, flush right or left, 386px wide on a slide. */
+  --text-body-lg: 400 20px/30px var(--font-sans); /* Lead paragraphs and long reading in IBM Plex Sans. */
+  --text-body: 400 18px/28px var(--font-sans); /* Default running text. */
+  --text-body-sm: 400 15px/22px var(--font-sans); /* Table cells, helper text, footnotes. */
+  --text-thai: 400 20px/34px var(--font-thai); /* Thai text in Anuphan; falls back from IBM Plex Sans automatically. */
+  --text-code: 400 15px/24px var(--font-code); /* Code blocks, commands, file names and copyable values (hex, token names) in IBM Plex Mono. Keep case, spaces and symbols exactly as typed. */
+  --text-code-sm: 400 13px/20px var(--font-code); /* Code in dense tables and logs, and line numbers, in IBM Plex Mono. */
+}
+.display-xl {
+  font-family: var(--font-display);
+  font-size: 80px;
+  line-height: 80px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.display-lg {
+  font-family: var(--font-display);
+  font-size: 48px;
+  line-height: 48px;
+  font-weight: 700;
+  letter-spacing: -0.02em;
+}
+.headline {
+  font-family: var(--font-display);
+  font-size: 36px;
+  line-height: 40px;
+  font-weight: 300;
+  letter-spacing: 0;
+}
+.title {
+  font-family: var(--font-display);
+  font-size: 24px;
+  line-height: 32px;
+  font-weight: 700;
+  letter-spacing: 0;
+}
+.statement {
+  font-family: var(--font-mono);
+  font-size: 64px;
+  line-height: 64px;
+  font-weight: 600;
+  letter-spacing: -0.02em;
+}
+.label {
+  font-family: var(--font-mono);
+  font-size: 14px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0.04em;
+}
+.caption {
+  font-family: var(--font-mono);
+  font-size: 12px;
+  line-height: 16px;
+  font-weight: 400;
+  letter-spacing: 0.02em;
+}
+.note {
+  font-family: var(--font-mono-sc);
+  font-size: 18px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-lg {
+  font-family: var(--font-sans);
+  font-size: 20px;
+  line-height: 30px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body {
+  font-family: var(--font-sans);
+  font-size: 18px;
+  line-height: 28px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.body-sm {
+  font-family: var(--font-sans);
+  font-size: 15px;
+  line-height: 22px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.thai {
+  font-family: var(--font-thai);
+  font-size: 20px;
+  line-height: 34px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.code {
+  font-family: var(--font-code);
+  font-size: 15px;
+  line-height: 24px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+.code-sm {
+  font-family: var(--font-code);
+  font-size: 13px;
+  line-height: 20px;
+  font-weight: 400;
+  letter-spacing: 0;
+}
+

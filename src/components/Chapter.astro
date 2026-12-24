@@ -1,0 +1,22 @@
+---
+import Page from '../layouts/Page.astro';
+import Opener from './Opener.astro';
+import Section from './Section.astro';
+import Icon from './Icon.astro';
+import { chapters, text, href, label } from '../site.js';
+const { id } = Astro.props;
+const locale = Astro.currentLocale;
+const ui = text(locale, 'site');
+const t = text(locale, id);
+const chapter = chapters.find((c) => c.id === id);
+const next = chapters[chapter.number];
+---
+<Page id={id} title={t.name} description={t.description} move={chapter.move}>
+  <Opener id={id} number={chapter.number} title={t.name} />
+  <div class="top g text"><h2>{ui.onThisPage}</h2><div>
+    <p class="lead">{t.intro}</p>
+    <nav class="toc" aria-label={ui.onThisPage}><ul>{chapter.sections.map((s, i) => <li><a href={`#${s.id}`}><span>{chapter.number}.{i + 1}</span> {t.sections[s.id].title}<Icon name="arrow-right" size={20} turn={90} /></a></li>)}</ul></nav>
+  </div></div>
+  {chapter.sections.map((s, i) => <Section section={s} t={t.sections[s.id]} number={`${chapter.number}.${i + 1}`} />)}
+  <a class="next" data-theme="orange" href={href(locale, next.id)}><span class="n">{next.id === 'tools' ? ui.appendix : ui.nextChapter}</span><span class="g"><span class="big">{label(next)}</span><span class="big nx">{ui.names[next.id]}<Icon name="arrow-right" size={48} /></span></span></a>
+</Page>

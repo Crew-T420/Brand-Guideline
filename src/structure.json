@@ -1,0 +1,311 @@
+{
+ "story": [
+  {
+   "id": "story-1",
+   "wide": true,
+   "try": true
+  },
+  {
+   "id": "story-2",
+   "try": true
+  },
+  {
+   "id": "story-3",
+   "try": true
+  },
+  {
+   "id": "story-4"
+  },
+  {
+   "id": "story-5",
+   "try": true
+  },
+  {
+   "id": "story-6",
+   "try": true
+  },
+  {
+   "id": "story-7"
+  }
+ ],
+ "logo": [
+  {
+   "id": "logo-1",
+   "downloads": [
+    {
+     "file": "mark-black.svg"
+    },
+    {
+     "file": "mark-paper.svg"
+    }
+   ]
+  },
+  {
+   "id": "logo-2",
+   "downloads": [
+    {
+     "file": "logo-construction.svg"
+    }
+   ]
+  },
+  {
+   "id": "logo-3"
+  },
+  {
+   "id": "logo-4",
+   "try": true
+  },
+  {
+   "id": "logo-5",
+   "try": true,
+   "downloads": [
+    {
+     "file": "logo-tile-orange.svg"
+    }
+   ]
+  },
+  {
+   "id": "logo-6"
+  }
+ ],
+ "color": [
+  {
+   "id": "color-1"
+  },
+  {
+   "id": "color-2",
+   "wide": true,
+   "downloads": [
+    {
+     "file": "tokens.css"
+    },
+    {
+     "file": "tokens.json"
+    }
+   ]
+  },
+  {
+   "id": "color-3",
+   "wide": true
+  },
+  {
+   "id": "color-4",
+   "try": true
+  },
+  {
+   "id": "color-5"
+  },
+  {
+   "id": "color-6",
+   "try": true
+  }
+ ],
+ "type": [
+  {
+   "id": "type-1",
+   "downloads": [
+    {
+     "zip": "fonts"
+    }
+   ]
+  },
+  {
+   "id": "type-2",
+   "wide": true,
+   "try": true
+  },
+  {
+   "id": "type-3",
+   "wide": true
+  },
+  {
+   "id": "type-4"
+  },
+  {
+   "id": "type-5"
+  },
+  {
+   "id": "type-6"
+  }
+ ],
+ "layout": [
+  {
+   "id": "layout-1"
+  },
+  {
+   "id": "layout-2",
+   "try": true
+  },
+  {
+   "id": "layout-3"
+  }
+ ],
+ "graphics": [
+  {
+   "id": "graphics-1",
+   "downloads": [
+    {
+     "link": "https://lucide.dev/icons/"
+    }
+   ],
+   "parts": [
+    "Icon"
+   ]
+  },
+  {
+   "id": "graphics-2",
+   "try": true
+  },
+  {
+   "id": "graphics-3",
+   "try": true,
+   "downloads": [
+    {
+     "zip": "patterns"
+    }
+   ]
+  },
+  {
+   "id": "graphics-4"
+  }
+ ],
+ "motion": [
+  {
+   "id": "motion-1",
+   "try": true
+  },
+  {
+   "id": "motion-2"
+  },
+  {
+   "id": "motion-3"
+  },
+  {
+   "id": "motion-4",
+   "wide": true
+  },
+  {
+   "id": "motion-5",
+   "wide": true
+  }
+ ],
+ "components": [
+  {
+   "id": "components-1",
+   "parts": [
+    "Button",
+    "TabBar"
+   ]
+  },
+  {
+   "id": "components-2",
+   "parts": [
+    "Panel",
+    "MetricCard"
+   ]
+  },
+  {
+   "id": "components-3",
+   "parts": [
+    "Stamp",
+    "HazardBar"
+   ]
+  },
+  {
+   "id": "components-4",
+   "parts": [
+    "Meter",
+    "HeatGrid"
+   ]
+  },
+  {
+   "id": "components-5",
+   "parts": [
+    "AppTabBar",
+    "TopBar"
+   ]
+  },
+  {
+   "id": "components-6",
+   "parts": [
+    "SideRail",
+    "ListRow"
+   ]
+  },
+  {
+   "id": "components-7",
+   "parts": [
+    "TextField",
+    "SearchField"
+   ]
+  },
+  {
+   "id": "components-8",
+   "parts": [
+    "Checkbox",
+    "Radio",
+    "Switch",
+    "Select",
+    "Slider",
+    "DatePicker"
+   ]
+  },
+  {
+   "id": "components-9",
+   "parts": [
+    "BarChart",
+    "LineChart"
+   ]
+  },
+  {
+   "id": "components-10",
+   "parts": [
+    "DonutChart",
+    "Sparkline",
+    "Timeline"
+   ]
+  },
+  {
+   "id": "components-11"
+  },
+  {
+   "id": "components-12",
+   "parts": [
+    "Table"
+   ]
+  },
+  {
+   "id": "components-13",
+   "parts": [
+    "Dialog",
+    "Toast",
+    "EmptyState",
+    "Skeleton"
+   ]
+  }
+ ],
+ "applications": [
+  {
+   "id": "applications-1",
+   "wide": true
+  },
+  {
+   "id": "applications-2",
+   "wide": true
+  },
+  {
+   "id": "applications-3",
+   "wide": true
+  },
+  {
+   "id": "applications-4",
+   "wide": true
+  },
+  {
+   "id": "applications-5"
+  },
+  {
+   "id": "applications-6"
+  }
+ ]
+}
