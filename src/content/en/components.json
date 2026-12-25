@@ -389,7 +389,7 @@
         "day-shift-until-16-00": "Day shift, until 16:00",
         "pat": "Pat",
         "evening-shift-from-16-00": "Evening shift, from 16:00",
-        "chartinai": "Chatinai",
+        "chartinai": "Chartinai",
         "not-answering": "Not answering",
         "units": "Units",
         "c": "°C",
@@ -482,7 +482,7 @@
         "range": "Between 0 and 100.",
         "not-a-date": "That’s not a date.",
         "pat": "Pat",
-        "chartinai": "Chatinai",
+        "chartinai": "Chartinai",
         "day": "Day",
         "evening": "Evening",
         "night": "Night",
@@ -771,7 +771,7 @@
         "the-line-is-now-14-00": "The line is now, 14:00",
         "wiputdanai": "Wiputdanai",
         "pat": "Pat",
-        "chartinai": "Chatinai"
+        "chartinai": "Chartinai"
       }
     },
     "components-11": {

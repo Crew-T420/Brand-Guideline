@@ -389,7 +389,7 @@
         "day-shift-until-16-00": "กะเช้า ถึง 16:00",
         "pat": "Pat",
         "evening-shift-from-16-00": "กะเย็น ตั้งแต่ 16:00",
-        "chartinai": "Chatinai",
+        "chartinai": "Chartinai",
         "not-answering": "ไม่ตอบ",
         "units": "หน่วย",
         "c": "°C",
@@ -482,7 +482,7 @@
         "range": "ต้องอยู่ระหว่าง 0 ถึง 100",
         "not-a-date": "นั่นไม่ใช่วันที่",
         "pat": "Pat",
-        "chartinai": "Chatinai",
+        "chartinai": "Chartinai",
         "day": "กะเช้า",
         "evening": "กะเย็น",
         "night": "กะดึก",
@@ -771,7 +771,7 @@
         "the-line-is-now-14-00": "เส้นคือตอนนี้ 14:00",
         "wiputdanai": "Wiputdanai",
         "pat": "Pat",
-        "chartinai": "Chatinai"
+        "chartinai": "Chartinai"
       }
     },
     "components-11": {
