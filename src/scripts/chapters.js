@@ -101,11 +101,11 @@ export const start = (ready, playing) => { // `playing` is the film. The first o
       frame(next);
       ready(fresh, words);
       if (y) scrollTo(0, y); else if (words && !section) stay(fresh); else jump(url.hash);
-      if (!words) {
-        if (!section) opener(fresh);
-        fresh.querySelector('h1').focus({ preventScroll: true });
-      }
-      uncut();
+      // The opener's pieces stay hidden (styles/opener.css) until the blocks are gone, or its move would play behind them
+      const opens = !words && !section;
+      document.documentElement.classList.toggle('waiting', opens && !still.matches);
+      if (!words) fresh.querySelector('h1').focus({ preventScroll: true });
+      uncut().then(() => { if (opens && fresh.isConnected) opener(fresh); });
     } catch {
       if (me === turn) location.href = url.href; // let the browser do it
     }
@@ -140,6 +140,9 @@ export const start = (ready, playing) => { // `playing` is the film. The first o
   addEventListener('pagehide', remember);
 
   if (history.state?.y) scrollTo(0, history.state.y);
-  if (!location.hash && !history.state?.y) playing ? playing.then(() => opener(document.querySelector('.view'))) : opener(document.querySelector('.view'));
+  if (!location.hash && !history.state?.y) {
+    if (playing) document.documentElement.classList.add('waiting'); // hidden until the film is gone, however long that takes
+    playing ? playing.then(() => opener(document.querySelector('.view'))) : opener(document.querySelector('.view'));
+  }
   document.documentElement.classList.remove('arriving');
 };

@@ -115,6 +115,8 @@
         "small": "Dots this small look like a bad photo. Go bigger.",
         "big": "Step back. If you can’t tell what it is, the dots are too big.",
         "ok": "You can see the dots and the picture.",
+        "merged": "Too many dots have run together. Turn the contrast down.",
+        "flat": "The picture sinks into the background. Turn the contrast up.",
         "unreadable": "That file isn’t a picture we can read. Try a JPG or PNG."
       },
       "slots": {

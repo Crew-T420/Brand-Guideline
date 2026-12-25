@@ -1,9 +1,9 @@
 /* Opener pieces wait for their move */
-.arriving [data-move="turn"] .hero :is(.tk, .in svg > g > path),
-.arriving [data-move="cut"] .hero :is(.in, .g > svg),
-.arriving [data-move="fill"] .hero .in,
-.arriving [data-move="line"] .hero .in,
-.arriving [data-move="flip"] .hero .in { visibility: hidden; }
+:is(.arriving, .waiting) [data-move="turn"] .hero :is(.tk, .in svg > g > path),
+:is(.arriving, .waiting) [data-move="cut"] .hero :is(.in, .g > svg),
+:is(.arriving, .waiting) [data-move="fill"] .hero .in,
+:is(.arriving, .waiting) [data-move="line"] .hero .in,
+:is(.arriving, .waiting) [data-move="flip"] .hero .in { visibility: hidden; }
 
 /* On a desktop, each cover fits the window. The drawing gets the height that's left and keeps its proportions. */
 @media (min-width: 900px) {

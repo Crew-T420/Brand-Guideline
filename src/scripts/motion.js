@@ -72,19 +72,20 @@ export const cut = () => {
   return Promise.all([...c.children].map((e, i) => e.animate([{ transform: 'scaleY(0)' }, { transform: 'none' }], { duration: 4 * TICK, delay: i * TICK, easing: OUT, fill: 'both' }).finished));
 };
 
-// Then they drop away in the same order, each with a black edge on top, so the move shows on an opener of the same color
+// Then they drop away in the same order, each with a black edge on top, so the move shows on an opener of the same color.
+// Resolves when the last one is gone.
 const AWAY = 'linear(0 0% .1%,.12 .1% 20%,.36 20% 40%,.66 40% 60%,.9 60% 80%,1 80% 100%)';
 export const uncut = () => {
   const c = document.querySelector('.cutter');
-  if (!c) return;
+  if (!c) return Promise.resolve();
   c.style.setProperty('--at', `${scrollY}px`); // the page may have moved under it
   c.classList.add('leaving');
   const all = [...c.children].map((e, i) => e.animate([{ transform: 'none' }, { transform: 'translateY(135%)' }], { duration: 5 * TICK, delay: i * TICK, easing: AWAY, fill: 'both' }).finished);
-  Promise.all(all).catch(() => {}).then(() => c.remove());
+  return Promise.all(all).catch(() => {}).then(() => c.remove());
 };
 
 export const opener = (article) => {
   const { chapter, move } = article.dataset;
   if (!still.matches) moves[move]?.(article.querySelector('.hero'), chapter);
-  document.documentElement.classList.remove('arriving');
+  document.documentElement.classList.remove('arriving', 'waiting');
 };

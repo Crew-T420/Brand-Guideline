@@ -131,6 +131,46 @@ test('Chapters opens a list, Escape closes it, and a chapter opens without loadi
   assert.deepEqual(p.errors, []);
 }));
 
+test('a new chapter plays its opener after the blocks have dropped away, not behind them', () => on('/story', { motion: true }, async (p) => {
+  await p.press('Escape'); // skips the film, so the click comes while the first load's own timer still runs
+  await p.until(() => !document.querySelector('#film'));
+  await p.run(() => {
+    window.log = [];
+    const watch = () => {
+      const art = document.querySelector('#color .hero .in');
+      if (art) window.log.push({ blocks: !!document.querySelector('.cutter'), shown: getComputedStyle(art).visibility === 'visible', moving: art.getAnimations({ subtree: true }).length > 0 });
+      requestAnimationFrame(watch);
+    };
+    watch();
+    document.querySelector('.side a[href="/color"]').click();
+  });
+  await p.until(() => window.log.some((f) => f.moving) && !window.log.at(-1).moving);
+  const log = await p.run(() => window.log);
+  assert.ok(log.some((f) => f.blocks), 'the blocks were there');
+  assert.deepEqual(log.filter((f) => f.blocks && (f.shown || f.moving)), [], 'nothing plays behind the blocks');
+  assert.ok(log.at(-1).shown, 'the drawing is there at the end');
+  assert.deepEqual(p.errors, []);
+}));
+
+test('arriving and refreshing: the opener plays after the film is gone, not behind it', () => on('/color', { motion: true }, async (p) => {
+  const watch = `window.log = []; const watch = () => {
+    const art = document.querySelector('#color .hero .in'), film = document.querySelector('#film');
+    if (art) window.log.push({ film: !!film?.children.length, shown: getComputedStyle(art).visibility === 'visible', moving: art.getAnimations({ subtree: true }).length > 0 });
+    requestAnimationFrame(watch);
+  }; watch();`;
+  await p.call('Page.addScriptToEvaluateOnNewDocument', { source: watch });
+  for (const how of ['arriving', 'refreshing']) {
+    if (how === 'arriving') await p.open(`${site.url}/color`); else { await p.run(() => { window.old = true; }); await p.call('Page.reload'); await p.until(() => !window.old && document.readyState === 'complete'); }
+    await p.until(() => window.log.some((f) => f.moving) && !window.log.at(-1).moving);
+    const log = await p.run(() => window.log), wiped = log.findLastIndex((f) => f.film);
+    assert.ok(wiped > 0, `${how}: the film was there`);
+    assert.deepEqual(log.filter((f) => f.film && f.moving), [], `${how}: nothing plays behind the film`);
+    assert.equal(log[wiped].shown, false, `${how}: the finished drawing doesn't show first`);
+    assert.ok(log.at(-1).shown, `${how}: the drawing is there at the end`);
+  }
+  assert.deepEqual(p.errors, []);
+}));
+
 test('the globe switches language on the same chapter, there and back, and is remembered', () => on('/color', phone, async (p) => {
   for (const [path, lang] of [['/th/color', 'th'], ['/color', 'en']]) {
     await p.run(() => document.querySelector('body > .ct-appbar .globe').click());
@@ -174,6 +214,18 @@ test('components work: tabs, table search and sorting, dialog', () => on('/compo
     return { tab: tab !== null && tab !== 'false', sorts: sorted !== first && sorted.length === first.length, finds: found.length > 0 && found.length < first.length, shut, back: !$(13, '.ct-dialog').classList.contains('shut') };
   });
   assert.deepEqual(r, { tab: true, sorts: true, finds: true, shut: true, back: true });
+}));
+
+test('the dots tool says when the dots run together or the picture fades', () => on('/graphics', {}, async (p) => {
+  await p.until(() => document.querySelector('[data-demo="dots"] [data-st]')?.textContent === 'OK');
+  for (const [dot, contrast, state] of [[12, 140, 'CHECK'], [20, 250, 'CHECK'], [20, 50, 'CHECK'], [12, 100, 'OK'], [20, 130, 'OK']]) {
+    const said = await p.run((d, c) => {
+      const box = document.querySelector('[data-demo="dots"]');
+      for (const [k, v] of [['dot', d], ['con', c]]) { const i = box.querySelector(`[data-k="${k}"]`); i.value = v; i.dispatchEvent(new Event('input', { bubbles: true })); }
+      return box.querySelector('[data-st]').textContent;
+    }, dot, contrast);
+    assert.equal(said, state, `${dot}px at ${contrast}%`);
+  }
 }));
 
 test('the film plays for people who like motion, and never for people who don\'t', async () => {

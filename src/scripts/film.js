@@ -50,7 +50,7 @@ const ready = async () => {
 
 const SKIP = ['pointerdown', 'keydown', 'wheel', 'touchmove'];
 
-// Resolves when the page may start, or gives nothing if there's no film to wait for
+// Resolves when the film is gone and the page may start, or gives nothing if there's no film to wait for
 export const film = () => {
   const root = document.documentElement, box = document.getElementById('film');
   if (!root.classList.contains('entering')) return null;
@@ -70,9 +70,8 @@ export const film = () => {
     };
     // The keys of a refresh, still held down, don't count
     const skip = (e) => { if (!(e.metaKey || e.ctrlKey || e.repeat || e.key === 'F5')) end(); };
-    // The page starts its own move now, under the film, while the strips open
+    // The page's own move waits for the last strip, or its start would play behind the film
     const leave = () => {
-      done();
       box.style.pointerEvents = 'none';
       const strips = innerWidth < innerHeight ? 3 : 5, from = performance.now();
       const open = () => {
