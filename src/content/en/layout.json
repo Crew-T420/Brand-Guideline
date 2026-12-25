@@ -42,13 +42,31 @@
       ],
       "stamp": "CHECK",
       "watchOut": "Never let a title sit half on one color and half on another.",
+      "replies": {
+        "slide": "Four different slides, one margin, the same columns.",
+        "page": "Four different pages, one margin, the same columns.",
+        "tile": "A tile holds one thing. Three columns is two too many.",
+        "story": "Everything moves down, clear of the app’s buttons. Three columns become three rows."
+      },
       "slots": {
         "the-page-drawing-from-the-design": "The page: drawing from the Design Book",
         "the-page-drawn-to-scale-1430": "The page drawn to scale: 1430 by 1000, margins of 50, twelve columns and eight rows",
         "columns-103-5-wide": "columns, 103.5 wide",
         "rows-99-25-tall": "rows, 99.25 tall",
         "between-all-of-them": "between all of them",
-        "margin-all-around": "margin, all around"
+        "margin-all-around": "margin, all around",
+        "try-it": "Try it: four layouts, four sizes",
+        "size": "Size",
+        "slide": "Slide",
+        "page": "Page",
+        "tile": "Tile",
+        "story": "Story",
+        "split": "Split",
+        "full": "Full color",
+        "blocks": "Blocks",
+        "columns": "Three columns",
+        "sample-title": "Logo",
+        "sample-small": "Brand Guideline"
       }
     },
     "layout-2": {

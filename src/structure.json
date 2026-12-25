@@ -130,7 +130,8 @@
  ],
  "layout": [
   {
-   "id": "layout-1"
+   "id": "layout-1",
+   "try": true
   },
   {
    "id": "layout-2",

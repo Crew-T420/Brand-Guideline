@@ -153,3 +153,38 @@ ul.acts { margin-bottom: 0; }
 [role="button"][data-copy]:focus-visible { outline: 2px solid transparent; box-shadow: var(--focus-ring); }
 .sw p { margin: 0; }
 .v[role="button"] { display: inline-flex; align-items: center; }
+/* 5.1: one page in four sizes, see scripts/try/pages.js. Each .pg is drawn in its size's own pixels, scaled down. */
+.pgc { display: flex; flex-wrap: wrap; gap: 12px 24px; margin-bottom: 24px; }
+.try .pgc .ct-tabs { flex-wrap: nowrap; }
+.try .pgc .ct-tabs button { flex: 1 0 auto; }
+/* Two by two, but stories are narrow enough for one row. The height stays the same, so nothing below jumps. */
+.stage.pgs { display: flex; flex-wrap: wrap; justify-content: center; align-content: center; gap: 24px; padding: 24px; min-height: 620px; --tall: 240px; }
+.stage.pgs[data-size="story"] { --tall: 380px; --most: 25% - 18px; }
+.stage.pgs:is([data-size="slide"], [data-size="page"], [data-size="tile"]) figure:nth-child(2n + 1) { margin-left: calc(50% - 12px - min(50% - 12px, var(--tall) * var(--w) / var(--h))); }
+.stage.pgs:is([data-size="slide"], [data-size="page"], [data-size="tile"]) figure:nth-child(2n) { margin-right: calc(50% - 12px - min(50% - 12px, var(--tall) * var(--w) / var(--h))); }
+.pgs figure { flex: none; min-width: 0; width: min(var(--most, 50% - 12px), var(--tall) * var(--w, 16) / var(--h, 9)); margin: 0; }
+.pgs figcaption { margin-top: 8px; font: var(--text-body-sm); color: var(--ink-muted); }
+.pg { position: relative; container-type: inline-size; aspect-ratio: var(--w, 16) / var(--h, 9); overflow: hidden; background: var(--black); color: var(--ink); box-shadow: 0 0 0 1px var(--hair); }
+.pg [data-b] { position: absolute; box-sizing: border-box; transition: left .3334s var(--four), top .3334s var(--four), width .3334s var(--four), height .3334s var(--four); --four: linear(0 0% .1%, .738 .1% 25%, .908 25% 50%, 1 50% 75%, 1 75% 100%); }
+.pg .off { visibility: hidden; }
+.pg svg { display: block; width: 100%; height: 100%; }
+.pg .cl, .pg[data-page="full"] { background: var(--orange); }
+.pg:is([data-page="full"], [data-page="split"], [data-page="columns"]) [data-b="mark"], .pg[data-page="full"] .tx { color: var(--black); }
+.pg .bk { background: var(--well); box-shadow: inset 0 0 0 1px var(--hair); }
+.pg .tx { font: 700 calc(var(--type) * 100cqw / var(--w))/1 var(--font-display); white-space: nowrap; }
+.pg .ln { display: flex; flex-direction: column; gap: 6%; }
+.pg .ln i { height: 5%; background: currentColor; opacity: .6; }
+.pg .ln i:nth-child(3n) { width: 78%; }
+.pg .mt { display: flex; gap: 3%; }
+.pg .mt i { flex: 1; background: var(--line-soft); }
+.pg .mt i:nth-child(-n + 6) { background: var(--accent); }
+@container (max-width: 700px) { .stage.pgs { min-height: 0; } }
+@container (max-width: 500px) {
+  .stage.pgs { gap: 16px; padding: 16px; }
+  .stage.pgs:is([data-size="slide"], [data-size="page"]) { --most: 100%; }
+  .stage.pgs:is([data-size="tile"], [data-size="story"]) { --most: 50% - 8px; --tall: 380px; }
+  .stage.pgs[data-size] figure { margin-inline: 0; }
+  .try .pgc .ct-tabs { width: 100%; }
+  .try .pgc .ct-tabs button { padding-inline: 8px; }
+}
+@media (prefers-reduced-motion: reduce) { .pg [data-b] { transition: none; } }

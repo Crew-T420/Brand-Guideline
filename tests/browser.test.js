@@ -228,6 +228,26 @@ test('the dots tool says when the dots run together or the picture fades', () =>
   }
 }));
 
+test('5.1: every size and layout fits its frame, and a story keeps clear of the app\'s buttons', async () => {
+  for (const [path, options] of [['/layout', {}], ['/th/layout', phone]]) await on(path, options, async (p) => {
+    await p.until(() => document.querySelector('[data-demo="pages"] [data-say]')?.textContent);
+    for (const size of ['slide', 'page', 'tile', 'story']) {
+      const r = await p.run((a) => {
+        const box = document.querySelector('[data-demo="pages"]');
+        box.querySelector(`[data-v="${a}"]`).click();
+        const frames = [...box.querySelectorAll('.pg')], wrong = [];
+        for (const f of frames) for (const e of f.querySelectorAll('[data-b]:not(.off)')) {
+          const o = f.getBoundingClientRect(), i = e.getBoundingClientRect(), name = `${f.dataset.page} ${e.dataset.b}`;
+          if (i.left < o.left - 1 || i.right > o.right + 1 || i.top < o.top - 1 || i.bottom > o.bottom + 1 || e.scrollWidth > e.clientWidth + 1) wrong.push(`${name} doesn't fit`);
+          if (a === 'story' && e.matches('.tx') && i.top - o.top < (o.height * 264) / 1920 - 1) wrong.push(`${name} is under the buttons`);
+        }
+        return { frames: frames.length, wrong, state: box.querySelector('[data-st]').textContent };
+      }, size);
+      assert.deepEqual(r, { frames: 4, wrong: [], state: size === 'tile' ? 'CHECK' : 'OK' }, `${path} ${size}`);
+    }
+  });
+});
+
 test('the film plays for people who like motion, and never for people who don\'t', async () => {
   await on('/motion', {}, async (p) => {
     assert.deepEqual(await p.run(() => [document.querySelector('#film')?.children.length ?? 0, document.documentElement.classList.contains('entering'), document.getAnimations().filter((a) => a.playState === 'running').length]), [0, false, 0]);
