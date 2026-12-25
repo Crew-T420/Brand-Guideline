@@ -228,6 +228,17 @@ test('the dots tool says when the dots run together or the picture fades', () =>
   }
 }));
 
+test('8.6: on the smallest phones a stamp never covers the words beside it', async () => {
+  await on('/components', { ...phone, width: 320 }, async (p) => {
+    const covered = await p.run(() => [...document.querySelectorAll('#components-6 .ct-list > :has(> .ct-stamp)')].map((row) => {
+      const words = document.createRange(), stamp = row.querySelector('.ct-stamp').getBoundingClientRect();
+      words.selectNodeContents(row.querySelector('p'));
+      return [...words.getClientRects()].some((w) => w.right > stamp.left && w.left < stamp.right && w.bottom > stamp.top && w.top < stamp.bottom);
+    }));
+    assert.deepEqual(covered, [false, false, false]); // two in the drawing, one in the part people copy
+  });
+});
+
 test('5.1: every size and layout fits its frame, and a story keeps clear of the app\'s buttons', async () => {
   for (const [path, options] of [['/layout', {}], ['/th/layout', phone]]) await on(path, options, async (p) => {
     await p.until(() => document.querySelector('[data-demo="pages"] [data-say]')?.textContent);
